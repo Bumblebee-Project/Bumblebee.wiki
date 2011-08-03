@@ -8,8 +8,8 @@ This wiki is under construction, you are most welcome to share your knowledge!
 * [[ACPI]]
 * [[Debugging]]
 
-Targetted at developers:
+Targeted at developers:
 
-* [[Todo]]
+* [[ToDo]]
 * [[Coding Standards]]
 * [[Branching Model]]
