@@ -1,0 +1,79 @@
+Discrete Graphics card can be disabled by using ACPI methods. The module `acpi_call` allows Bumblebee to do this. Please note that `acpi_call` is just the postman, it should not be blamed for inexistent methods or misbehavior.
+
+To be able to manage the card at ACPI level, we need to know the model-specific calls for each computer. In order to do that, we are setting up a Wiki at http://hybrid.graphics.free.fr. To help us support your model, first see if your computer is in the above list:
+
+Computer for which I have the tables (sorted by manufacturer and then alphabetic order):
+
+Acer 4830TG - V1.05  
+Alienware M14xR1 - A03  
+Asus K73SV - 1.0  
+Asus N53Jf - 1.0  
+Asus N53Jg - 1.0  
+Asus N53SN - 1.0  
+Asus N71Jv - 1.0  
+Asus P52Jc - 1.0  
+Asus U35JC - 1.0  
+Asus U43Jc - 1.0  
+Asus UL80Jt - 1.0  
+Clevo P150HMx  
+Clevo W170HR (B7110)  
+Dell Latitude E6520 - 01  
+Dell Sytem XPS 15Z - Not Specified  
+Dell Vostro 3500 - A10  
+MSI FX 600 MX (MS-16G7 - Ver.001)  
+MSI FX 603 Rev 1.0  
+Samsung SF310-S01  (QX310_QX410_QX510_SF310_SF410_SF510 - 05MX)  
+
+
+If you didn't see your computer in this list, please do the followings and mail the resulting archive to hybrid.graphics@free.fr:
+
+If on Ubuntu :
+
+    sudo apt-get install acpidump iasl
+
+If on Fedora :
+
+    sudo yum install pmtools iasl
+
+To gather the information, run:
+
+    mkdir ~/acpiinfo ; cd ~/acpiinfo
+    sudo acpidump > acpidump.txt
+    sudo acpixtract acpidump.txt
+    ls *.dat | while read i; do iasl -d "${i}"; done && name=`sudo dmidecode -s system-product-name`-`sudo dmidecode -s system-version`
+    mkdir "${name}" && cp *.dsl "${name}"/ && tar czf "${name}.tar.gz" "${name}"/ && ls -l "$( pwd )/${name}".tar.gz
+
+Please copy the name of the archive in the mail's subject (to help me sort them) and add in your mail the result of the following command:
+
+    lspci -vnnn | perl -lne 'print if /^\d+\:.+(\''[\S+\:\S+\])/' | grep VGA
+
+Also if the name of the archive is really different from the ref of your computer, please precise the ref.
+
+***
+### Issues
+As of August 1st, 2011, there are [many][1] [open][2] [issues][3] with messages like:
+
+    acpi_call: Calling \_SB.PCI0.PEG0.PEGP._ON
+    acpi_call: Call successful: {[stripped]
+    nvidia 0000:01:00.0: power state changed by ACPI to D0
+    nvidia 0000:01:00.0: power state changed by ACPI to D0
+    nvidia 0000:01:00.0: enabling device (0006 -> 0007)
+    nvidia 0000:01:00.0: PCI INT A -> GSI 16 (level, low) -> IRQ 16
+    nvidia 0000:01:00.0: setting latency timer to 64
+    vgaarb: device changed decodes: PCI:0000:01:00.0,olddecodes=none,decodes=none:owns=none
+    NVRM: The NVIDIA GPU 0000:01:00.0 (PCI ID: 10de:0df5) installed
+    NVRM: in this system is not supported by the 280.11 NVIDIA Linux
+    NVRM: graphics driver release.  Please see 'Appendix A -
+    NVRM: Supported NVIDIA GPU Products' in this release's README,
+    NVRM: available on the Linux graphics driver download page at
+    NVRM: www.nvidia.com.
+    nvidia 0000:01:00.0: PCI INT A disabled
+    nvidia: probe of 0000:01:00.0 failed with error -1
+    NVRM: The NVIDIA probe routine failed for 1 device(s).
+    NVRM: None of the NVIDIA graphics adapters were initialized!
+Some even experience lockups (one user [reported][4] it, unconfirmed)
+
+ [1]: https://github.com/MrMEEE/bumblebee/issues/502
+ [2]: https://github.com/MrMEEE/bumblebee/issues/540
+ [3]: https://github.com/MrMEEE/bumblebee/issues/537
+ [4]: https://github.com/MrMEEE/bumblebee/issues/539
