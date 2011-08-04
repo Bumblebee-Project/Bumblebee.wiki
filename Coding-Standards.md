@@ -66,9 +66,9 @@
 
         - Removed obsolete references to Prime-NG (GH-554: Clean Up)
 
-Note the use of `GH-<number>`, it links to an issue. If it's `Closes: GH-<number>`, it also closes issue `<number>`. An extra newline should exist between every new line.
+    Note the use of `GH-<number>`, it links to an issue. If it's `Closes: GH-<number>`, it also closes issue `<number>`. An extra newline should exist between every new line.
 
-- PPA Changelog : The PPA changelog needs some work too, not just "based on changes XXX", but:
+- PPA Changelog : The changelog for PPA releases should contain relevant details. Our users are not interested in a version number, but in the changes:
 
         PACKAGE (VERSION) UNRELEASED; urgency=low
 
