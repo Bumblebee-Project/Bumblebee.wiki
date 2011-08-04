@@ -7,7 +7,7 @@ The below distributions are supported by the following developers.
 - ArchangeGabriel
 
 ### OpenSUSE
-- Ximi1970 - OpenSUSE
+- Ximi1970
 
 ### Fedora
 - paulvriens
