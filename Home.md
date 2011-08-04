@@ -6,6 +6,7 @@ This wiki is under construction, you are most welcome to share your knowledge!
 
 * [[Features]]
 * [[ACPI]]
+* [[Reporting Issues]]
 * [[Debugging]]
 
 Targeted at developers:
