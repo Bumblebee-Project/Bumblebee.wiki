@@ -45,3 +45,9 @@ Branch naming convention: distro-feature_name
 Such branches contain new features for which implementation is in progress and that are specific to the distro. It includes as well feature that have been implemented for others distro and are being implemented for this as feature that are really specific to the distro (such as using a distro tools for doing something particular).
 
 distro should be replaced by distro name (ex: Ubuntu, Fedora, ...).
+
+***
+
+#About the "to_clean" branch
+
+This branch is a temporary one created for the BIG CLEAN purposes. It will be deleted when everything in it will be no longer needed. Please don't make any changes to this branch.
