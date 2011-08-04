@@ -67,7 +67,7 @@
         - Removed obsolete references to Prime-NG (GH-554: Clean Up)
 
     Note the use of `GH-<number>`, it links to an issue. If it's `Closes: GH-<number>`, it also closes issue `<number>`. An extra newline should exist between every new line.
-
+- Commits (2): don't create God commits: commits with a lot of modifications. Split changes. `git-gui` is a great tool for staging changes.
 - PPA Changelog : The changelog for PPA releases should contain relevant details. Our users are not interested in a version number, but in the changes:
 
         PACKAGE (VERSION) UNRELEASED; urgency=low
