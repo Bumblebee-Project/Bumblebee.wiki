@@ -4,7 +4,7 @@
 - Keep it readable, use proper indentation, do not use excessive CAPS or question and exclamation marks.
 - Watch your language, be nice for others.
 - Try to stay within the 80 columns limit (especially comments).
-- function definitions
+- function definitions :
 
         # note: no space before `()`, one space after it (no newline)
         func() {
@@ -54,6 +54,32 @@
         #if is_coding_at_night; then
         #    rm -rf /usr
         #fi
+
+- Commits: Keep the commit message within 72 characters, split over lines if necessary. Use the first line for a short summary.
+
+        Fixed data loss bug
+
+        (optional additional description)
+
+        - Fixed a bug which could lead to data loss if it's night and the user 
+        about to commit some changes (Closes: GH-123)
+
+        - Removed obsolete references to Prime-NG (GH-554: Clean Up)
+
+Note the use of `GH-<number>`, it links to an issue. If it's `Closes: GH-<number>`, it also closes issue `<number>`. An extra newline should exist between every new line.
+
+- PPA Changelog : The PPA changelog needs some work too, not just "based on changes XXX", but:
+
+        PACKAGE (VERSION) UNRELEASED; urgency=low
+
+          * New upstream release.
+            - Message based on git changelog, that's why we expand it right?
+            - Fix a bug which could lead to data loss (GH-123)
+          * Main point (mind the two spaces in front of it)
+            - some clarification (mind the four spaces in front of it)
+            - we do not need to include all changes here, especially changes to whitespace
+
+         -- User Name <name@example.com>  Thu, 04 Aug 2011 10:34:35 +0200
 
  [1]: https://github.com/MrMEEE/bumblebee/issues/554
  [2]: http://stackoverflow.com/q/163600/427545
