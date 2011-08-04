@@ -46,8 +46,6 @@ Such branches contain new features for which implementation is in progress and t
 
 distro should be replaced by distro name (ex: Ubuntu, Fedora, ...).
 
-***
-
 #About the "to_clean" branch
 
 This branch is a temporary one created for the BIG CLEAN purposes. It will be deleted when everything in it will be no longer needed. Please don't make any changes to this branch.
