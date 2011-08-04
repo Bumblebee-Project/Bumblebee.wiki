@@ -49,3 +49,61 @@ distro should be replaced by distro name (ex: Ubuntu, Fedora, ...).
 #About the "to_clean" branch
 
 This branch is a temporary one created for the BIG CLEAN purposes. It will be deleted when everything in it will be no longer needed. Please don't make any changes to this branch.
+
+# How to work with branches
+
+## Creating a new branch
+
+### Create a new branch
+
+To create a new branch, do this :
+
+    git branch <new_branch_name> <branch_you_are_branching_off>
+
+### Push it on a remote server (your's, Bumblebee-Project one, ...)
+
+To put the branch on a remote server, you must do this :
+
+    git push <remote> <local_branch_name>:<remote_branch_name> # Replace remote by the server remote name (origin, upstream, ...)
+
+It's advised to give the same name.
+
+## Make a local copy of a remote branch
+
+If you want to do a local copy of a remote branch someone added, you should do this :
+
+    git branch --track <local_branch_name> <remote>/<remote_branch_name>
+
+It's advised to give the same name.
+
+## Switch branches
+
+To switch between branches, you have to make sure that the working directory is clean by doing `git status`.
+
+Then, just do `git checkout <branch_name>` to switch to the branch called "branch_name".
+
+If the working directory isn't clean, and if you don't want to commit the changes you've made in this branch right now, there is a solution.
+
+Before switching, run `git stash`.
+
+Then switch, do your work on the other branch.
+
+When you will be back to the first one, just do `git stash apply` to get your changes back.
+
+## Merge a branch
+
+First, switch to the branch to merge in.
+
+Then, do : `git merge --no-ff <branch_to_merge>`
+
+After that, you can delete the branch : `git branch -d <branch_merged>`
+
+And you may also want to push the change : `git push <remote> <branch_you_merged_in>`
+
+## Delete a local copy of a branch deleted on the remote
+
+When a branch is merged by someone else, if you were having a local copy of this branch, you're still having it. To remove it do : `git branch -r -d <remote>/<branch_to_delete>`
+
+## Delete a branch without merging and discard all changes in it
+
+If a branch appears to be a bad idea for a reason or another, you may want to delete it and discard all its changes. In order to do that, just enter : `git branch -D <branch_to_completely_remove>`
