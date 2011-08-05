@@ -15,6 +15,7 @@ Asus P52Jc - 1.0
 Asus U35JC - 1.0  
 Asus U43Jc - 1.0  
 Asus UL80Jt - 1.0  
+Clevo B5130M  
 Clevo P150HMx  
 Clevo W170HR (B7110)  
 Dell Latitude E6520 - 01  
@@ -23,7 +24,17 @@ Dell Vostro 3500 - A10
 MSI FX 600 MX (MS-16G7 - Ver.001)  
 MSI FX 603 Rev 1.0  
 Samsung SF310-S01  (QX310_QX410_QX510_SF310_SF410_SF510 - 05MX)  
+Samsung SF310-02  
 
+Since 05/08, there are new informations requested. So here are computer with full info :
+
+**Marketing Name - BM - BP - BV - SM - SP - SV**  
+_(B = Baseboard, S = System , M = Manufcaturer, P = Product Name, V = Version)_
+
+Asus U43Jc - PEGATRON - U43Jc - 1.0 - ASUSTek Inc. - U43Jc - 1.0  
+Dell XPS 15z - Dell Inc. - XXXXXX - A00 - Dell Inc. - Dell System XPS L502X - Not Specified  
+Lenovo ThinkPad T410 - LENOVO - 2539BW6 - Not Available - LENOVO - 2539BW6 - ThinkPad T410  
+MSI FX700 - MICRO-STAR INTERNATIONAL CO., LTD - MS-1751 - REV:1.0 - MICRO-STAR INTERNATIONAL CO., LTD - MS-1751 - REV:1.0  
 
 If you didn't see your computer in this list, please do the followings and mail the resulting archive to hybrid.graphics@free.fr:
 
@@ -47,7 +58,7 @@ Please copy the name of the archive in the mail's subject (to help me sort them)
 
     lspci -vnnn | perl -lne 'print if /^\d+\:.+(\''[\S+\:\S+\])/' | grep VGA
 
-Also if the name of the archive is really different from the ref of your computer, please precise the ref.
+Please also precise the marketing reference of your computer (name under which you bought it).
 
 ***
 ### Issues
