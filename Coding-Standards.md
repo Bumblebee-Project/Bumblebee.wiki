@@ -24,12 +24,15 @@
         else
             three
         fi
+
         while cond; do
             stuff
         done
+
         for ((i=0; i<$length; i++)); do
             echo "$i something"
         done
+
         case "$1" in
           1)# note: two spaces indentation
             anything
@@ -40,6 +43,7 @@
           *)
             ;;
         esac
+
 - Comments: try to explain a code block if it needs to ([examples of useless comments][2]). Try to separate code blocks with a newline. Regular comments should have a space after the `#`, disabled code should have no extra space after it.
 
         # turns on the graphical card and loads the driver if necessary
