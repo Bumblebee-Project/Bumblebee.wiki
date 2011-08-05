@@ -11,3 +11,6 @@ The below distributions are supported by the following developers.
 
 ### Fedora
 - paulvriens
+
+### ArchLinux
+- Samsagax
