@@ -28,13 +28,13 @@ Samsung SF310-02
 
 Since 05/08, there are new informations requested. So here are computer with full info :
 
-**Marketing Name - BM - BP - BV - SM - SP - SV**  
+**Marketing Name - BM - BP - BV - SM - SP - SV - Intel Card - nVidia Card**  
 _(B = Baseboard, S = System , M = Manufcaturer, P = Product Name, V = Version)_
 
 Asus U43Jc - PEGATRON - U43Jc - 1.0 - ASUSTek Inc. - U43Jc - 1.0  
-Dell XPS 15z - Dell Inc. - XXXXXX - A00 - Dell Inc. - Dell System XPS L502X - Not Specified  
-Lenovo ThinkPad T410 - LENOVO - 2539BW6 - Not Available - LENOVO - 2539BW6 - ThinkPad T410  
-MSI FX700 - MICRO-STAR INTERNATIONAL CO., LTD - MS-1751 - REV:1.0 - MICRO-STAR INTERNATIONAL CO., LTD - MS-1751 - REV:1.0  
+Dell XPS 15z - Dell Inc. - XXXXXX - A00 - Dell Inc. - Dell System XPS L502X - Not Specified - 0126 - 0df4  
+Lenovo ThinkPad T410 - LENOVO - 2539BW6 - Not Available - LENOVO - 2539BW6 - ThinkPad T410 - 0046 - 0a6c  
+MSI FX700 - MICRO-STAR INTERNATIONAL CO., LTD - MS-1751 - REV:1.0 - MICRO-STAR INTERNATIONAL CO., LTD - MS-1751 - REV:1.0 - 0046 - 0df0  
 
 If you didn't see your computer in this list, please do the followings and mail the resulting archive to hybrid.graphics@free.fr:
 
