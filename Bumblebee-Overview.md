@@ -1,6 +1,6 @@
 This page tries to establish a design for Bumblebee. It's aimed at developers. Developers are encouraged to discuss the points below.
 
-## Installation
+## Installation 
 The installation is distinct from configuration because it has to be executed only once.
 
 - display driver installation (currently nvidia, nouveau as option for the future)
@@ -10,12 +10,12 @@ The installation is distinct from configuration because it has to be executed on
 - add a group which is allowed to use bumblebee
 - (old approach) add user to sudoers to allow enabling/disabling the X server using the initscript
 
-## Installation configuration
+### Installation configuration
 - Xorg settings (these should propably be moved to Installation, at leas):
  - `ConnectedMonitor` setting, known values: `CRT-0`, `DFP-0`
  - `BusID` setting, should be the PCI Bus ID of the nVidia card
 
-## Runtime configuration
+### Runtime configuration
 We should allow for unattended installations and choose sensible defaults.
 
 - VGL preferences (see also [User's Guide for VirtualGL: 19 Advanced configuration][1])
@@ -26,5 +26,9 @@ We should allow for unattended installations and choose sensible defaults.
 - Bumblebee-specific stuff:
  - `ECO_MODE` - if not connected to a power supply, new programs do not use the nvidia card when `ECO_MODE` is set to `1`.
 
+## Daemon
+- should start X server on request (multiple X servers for each user? XXX: check security)
+- allow for driver switching? (probably not)
+- automatically shutdown X when unused for <configurable> seconds?
 
  [1]: http://virtualgl.cvs.sourceforge.net/viewvc/virtualgl/vgl/doc/index.html#hd0019
