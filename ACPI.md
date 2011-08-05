@@ -26,23 +26,79 @@ MSI FX 603 Rev 1.0
 Samsung SF310-S01  (QX310_QX410_QX510_SF310_SF410_SF510 - 05MX)  
 Samsung SF310-02  
 
-Since 05/08, there are new informations requested. So here are computer with full info :
+Since August 5th, additional information have been requested. Those submissions with these additional details have been listed in the below table.
 
-**Marketing Name - BM - BP - BV - SM - SP - SV - Intel Card - nVidia Card**  
-_(B = Baseboard, S = System , M = Manufcaturer, P = Product Name, V = Version)_
+Hover over the table header for showing the unabbreviated text in a tooltip. The Intel and nVidia Card numbers are their product IDs. To find out the related name, look in `/usr/share/misc/pci.ids` (Ubuntu) or `/usr/share/hwdata/pci.ids` (Fedora and Archlinux).
 
-Asus U43Jc - PEGATRON - U43Jc - 1.0 - ASUSTek Inc. - U43Jc - 1.0  
-Dell XPS 15z - Dell Inc. - XXXXXX - A00 - Dell Inc. - Dell System XPS L502X - Not Specified - 0126 - 0df4  
-Lenovo ThinkPad T410 - LENOVO - 2539BW6 - Not Available - LENOVO - 2539BW6 - ThinkPad T410 - 0046 - 0a6c  
-MSI FX700 - MICRO-STAR INTERNATIONAL CO., LTD - MS-1751 - REV:1.0 - MICRO-STAR INTERNATIONAL CO., LTD - MS-1751 - REV:1.0 - 0046 - 0df0  
+<table>
+<tr>
+  <th>Marketing Name</th>
+  <th title="Baseboard manufacturer">BM</th>
+  <th title="Baseboard productname">BP</th>
+  <th title="Baseboard version">BV</th>
+  <th title="System manufacturer">SM</th>
+  <th title="System productname">SP</th>
+  <th title="System version">SV</th>
+  <th>Intel Card</th>
+  <th>nVidia Card</th>
+</tr>
+<tr>
+  <td>Asus U43Jc</td>
+  <td>PEGATRON</td>
+  <td>U43Jc</td>
+  <td>1.0</td>
+  <td>ASUSTek Inc.</td>
+  <td>U43Jc</td>
+  <td>1.0</td>
+  <td>??</td>
+  <td>??</td>
+  <td>
+</tr>
+<tr>
+  <td>Dell XPS 15z</td>
+  <td>Dell Inc</td>
+  <td>XXXXXX</td>
+  <td>A00</td>
+  <td>Dell Inc.</td>
+  <td>Dell System XPS L502X</td>
+  <td>Not Specified</td>
+  <td>0126</td>
+  <td>0df4</td>
+  <td>
+</tr>
+<tr>
+  <td>Lenovo ThinkPad T410</td>
+  <td>LENOVO</td>
+  <td>2539BW6</td>
+  <td>Not Available</td>
+  <td>LENOVO</td>
+  <td>2539BW6</td>
+  <td>ThinkPad T410</td>
+  <td>0046</td>
+  <td>0a6c</td>
+  <td>
+</tr>
+<tr>
+  <td>MSI FX700</td>
+  <td>MICRO-STAR INTERNATIONAL CO., LTD</td>
+  <td>MS-1751</td>
+  <td>REV:1.0</td>
+  <td>MICRO-STAR INTERNATIONAL CO., LTD</td>
+  <td>MS-1751</td>
+  <td>REV:1.0</td>
+  <td>0046</td>
+  <td>0df0</td>
+  <td>
+</tr>
+</table>
 
 If you didn't see your computer in this list, please do the followings and mail the resulting archive to hybrid.graphics@free.fr:
 
-If on Ubuntu :
+If on Ubuntu:
 
     sudo apt-get install acpidump iasl
 
-If on Fedora :
+If on Fedora:
 
     sudo yum install pmtools iasl
 
