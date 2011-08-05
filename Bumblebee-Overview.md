@@ -30,7 +30,7 @@ We should allow for unattended installations and choose sensible defaults.
 - should start X server on request
   - Use a single X server for now, see [issue 8][2]
 - allow for driver switching? (probably not, user should edit configfile and restart bumblebee)
-- automatically shutdown X when unused for <configurable> seconds?
+- automatically shutdown X when unused for *configurable* seconds?
 
  [1]: http://virtualgl.cvs.sourceforge.net/viewvc/virtualgl/vgl/doc/index.html#hd0019
  [2]: https://github.com/Bumblebee-Project/Bumblebee/issues/8
