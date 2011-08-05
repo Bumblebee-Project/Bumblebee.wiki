@@ -52,7 +52,6 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>1.0</td>
   <td>??</td>
   <td>??</td>
-  <td>
 </tr>
 <tr>
   <td>Dell XPS 15z</td>
@@ -64,7 +63,6 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>Not Specified</td>
   <td>0126</td>
   <td>0df4</td>
-  <td>
 </tr>
 <tr>
   <td>Lenovo ThinkPad T410</td>
@@ -76,7 +74,6 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>ThinkPad T410</td>
   <td>0046</td>
   <td>0a6c</td>
-  <td>
 </tr>
 <tr>
   <td>MSI FX700</td>
@@ -88,7 +85,6 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>REV:1.0</td>
   <td>0046</td>
   <td>0df0</td>
-  <td>
 </tr>
 </table>
 
