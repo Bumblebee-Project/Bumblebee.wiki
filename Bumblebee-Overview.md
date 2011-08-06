@@ -3,12 +3,14 @@ This page tries to establish a design for Bumblebee. It's aimed at developers. D
 ## Installation 
 The installation is distinct from configuration because it has to be executed only once.
 
+- clean the mess named bumblebee-enablecard and other unremoved files
+- uninstall previous Bumblebee versions
 - display driver installation (currently nvidia, nouveau as option for the future)
 - (Ubuntu, possibly others?) to avoid breaking the Intel display, set the default GL lib to Mesa
 - virtualgl
 - setup initscript / daemon (for now, it starts the X server)
 - add a group which is allowed to use bumblebee
-- (old approach) add user to sudoers to allow enabling/disabling the X server using the initscript
+- <s>(old approach) add user to sudoers to allow enabling/disabling the X server using the initscript</s>
 
 ### Installation configuration
 - Xorg settings (these should propably be moved to Installation, at leas):
@@ -31,6 +33,18 @@ We should allow for unattended installations and choose sensible defaults.
   - Use a single X server for now, see [issue 8][2]
 - allow for driver switching? (probably not, user should edit configfile and restart bumblebee)
 - automatically shutdown X when unused for *configurable* seconds?
+- initscript starts the bumblebee daemon which is located in `/usr/sbin/bumblebee` or `/usr/local/sbin/bumblebee`.
+- Options for `bumblebee`:
+  - `--version` - prints the version on the first line. License and credits on the next lines
+  - `-d` - this option is passed by the initscript to instruct starting a daemon
+  - If no options are passed, a informational message should be printed. Probably the possible options
+
+## Configuration
+- `/etc/bumblebee` was a file in 1.7.10 and before (PPA 2.2.0 and before), containing the version number like:
+
+    Bumblebee Version: 2.2.0
+  Worst. Decision. Ever. From now on, we'll create a directory for storing configuration files. (`/etc/bumblebee/`)
+  The version will be stored in the daemon file.
 
  [1]: http://virtualgl.cvs.sourceforge.net/viewvc/virtualgl/vgl/doc/index.html#hd0019
  [2]: https://github.com/Bumblebee-Project/Bumblebee/issues/8
