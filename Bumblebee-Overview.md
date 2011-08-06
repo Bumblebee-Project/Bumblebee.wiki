@@ -31,6 +31,7 @@ We should allow for unattended installations and choose sensible defaults.
 ## Daemon
 - should start X server on request
   - Use a single X server for now, see [issue 8][2]
+- Communication is made through a named pipe.
 - allow for driver switching? (probably not, user should edit configfile and restart bumblebee)
 - automatically shutdown X when unused for *configurable* seconds?
 - initscript starts the bumblebee daemon which is located in `/usr/local/sbin/bumblebee`.
