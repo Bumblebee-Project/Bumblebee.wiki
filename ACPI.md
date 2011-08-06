@@ -21,6 +21,7 @@ Clevo W170HR (B7110)
 Dell Latitude E6520 - 01  
 Dell Sytem XPS 15Z - Not Specified  
 Dell Vostro 3500 - A10  
+LG A520-5500 (A520-P.BE51P1-TBD)
 MSI FX 600 MX (MS-16G7 - Ver.001)  
 MSI FX 603 Rev 1.0  
 Samsung SF310-S01  (QX310_QX410_QX510_SF310_SF410_SF510 - 05MX)  
@@ -44,18 +45,18 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
 </tr>
 <tr>
   <td>Asus U43Jc</td>
-  <td>PEGATRON</td>
+  <td>PEGATRON CORPORATION</td>
   <td>U43Jc</td>
   <td>1.0</td>
   <td>ASUSTek Inc.</td>
   <td>U43Jc</td>
   <td>1.0</td>
-  <td>??</td>
-  <td>??</td>
+  <td>0046</td>
+  <td>0a70</td>
 </tr>
 <tr>
-  <td>Dell XPS 15z</td>
-  <td>Dell Inc</td>
+  <td>?</td>
+  <td>Dell Inc.</td>
   <td>XXXXXX</td>
   <td>A00</td>
   <td>Dell Inc.</td>
@@ -63,6 +64,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>Not Specified</td>
   <td>0126</td>
   <td>0df4</td>
+</tr>
+<tr>
+  <td>Dell System XPS 15 L502x</td>
+  <td>Dell Inc.</td>
+  <td>0YR8NN</td>
+  <td>A00</td>
+  <td>Dell Inc.</td>
+  <td>Dell System XPS L502X</td>
+  <td>Not Specified</td>
+  <td>0116</td>
+  <td>0df5</td>
 </tr>
 <tr>
   <td>Lenovo ThinkPad T410</td>
