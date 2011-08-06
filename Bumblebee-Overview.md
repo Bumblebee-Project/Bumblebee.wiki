@@ -33,7 +33,7 @@ We should allow for unattended installations and choose sensible defaults.
   - Use a single X server for now, see [issue 8][2]
 - allow for driver switching? (probably not, user should edit configfile and restart bumblebee)
 - automatically shutdown X when unused for *configurable* seconds?
-- initscript starts the bumblebee daemon which is located in `/usr/sbin/bumblebee` or `/usr/local/sbin/bumblebee`.
+- initscript starts the bumblebee daemon which is located in `/usr/local/sbin/bumblebee`.
 - Options for `bumblebee`:
   - `--version` - prints the version on the first line. License and credits on the next lines
   - `-d` - this option is passed by the initscript to instruct starting a daemon
