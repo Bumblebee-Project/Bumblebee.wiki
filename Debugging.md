@@ -12,6 +12,7 @@ Symptoms:
 - Compositing is disabled
 - Unity fails to work and falls back to Classic Mode (Ubuntu)
 - OpenGL does not work
+- Fan always on, maximum velocity 
 
 Please supply the output of the commands:
 
