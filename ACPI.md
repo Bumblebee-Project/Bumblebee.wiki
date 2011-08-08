@@ -77,6 +77,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0df5</td>
 </tr>
 <tr>
+  <td>Dell System XPS 15 L502x</td>
+  <td>Dell Inc.</td>
+  <td>0NJT03</td>
+  <td>A00</td>
+  <td>Dell Inc.</td>
+  <td>Dell System XPS L502X</td>
+  <td>Not Specified</td>
+  <td>??</td>
+  <td>??</td>
+</tr>
+<tr>
   <td>Lenovo ThinkPad T410</td>
   <td>LENOVO</td>
   <td>2539BW6</td>
