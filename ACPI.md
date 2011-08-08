@@ -84,8 +84,8 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>Dell Inc.</td>
   <td>Dell System XPS L502X</td>
   <td>Not Specified</td>
-  <td>??</td>
-  <td>??</td>
+  <td>0116</td>
+  <td>0df4</td>
 </tr>
 <tr>
   <td>Lenovo ThinkPad T410</td>
