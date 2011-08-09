@@ -44,11 +44,22 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <th>nVidia Card</th>
 </tr>
 <tr>
+  <td>Asus N53SN</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>N53SN</td>
+  <td>1.0</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>N53SN</td>
+  <td>1.0</td>
+  <td>0116</td>
+  <td>0df6</td>
+</tr>
+<tr>
   <td>Asus U43Jc</td>
   <td>PEGATRON CORPORATION</td>
   <td>U43Jc</td>
   <td>1.0</td>
-  <td>ASUSTek Inc.</td>
+  <td>ASUSTeK Computer Inc.</td>
   <td>U43Jc</td>
   <td>1.0</td>
   <td>0046</td>
@@ -108,6 +119,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>REV:1.0</td>
   <td>0046</td>
   <td>0df0</td>
+</tr>
+<tr>
+  <td>Toshiba Qosmio X770</td>
+  <td>TOSHIBA</td>
+  <td>PGRAA</td>
+  <td>1.00</td>
+  <td>TOSHIBA</td>
+  <td>Qosmio X770</td>
+  <td>PSBY5C-01H00Q</td>
+  <td>0116</td>
+  <td>1251</td>
 </tr>
 </table>
 
