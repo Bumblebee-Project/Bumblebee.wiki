@@ -4,7 +4,6 @@ To be able to manage the card at ACPI level, we need to know the model-specific 
 
 Computer for which I have the tables (sorted by manufacturer and then alphabetic order):
 
-Acer 4830TG - V1.05  
 Alienware M14xR1 - A03  
 Asus K73SV - 1.0  
 Asus N53Jf - 1.0  
@@ -40,6 +39,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <th title="System version">SV</th>
   <th>Intel Card</th>
   <th>nVidia Card</th>
+</tr>
+<tr>
+  <td>Acer Aspire 4830TG</td>
+  <td>Acer</td>
+  <td>JM40_HR</td>
+  <td>Base Board Version</td>
+  <td>Acer</td>
+  <td>Aspire 4830TG</td>
+  <td>V1.05</td>
+  <td>0116</td>
+  <td>0df4</td>
 </tr>
 <tr>
   <td>Asus K52Jc</td>
