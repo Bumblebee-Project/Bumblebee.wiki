@@ -13,13 +13,11 @@ Asus N53SN - 1.0
 Asus N71Jv - 1.0  
 Asus P52Jc - 1.0  
 Asus U35JC - 1.0  
-Asus U43Jc - 1.0  
 Asus UL80Jt - 1.0  
 Clevo B5130M  
 Clevo P150HMx  
 Clevo W170HR (B7110)  
 Dell Latitude E6520 - 01  
-Dell Sytem XPS 15Z - Not Specified  
 Dell Vostro 3500 - A10  
 LG A520-5500 (A520-P.BE51P1-TBD)
 MSI FX 600 MX (MS-16G7 - Ver.001)  
@@ -44,6 +42,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <th>nVidia Card</th>
 </tr>
 <tr>
+  <td>Asus K52Jc</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>K52Jc</td>
+  <td>1.0</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>K52Jc</td>
+  <td>1.0</td>
+  <td>0046</td>
+  <td>0a70</td>
+</tr>
+<tr>
   <td>Asus N53SN</td>
   <td>ASUSTeK Computer Inc.</td>
   <td>N53SN</td>
@@ -53,6 +62,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>1.0</td>
   <td>0116</td>
   <td>0df6</td>
+</tr>
+<tr>
+  <td>Asus N55SF</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>N55SF</td>
+  <td>1.0</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>N55SF</td>
+  <td>1.0</td>
+  <td>0116</td>
+  <td>1247</td>
 </tr>
 <tr>
   <td>Asus U43Jc</td>
@@ -66,7 +86,7 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0a70</td>
 </tr>
 <tr>
-  <td>?</td>
+  <td>Dell XPS 15</td>
   <td>Dell Inc.</td>
   <td>XXXXXX</td>
   <td>A00</td>
@@ -77,7 +97,7 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0df4</td>
 </tr>
 <tr>
-  <td>Dell System XPS 15 L502x</td>
+  <td>Dell XPS 15</td>
   <td>Dell Inc.</td>
   <td>0YR8NN</td>
   <td>A00</td>
@@ -88,7 +108,7 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0df5</td>
 </tr>
 <tr>
-  <td>Dell System XPS 15 L502x</td>
+  <td>Dell XPS 15</td>
   <td>Dell Inc.</td>
   <td>0NJT03</td>
   <td>A00</td>
