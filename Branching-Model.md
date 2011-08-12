@@ -94,16 +94,26 @@ When you will be back to the first one, just do `git stash apply` to get your ch
 
 First, switch to the branch to merge in.
 
-Then, do : `git merge --no-ff <branch_to_merge>`
+Then, do : 
 
-After that, you can delete the branch : `git branch -d <branch_merged>`
+`git merge --no-ff <branch_to_merge>`
 
-And you may also want to push the change : `git push <remote> <branch_you_merged_in>`
+After that, you can delete the branch : 
+
+`git branch -d <branch_merged>`
+
+And you may also want to push the change : 
+
+`git push <remote> <branch_you_merged_in>`
 
 ## Delete a local copy of a branch deleted on the remote
 
-When a branch is merged by someone else, if you were having a local copy of this branch, you're still having it. To remove it do : `git branch -r -d <remote>/<branch_to_delete>`
+When a branch is merged by someone else, if you were having a local copy of this branch, you're still having it. To remove it do : 
+
+`git branch -r -d <remote>/<branch_to_delete>`
 
 ## Delete a branch without merging and discard all changes in it
 
-If a branch appears to be a bad idea for a reason or another, you may want to delete it and discard all its changes. In order to do that, just enter : `git branch -D <branch_to_completely_remove>`
+If a branch appears to be a bad idea for a reason or another, you may want to delete it and discard all its changes. In order to do that, just enter : 
+
+`git branch -D <branch_to_completely_remove>`
