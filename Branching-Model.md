@@ -117,3 +117,9 @@ When a branch is merged by someone else, if you were having a local copy of this
 If a branch appears to be a bad idea for a reason or another, you may want to delete it and discard all its changes. In order to do that, just enter : 
 
 `git branch -D <branch_to_completely_remove>`
+
+## Delete a branch on a remote
+
+Please let ArchangeGabriel do this on the team repo (it is here mostly for his deficient memory)
+
+`git push <remote> :heads/<branch_to_delete>`
