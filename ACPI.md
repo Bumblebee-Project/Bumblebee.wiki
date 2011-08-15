@@ -73,6 +73,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0df6</td>
 </tr>
 <tr>
+  <td>Asus N53SV</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>N53SV</td>
+  <td>1.0</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>N53SV</td>
+  <td>1.0</td>
+  <td>0116</td>
+  <td>0df4</td>
+</tr>
+<tr>
   <td>Asus N55SF</td>
   <td>ASUSTeK Computer Inc.</td>
   <td>N55SF</td>
