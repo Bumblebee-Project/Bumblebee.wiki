@@ -9,6 +9,7 @@ The below distributions are supported by the following developers.
 - MrMEEE
 - Lekensteyn
 - ArchangeGabriel
+- glyptostroboides
 
 ### OpenSUSE
 - Ximi1970
