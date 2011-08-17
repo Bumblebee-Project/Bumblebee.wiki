@@ -16,14 +16,26 @@ As one of the developers said about the present state of power management under 
 
 **Lekensteyn**
 
-> Okay, let's assume a building with windows, those windows are dirty and needs to be cleaned, otherwise you won't see the sun. Now, someone decided to use a rock to clean the window, different things may happen:
-
+> Okay, let's assume a building with dirty windows. You'd like to see more sun
+> and therefore asks a worker to hire someone to get that job done. The worker
+> has never learnt how to clean a dirty window properly, but guess that a rock
+> might be the right way to do it. He asks a kid to try cleaning the window
+> with a rock. Now, different things may happen:
+>
 > * the window gets scratched and it even gets more darky
-> * the window breaks and the sun can shine
+> * the window breaks and nothing blocks the sun anymore
+>
+> In the first case, it has gotten worse. That's the "Module not found" horror
+> and suspend/ lock up issues. In the second case, you won't guess that something
+> is wrong because you achieved your goal: the sunshine is better. Anyway, the
+> right solution is obviously cleaning the window with a cloth but not before the
+> window is repaired, which is our current task.
 
-> In the first case, you'll notice it. That's the "Module not found" horror and suspend/locking issues. In the second case, you won't guess that anything is wrong because you achieved your goal: the sun shines. Anyway, the right solution is obviously cleaning the window with a cloth but not before the window is repaired, that's our current task...
-</blockquote>
+The ACPI call methods are rocks and "you" is you (surprise!). The kid is just a
+messenger, the `acpi_call` module. That worker is the Bumblebee developer team.
 
-The current acpi_call methods are using a rock
+We need to learn about ACPI which can be done by reading the [ACPI spec][2]
+(731 pages) and analysing .dsl files.
 
  [1]: irc://irc.freenode.net/bumblebee
+ [2]: http://www.acpi.info/spec.htm
