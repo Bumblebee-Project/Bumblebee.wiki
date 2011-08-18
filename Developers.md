@@ -9,7 +9,7 @@ The below distributions are supported by the following developers.
 - MrMEEE
 - Lekensteyn
 - ArchangeGabriel
-- glyptostroboides
+- glyptostroboides (Bumblebee UI)
 
 ### OpenSUSE
 - Ximi1970
