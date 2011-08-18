@@ -172,6 +172,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0a6c</td>
 </tr>
 <tr>
+  <td>Medion Erazer X6816</td>
+  <td>Medion</td>
+  <td>X6816</td>
+  <td>1.0</td>
+  <td>Medion</td>
+  <td>X6816</td>
+  <td>1.0</td>
+  <td>0116</td>
+  <td>0dce</td>
+</tr>
+<tr>
   <td>MSI FX700</td>
   <td>MICRO-STAR INTERNATIONAL CO., LTD</td>
   <td>MS-1751</td>
