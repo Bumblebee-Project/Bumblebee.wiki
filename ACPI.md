@@ -194,6 +194,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0df0</td>
 </tr>
 <tr>
+  <td>Samsung RF711</td>
+  <td>SAMSUNG ELECTRONICS CO., LTD.</td>
+  <td>RF511_RF411_RF711</td>
+  <td>10HX</td>
+  <td>SAMSUNG ELECTRONICS CO., LTD.</td>
+  <td>RF511_RF411_RF711</td>
+  <td>10HX</td>
+  <td>0116</td>
+  <td>0df4</td>
+</tr>
+<tr>
   <td>Toshiba Qosmio X770</td>
   <td>TOSHIBA</td>
   <td>PGRAA</td>
