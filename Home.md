@@ -9,7 +9,6 @@ This wiki is under construction, you are most welcome to share your knowledge!
 * [[ACPI]]
 * [[ACPI Removed]]
 * [[Reporting Issues]]
-* [[Debugging]]
 * [[Developers]]
 
 Targeted at developers:
