@@ -135,8 +135,8 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>CLEVO CO.</td>
   <td>W150HRM</td>
   <td>N/A</td>
-  <td>0126</td>
-  <td>0df4</td>
+  <td>0116</td>
+  <td>0dce</td>
 </tr>
 <tr>
   <td>Dell XPS 15</td>
