@@ -14,7 +14,6 @@ This wiki is under construction, you are most welcome to share your knowledge!
 
 Targeted at developers:
 
-* [[ToDo]]
 * [[Coding Standards]]
 * [[Branching Model]]
 * [[Bumblebee Overview]]
