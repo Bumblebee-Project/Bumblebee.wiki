@@ -128,6 +128,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0df4</td>
 </tr>
 <tr>
+  <td>Clevo W150HRM / Sager NP5165</td>
+  <td>CLEVO CO.</td>
+  <td>W150HRM</td>
+  <td>N/A</td>
+  <td>CLEVO CO.</td>
+  <td>W150HRM</td>
+  <td>N/A</td>
+  <td>0126</td>
+  <td>0df4</td>
+</tr>
+<tr>
   <td>Dell XPS 15</td>
   <td>Dell Inc.</td>
   <td>XXXXXX</td>
