@@ -10,11 +10,10 @@ The installation is distinct from configuration because it has to be executed on
 - (Ubuntu, possibly others?) to avoid breaking the Intel display, set the default GL lib to Mesa
 - setup initscript that starts the daemon (`bumblebee -d`)
 - add a group which is allowed to use bumblebee and instruct users to add themselves to it (XXX: do we need to add users from a certain group to it?)
-- <s>(old approach) add user to sudoers to allow enabling/disabling the X server using the initscript</s>
 
 ### Installation configuration
 - Xorg settings (these should propably be moved to Installation, at leas):
- - <s>`ConnectedMonitor` setting, known values: `CRT-0`, `DFP-0`</s> `ConnectedMonitor "DFP,CRT"` works fine
+ - <s>`ConnectedMonitor` setting, known values: `CRT-x`, `DFP-x`</s> `ConnectedMonitor "DFP"` works fine as VirtualGL is faking a CRT screen if needed. Maybe removing this option entirely could be working.
  - `BusID` setting, should be the PCI Bus ID of the nVidia card
 
 ### Runtime configuration
@@ -25,10 +24,6 @@ We should allow for unattended installations and choose sensible defaults.
    values: `yuv`, `jpeg`, `proxy` (VGL default), `xv` (BB default), `rgb`
  - `VGL_DISPLAY` sets the X display to be used (this display is started by
    Bumblebee)
- - `VGL_READBACK` - "Specify the method used by VirtualGL to read back the 3D
-   pixels from the 3D graphics hardware" (???)
- - `VGL_LOG` - set to `/dev/null` to discard all VGL messages, an empty value
-   should default to outputting to stderr
 - Bumblebee-specific stuff:
  - `ECO_MODE` - if not connected to a power supply, new programs do not use the
    nvidia card when `ECO_MODE` is set to `1`.
