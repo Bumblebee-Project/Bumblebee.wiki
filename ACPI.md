@@ -251,32 +251,3 @@ Please copy the name of the archive in the mail's subject (to help me sort them)
     lspci -vnnn | perl -lne 'print if /^\d+\:.+(\''[\S+\:\S+\])/' | grep VGA
 
 Please also precise the marketing reference of your computer (name under which you bought it).
-
-***
-### Issues
-As of August 1st, 2011, there are [many][1] [open][2] [issues][3] with messages like:
-
-    acpi_call: Calling \_SB.PCI0.PEG0.PEGP._ON
-    acpi_call: Call successful: {[stripped]
-    nvidia 0000:01:00.0: power state changed by ACPI to D0
-    nvidia 0000:01:00.0: power state changed by ACPI to D0
-    nvidia 0000:01:00.0: enabling device (0006 -> 0007)
-    nvidia 0000:01:00.0: PCI INT A -> GSI 16 (level, low) -> IRQ 16
-    nvidia 0000:01:00.0: setting latency timer to 64
-    vgaarb: device changed decodes: PCI:0000:01:00.0,olddecodes=none,decodes=none:owns=none
-    NVRM: The NVIDIA GPU 0000:01:00.0 (PCI ID: 10de:0df5) installed
-    NVRM: in this system is not supported by the 280.11 NVIDIA Linux
-    NVRM: graphics driver release.  Please see 'Appendix A -
-    NVRM: Supported NVIDIA GPU Products' in this release's README,
-    NVRM: available on the Linux graphics driver download page at
-    NVRM: www.nvidia.com.
-    nvidia 0000:01:00.0: PCI INT A disabled
-    nvidia: probe of 0000:01:00.0 failed with error -1
-    NVRM: The NVIDIA probe routine failed for 1 device(s).
-    NVRM: None of the NVIDIA graphics adapters were initialized!
-Some even experience lockups (one user [reported][4] it, unconfirmed)
-
- [1]: https://github.com/MrMEEE/bumblebee/issues/502
- [2]: https://github.com/MrMEEE/bumblebee/issues/540
- [3]: https://github.com/MrMEEE/bumblebee/issues/537
- [4]: https://github.com/MrMEEE/bumblebee/issues/539
