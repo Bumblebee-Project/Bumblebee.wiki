@@ -1,4 +1,4 @@
-Work in progress... soon be ready.
+Work in progress... soon will be ready.
 
 We now have a configurable installer that can be used as stand-alone installer for Bumblebee and also can be used to package bumblebee for distribution.
 
@@ -26,7 +26,7 @@ The installer is divided into steps and has several configurable variables to ma
 
 Variables like paths are fully configurable giving arguments to the installer, but be aware that the stage "DISTRO/setvars" may overwrite them. See Varaibles below.
 
-### Stages
+## Stages
 
 The installer has several stages, each stage performs specific tasks. This is a list of those stages and a brief explanation of what they do:
 
