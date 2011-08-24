@@ -27,7 +27,7 @@ Since August 5th, additional information have been requested. Those submissions 
 
 Hover over the table header for showing the unabbreviated text in a tooltip. The Intel and nVidia Card numbers are their product IDs. To find out the related name, look in `/usr/share/misc/pci.ids` (Ubuntu) or `/usr/share/hwdata/pci.ids` (Fedora and Archlinux).
 
-If you didn't see your computer in this list, please do the followings and mail the resulting archive to hybrid.graphics@free.fr:
+If you didn't see your computer in this list (please check each value), please do the followings and mail the resulting archive to hybrid.graphics@free.fr:
 
 <table>
 <tr>
@@ -161,6 +161,17 @@ If you didn't see your computer in this list, please do the followings and mail 
   <td>Not Specified</td>
   <td>0116</td>
   <td>0df5</td>
+</tr>
+<tr>
+  <td>Dell Latitude E6420</td>
+  <td>Dell Inc.</td>
+  <td>032T9K</td>
+  <td>A01</td>
+  <td>Dell Inc.</td>
+  <td>Latitude E6420</td>
+  <td>01</td>
+  <td>0126</td>
+  <td>1056</td>
 </tr>
 <tr>
   <td>Dell XPS 15</td>
