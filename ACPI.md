@@ -62,6 +62,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0a70</td>
 </tr>
 <tr>
+  <td>Asus K53SJ</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>K53SJ</td>
+  <td>1.0</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>K53SJ</td>
+  <td>1.0</td>
+  <td>0116</td>
+  <td>1050</td>
+</tr>
+<tr>
   <td>Asus N53SN</td>
   <td>ASUSTeK Computer Inc.</td>
   <td>N53SN</td>
@@ -137,6 +148,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>N/A</td>
   <td>0116</td>
   <td>0dce</td>
+</tr>
+<tr>
+  <td>Dell Inspiron 15R/N5110</td>
+  <td>Dell Inc.</td>
+  <td>0HVRTT</td>
+  <td>A05</td>
+  <td>Dell Inc.</td>
+  <td>Inspiron N5110</td>
+  <td>Not Specified</td>
+  <td>0116</td>
+  <td>0df5</td>
 </tr>
 <tr>
   <td>Dell XPS 15</td>
