@@ -27,6 +27,8 @@ Since August 5th, additional information have been requested. Those submissions 
 
 Hover over the table header for showing the unabbreviated text in a tooltip. The Intel and nVidia Card numbers are their product IDs. To find out the related name, look in `/usr/share/misc/pci.ids` (Ubuntu) or `/usr/share/hwdata/pci.ids` (Fedora and Archlinux).
 
+If you didn't see your computer in this list, please do the followings and mail the resulting archive to hybrid.graphics@free.fr:
+
 <table>
 <tr>
   <th>Marketing Name</th>
@@ -229,10 +231,10 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
 <tr>
   <td>Samsung RF711</td>
   <td>SAMSUNG ELECTRONICS CO., LTD.</td>
-  <td>RF511_RF411_RF711</td>
+  <td>RF511_RF411 _RF711</td>
   <td>10HX</td>
   <td>SAMSUNG ELECTRONICS CO., LTD.</td>
-  <td>RF511_RF411_RF711</td>
+  <td>RF511_RF411 _RF711</td>
   <td>10HX</td>
   <td>0116</td>
   <td>0df4</td>
@@ -249,8 +251,6 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>1251</td>
 </tr>
 </table>
-
-If you didn't see your computer in this list, please do the followings and mail the resulting archive to hybrid.graphics@free.fr:
 
 If on Ubuntu:
 
