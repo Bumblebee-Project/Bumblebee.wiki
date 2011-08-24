@@ -4,6 +4,28 @@ We now have a configurable installer that can be used as stand-alone installer f
 
 ## About the installer and it's usage
 
+The installer is divided into steps and has several configurable variables to make it as flexible as possible. Each stage is grouped into categories according to their task. Some stages can be skipped. For a description of each stage see "Stages" below.
+
+##### Stages and their groups
+
+- setvars
+- checkprivileges [precheck]
+- builddir [build]
+- determinedistro [precheck, build, install, postconfig]
+- DISTRO/setvars [precheck, build, install, postconfig]
+- detectoldversion [precheck]
+- welcome
+- DISTRO/checkdependencies [precheck]
+- uninstall
+- buildfiles [build]
+- copyfiles [install]
+- createuninstaller [installuninst]
+- configure [postconfig]
+- DISTRO/configure [postconfig]
+- finish
+
+Variables like paths are fully configurable giving arguments to the installer, but be aware that the stage "DISTRO/setvars" may overwrite them. See Varaibles below.
+
 ### Stages
 
 The installer has several stages, each stage performs specific tasks. This is a list of those stages and a brief explanation of what they do:
