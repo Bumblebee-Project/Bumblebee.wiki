@@ -16,3 +16,4 @@ Targeted at developers:
 * [[Coding Standards]]
 * [[Branching Model]]
 * [[Bumblebee Overview]]
+* [[About the installer and packaging]]
