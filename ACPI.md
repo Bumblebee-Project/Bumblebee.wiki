@@ -53,6 +53,17 @@ If you didn't see your computer in this list (please check each value), please d
   <td>0df4</td>
 </tr>
 <tr>
+  <td>Asus EeePC 1215N</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>1215N</td>
+  <td>x.xx</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>1215N</td>
+  <td>x.x</td>
+  <td>a001</td>
+  <td>0a76</td>
+</tr>
+<tr>
   <td>Asus K52Jc</td>
   <td>ASUSTeK Computer Inc.</td>
   <td>K52Jc</td>
