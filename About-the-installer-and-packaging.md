@@ -26,6 +26,44 @@ The installer is divided into steps and has several configurable variables to ma
 
 Variables like paths are fully configurable giving arguments to the installer, but be aware that the stage "DISTRO/setvars" may overwrite them. See Varaibles below.
 
+##### Directory tree variables
+
+- DESTDIR
+- INITDIR
+- LIBDIR
+- BINDIR
+- SBINDIR
+
+Those are variables where the installer will copy files into. To make a package use these variables to put the files in a directory structure that fits the one of your distribution.
+
+The DESTDIR variable will be your "root" (/) and your start point for the directory tree. All other directories will be relative to that path. This directory must exist.
+
+INITDIR will be the place where the handler will be copied. It defaults to `/etc/init.d/` and is where the system will find the means to start/stop the daemon automatically.
+
+LIBDIR is the path where the `common-functions` and `common-paths` files are copied. It defaults to `/usr/local/lib/bumblebee`.
+
+BINDIR will be the path where all executable files are copied (except the daemon binary). It defaults to `/usr/local/bin`.
+
+SBINDIR will be the path where the daemon binary is copied. It defaults to `/usr/local/sbin`.
+
+## Packaging
+
+Here is a practical example of how you can package Bumblebee. Most GNU/Linux distributions need to store a directory tree in some directory to be compressed with the binaries in their final destination. All the configuration for the specific machine is made afterwards. So if your distribution is not supported yet by the installer you must skip the "determinedistro" stage and set the variables manually. Also you must skip the "checkdependencies" stage as the packages names and package query are distro-dependent, the package manager of your distro must handle that (you must specify the dependencies yourself). You might want to skip the "uninstall" stage as the package manager should handle it. Then you must set the variables.
+
+Here is an example on ArchLinux:
+
+- Actions to perform (groups of stages): build, install
+- Stages to skip (this will skip only stages that are in the 'actions' list): uninstall, welcome, finish
+
+Directories (the DESTDIR is set to an existent temporary directory):
+
+- INITDIR = `etc/rc.d`
+- LIBDIR = `usr/lib/bumblebee`
+- BINDIR = `usr/bin`
+- SBINDIR = `usr/sbin`
+
+Then the configuration for specific user/distro should be made with the proper maintainer script. Take a look at the source of the "configure" stage for a guide on it.
+
 ## Stages
 
 The installer has several stages, each stage performs specific tasks. This is a list of those stages and a brief explanation of what they do:
