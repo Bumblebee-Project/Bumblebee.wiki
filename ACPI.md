@@ -86,6 +86,17 @@ If you didn't see your computer in this list (please check each value), please d
   <td>1050</td>
 </tr>
 <tr>
+  <td>Asus K53SV</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>K53SV</td>
+  <td>1.0</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>K53SV</td>
+  <td>1.0</td>
+  <td>0116</td>
+  <td>0df4</td>
+</tr>
+<tr>
   <td>Asus N53SN</td>
   <td>ASUSTeK Computer Inc.</td>
   <td>N53SN</td>
