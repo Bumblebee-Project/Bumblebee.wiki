@@ -1,6 +1,6 @@
-This article is WIP, please discuss at issue [#520](https://github.com/MrMEEE/bumblebee/issues/520).
+From discussion in issue [#520](https://github.com/MrMEEE/bumblebee/issues/520).
 
-This is the branching model for Bumblebee developpement. Please read [this](http://nvie.com/posts/a-successful-git-branching-model/).
+This is the branching model for Bumblebee developpement. Please read [this](http://nvie.com/posts/a-successful-git-branching-model/). (It will be writed here in function of our needs)
 
 # master
 
@@ -92,25 +92,27 @@ When you will be back to the first one, just do `git stash apply` to get your ch
 
 ## Merge a branch
 
+In order to merge back a branch, please first merge the branch you want to merge back in into the branch you want to merge back. The below procedure is talking about merging globally.
+
 First, switch to the branch to merge in.
 
 Then, do : 
 
 `git merge --no-ff <branch_to_merge>`
 
-After that, you can delete the branch : 
-
-`git branch -d <branch_merged>`
-
 And you may also want to push the change : 
 
 `git push <remote> <branch_you_merged_in>`
 
-## Delete a local copy of a branch deleted on the remote
+## Delete a local copy of a branch
 
-When a branch is merged by someone else, if you were having a local copy of this branch, you're still having it. To remove it do : 
+When a branch is merged back and deleted on the server, if you were having a local copy of this branch, you're still having it. To remove it do : 
 
 `git branch -r -d <remote>/<branch_to_delete>`
+
+In case of error (it can happen with problem on the remote), just run : 
+
+`git branch -d <branch_to_delete>`
 
 ## Delete a branch without merging and discard all changes in it
 
