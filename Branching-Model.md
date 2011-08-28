@@ -92,7 +92,7 @@ When you will be back to the first one, just do `git stash apply` to get your ch
 
 ## Merge a branch
 
-In order to merge back a branch, please first merge the branch you want to merge back in into the branch you want to merge back. The below procedure is talking about merging globally.
+The below procedure is talking about merging globally.
 
 First, switch to the branch to merge in.
 
@@ -103,6 +103,25 @@ Then, do :
 And you may also want to push the change : 
 
 `git push <remote> <branch_you_merged_in>`
+
+### Prcedure to merge into a main branch (master/develop)
+
+In order to make a clean merge back into these main branches is preferable to do some extra steps:
+
+First switch to the feature branch you want to merge back:
+
+`git checkout <feature-branch>`
+
+Then merge the main branch (develop/master) into the feature branch:
+
+`git merge --no-ff <main-branch>`
+
+Resolve any conflicts, test the code and then merge the branch back into the main:
+
+`git checkout <main-branch>`
+`git merge --no-ff <feature-branch>`
+
+This way all conflicts can be resolved and the test are made in the feature branch keeping the main branch as clean as possible.
 
 ## Delete a local copy of a branch
 
