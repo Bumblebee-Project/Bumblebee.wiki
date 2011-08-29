@@ -196,6 +196,17 @@ If you didn't see your computer in this list (please check each value), please d
   <td>1056</td>
 </tr>
 <tr>
+  <td>Dell Vostro 3750</td>
+  <td>Dell Inc.</td>
+  <td>0VP036</td>
+  <td>A00</td>
+  <td>Dell Inc.</td>
+  <td>Dell System Vostro 3750</td>
+  <td>Not Specified</td>
+  <td>0116</td>
+  <td>0df5</td>
+</tr>
+<tr>
   <td>Dell XPS 15z</td>
   <td>Dell Inc.</td>
   <td>060G42</td>
