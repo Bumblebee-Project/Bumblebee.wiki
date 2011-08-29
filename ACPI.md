@@ -273,6 +273,17 @@ If you didn't see your computer in this list (please check each value), please d
   <td>0dce</td>
 </tr>
 <tr>
+  <td>MSI FR600 3D</td>
+  <td>Micro-Star International Co., Ltd</td>
+  <td>MS-16G1</td>
+  <td>Ver.001</td>
+  <td>Micro-Star International Co., Ltd</td>
+  <td>MS-16G1</td>
+  <td>Ver.001</td>
+  <td>0046</td>
+  <td>0a35</td>
+</tr>
+<tr>
   <td>MSI FX700</td>
   <td>MICRO-STAR INTERNATIONAL CO., LTD</td>
   <td>MS-1751</td>
