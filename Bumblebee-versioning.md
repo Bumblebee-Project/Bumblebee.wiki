@@ -1,5 +1,5 @@
-# Bumblebee versionning
-## General versionning
+# Bumblebee versioning
+## General versioning
 
 Bumblebee version are numbered x.y.z-n, where:
 
@@ -13,10 +13,10 @@ After that, we've got:
 
 * n increases when a distro specific fix (e.g. alternatives in Ubuntu) is released and starts at 1 each times z increments
 
-## Versionning in Ubuntu PPAs
+## Versioning in Ubuntu PPAs
 ### Stable PPA
 
-Bumblebee version are nammed x.y.z-n~distroppam, where:
+Bumblebee version are named x.y.z-n~distroppam, where:
 
 * x, y, z and n are as above  
 * distro is lucid, maverick, natty or oneiric  
@@ -24,7 +24,7 @@ Bumblebee version are nammed x.y.z-n~distroppam, where:
 
 ### Dev PPA
 
-Bumblebee version are nammed x.y.z-n+gityyyymmdd.gitrevision~distroppam, where:
+Bumblebee version are named x.y.z-n+gityyyymmdd.gitrevision~distroppam, where:
 
 * x and y are for the using the next release number (e.g. if stable is 2.4, dev is 2.5 or 3.0)  
 * z is constant to 0 here (bug fixes here are part of the development)  
