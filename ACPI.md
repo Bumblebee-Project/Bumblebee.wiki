@@ -53,6 +53,17 @@ If you didn't see your computer in this list (please check each value), please d
   <td>0df4</td>
 </tr>
 <tr>
+  <td>Acer Aspire 5742G</td>
+  <td>Acer</td>
+  <td>Aspire 5742G</td>
+  <td>V1.15</td>
+  <td>Acer</td>
+  <td>Aspire 5742G</td>
+  <td>V1.15</td>
+  <td>0046</td>
+  <td>0df4</td>
+</tr>
+<tr>
   <td>Asus EeePC 1215N</td>
   <td>ASUSTeK Computer Inc.</td>
   <td>1215N</td>
