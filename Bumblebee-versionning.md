@@ -1,6 +1,4 @@
-#Versionning and changelog
-
-# Bumblebee Versionning
+# Bumblebee versionning
 ## General versionning
 
 Bumblebee version are numbered x.y.z-n, where:
@@ -37,5 +35,3 @@ Bumblebee version are nammed x.y.z-n+gityyyymmdd.gitrevision~distroppam, where:
 * gitrevision is ... git revision !  
 * distro is as above  
 * m is incremented if there is change in the build script specific to dev branch and restarts when we release the version (in order to track the number of changes done to the build script while developing a version)
-
-# Full changelog (to come)
