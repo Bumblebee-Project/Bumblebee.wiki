@@ -306,12 +306,12 @@ If you didn't see your computer in this list (please check each value), please d
   <td>0df0</td>
 </tr>
 <tr>
-  <td>MSI GE620/FX620DX</td>
+  <td>MSI GE620 / FX620DX</td>
   <td>Micro-Star International</td>
-  <td>GE620/FX620DX</td>
+  <td>GE620/ FX620DX</td>
   <td>To be filled by O.E.M.</td>
   <td>Micro-Star International</td>
-  <td>GE620/FX620DX</td>
+  <td>GE620/ FX620DX</td>
   <td>To be filled by O.E.M.</td>
   <td>0116</td>
   <td>0df4</td>
