@@ -17,3 +17,4 @@ Targeted at developers:
 * [[Branching Model]]
 * [[Bumblebee Overview]]
 * [[About the installer and packaging]]
+* [[Bumblebee Versioning]]
