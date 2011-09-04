@@ -16,7 +16,6 @@ Clevo B5130M
 Clevo P150HMx  
 Clevo W170HR (B7110)  
 Dell Latitude E6520 - 01  
-Dell Vostro 3500 - A10  
 LG A520-5500 (A520-P.BE51P1-TBD)  
 MSI FX 600 MX (MS-16G7 - Ver.001)  
 MSI FX 603 Rev 1.0  
@@ -205,6 +204,17 @@ If you didn't see your computer in this list (please check each value), please d
   <td>01</td>
   <td>0126</td>
   <td>1056</td>
+</tr>
+<tr>
+  <td>Dell Vostro 3500</td>
+  <td>Dell Inc.</td>
+  <td>0NVXFV</td>
+  <td>A10</td>
+  <td>Dell Inc.</td>
+  <td>Vostro 3500</td>
+  <td>A10</td>
+  <td>0046</td>
+  <td>0a75</td>
 </tr>
 <tr>
   <td>Dell Vostro 3750</td>
