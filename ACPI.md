@@ -63,6 +63,17 @@ If you didn't see your computer in this list (please check each value), please d
   <td>0df4</td>
 </tr>
 <tr>
+  <td>Acer Aspire 7739ZG</td>
+  <td>Acer</td>
+  <td>HMA71_CP- Type2</td>
+  <td>Board Version</td>
+  <td>Acer</td>
+  <td>Acer-Aspire 7739ZG</td>
+  <td>V1.00</td>
+  <td>0046</td>
+  <td>1050</td>
+</tr>
+<tr>
   <td>Asus EeePC 1215N</td>
   <td>ASUSTeK Computer Inc.</td>
   <td>1215N</td>
@@ -140,6 +151,17 @@ If you didn't see your computer in this list (please check each value), please d
   <td>1247</td>
 </tr>
 <tr>
+  <td>Asus N73SV</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>N73SV</td>
+  <td>1.0</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>N73SV</td>
+  <td>1.0</td>
+  <td>0116</td>
+  <td>0df4</td>
+</tr>
+<tr>
   <td>Asus U31SD</td>
   <td>ASUSTeK Computer Inc.</td>
   <td>U31SD</td>
@@ -204,6 +226,17 @@ If you didn't see your computer in this list (please check each value), please d
   <td>01</td>
   <td>0126</td>
   <td>1056</td>
+</tr>
+<tr>
+  <td>Dell Precision M4600</td>
+  <td>Dell Inc.</td>
+  <td>08V9YG</td>
+  <td>A00</td>
+  <td>Dell Inc.</td>
+  <td>Precision M4600</td>
+  <td>01</td>
+  <td>0126</td>
+  <td>0dda</td>
 </tr>
 <tr>
   <td>Dell Vostro 3500</td>
