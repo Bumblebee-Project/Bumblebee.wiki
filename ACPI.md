@@ -362,12 +362,12 @@ To gather the information, run:
 
     mkdir ~/acpiinfo ; cd ~/acpiinfo
     sudo acpidump > acpidump.txt
-    sudo acpixtract acpidump.txt
-    ls *.dat | while read i; do iasl -d "${i}"; done && name=`sudo dmidecode -s baseboard-manufacturer`-`sudo dmidecode -s baseboard-product-name`-`sudo dmidecode -s baseboard-version`-`sudo dmidecode -s system-manufacturer`-`sudo dmidecode -s system-product-name`-`sudo dmidecode -s system-version`
-    mkdir "${name}" && cp *.dsl "${name}"/ && tar czf "${name}.tar.gz" "${name}"/ && ls -l "$( pwd )/${name}".tar.gz
+    acpixtract acpidump.txt
+    ls *.dat | while read i; do iasl -d "$i"; done && name=`sudo dmidecode -s baseboard-manufacturer`-`sudo dmidecode -s baseboard-product-name`-`sudo dmidecode -s baseboard-version`-`sudo dmidecode -s system-manufacturer`-`sudo dmidecode -s system-product-name`-`sudo dmidecode -s system-version`
+    mkdir "$name" && cp *.dsl "$name" && tar czf "$name.tar.gz" "$name" && ls -l "$PWD/$name.tar.gz"
 
 Please copy the name of the archive in the mail's subject (to help me sort them) and add in your mail the result of the following command:
 
-    lspci -vnnn | perl -lne 'print if /^\d+\:.+(\''[\S+\:\S+\])/' | grep VGA
+    lspci -vnn | grep '\[030[02]\]'
 
 Please also precise the marketing reference of your computer (name under which you bought it).
