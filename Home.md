@@ -18,3 +18,4 @@ Targeted at developers:
 * [[Bumblebee Overview]]
 * [[About the installer and packaging]]
 * [[Bumblebee Versioning]]
+* [[ACPI for Developers]]
