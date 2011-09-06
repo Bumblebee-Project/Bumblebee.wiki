@@ -368,6 +368,6 @@ To gather the information, run:
 
 Please copy the name of the archive in the mail's subject (to help me sort them) and add in your mail the result of the following command:
 
-    lspci -vnn | grep '\[030[02]\]'
+    lspci -vnn | grep '\''[030[02]\]'
 
 Please also precise the marketing reference of your computer (name under which you bought it).
