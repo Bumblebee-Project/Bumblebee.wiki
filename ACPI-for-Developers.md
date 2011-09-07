@@ -68,6 +68,10 @@ Resources:
 
 ### ACPI and the nvidia card
 
+(Refer to Section 9.14.1: _DSM (Device Specific Method))
+(Refer to Appendix A, Section 6: Display Device Class)
+(Refer to Appendix B: ACPI Extensions for Display Adapters)
+
 What is interesting us here is theorically DSDT and SSDTs (there may be more than one SSDT table for a single computer), so we already started gathering those.
 
 For now, we never see any card supporting D1 and D2. So, our goal here is to be able to switch between D0 and D3.
