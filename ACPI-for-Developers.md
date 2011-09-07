@@ -31,17 +31,17 @@ The language is compiled into AML (ACPI Machine Language) in a lot of tables, so
 
  - RSDP (Root System Description Pointer)
  - RSDT (Root System Description Table)
- - DSDT (Differentiated System Description Table)
+ - DSDT (Differentiated System Description Table). This table contains the primary AML code for the system.
  - XSDT (Extended System Description Table)
- - FADT (Fixed ACPI Description Table)
- - FACS (Firmware ACPI Control Structure)
+ - FADT (Fixed ACPI Description Table, signature "FACP"). This table contains configuration information about the ACPI hardware and pointers to the FACS and DSDT tables.
+ - FACS (Firmware ACPI Control Structure). This table contains the OS-to-firmware interface including the firmware waking vector and the Global Lock.
  - SBST (Smart Battery Table)
  - ECDT (Embedded Controller Boot Resources Table)
  - MADT (Multiple APIC Description Table)
  - SRAT (System Resource Affinity Table)
  - SLIT (System Locality Distance Information Table)
  - SLIC (Software Licensing Description Table)
- - SSDT (Secondary System Descriptor Tables)
+ - SSDT (Secondary System Descriptor Tables). Contains additional AML code
  - THRM (CPU Thermal)
 
 (Note (ArchangeGabriel) : I will add infos on these tables in the future, and also explain how to get them)
@@ -59,6 +59,14 @@ In ASL, there are two different things :
   - String : never seen any as of today
 
 All of those things are having a name of maximum four latin caracters or _ (e.g. FUNC, VAR, but also _VAR, ...).
+
+
+### Methods
+- `_REG` - initialize all Operation Regions
+- `_STA`, `_INI` - initialize Device, Processor and Thermal objects. If there is no `_INI` method, `_STA` won't be considered
+- `_PRW` - identify and define GPEs (General Purpose Event) that are used for wake events (suspend etc?)
+- `_HID` - get hardware ID, "PNP0A03" is PCI Root Bridge, "PNP0A08" for PCI Express)
+
 
 Resources:
 
