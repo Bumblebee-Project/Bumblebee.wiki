@@ -396,8 +396,11 @@ To gather the information, run:
     mkdir ~/acpiinfo ; cd ~/acpiinfo
     sudo acpidump > acpidump.txt
     acpixtract acpidump.txt
-    ls *.dat | while read i; do iasl -d "$i"; done && name=`sudo dmidecode -s baseboard-manufacturer`-`sudo dmidecode -s baseboard-product-name`-`sudo dmidecode -s baseboard-version`-`sudo dmidecode -s system-manufacturer`-`sudo dmidecode -s system-product-name`-`sudo dmidecode -s system-version`
-    mkdir "$name" && cp *.dsl "$name" && tar czf "$name.tar.gz" "$name" && ls -l "$PWD/$name.tar.gz"
+    ls *.dat | while read i; do iasl -d "$i"; done
+    : > dmidecode.txt
+    for key in baseboard-manufacturer baseboard-product-name baseboard-version system-manufacturer system-product-name system-version; do printf "%-22s: %s\n" $key "$(sudo dmidecode -s $key)" >> dmidecode.txt; done
+    name="$(cut -d: -f2- dmidecode.txt | sed 's/ *$//;s/^ *//;s/[^A-Za-z0-9.,-]/_/g' | tr '\n' - | sed 's/-$//')"
+    mkdir "$name" && cp *.dsl *.txt "$name" && tar czf "$name.tar.gz" "$name" && ls -l "$PWD/$name.tar.gz"
 
 Please copy the name of the archive in the mail's subject (to help me sort them) and add in your mail the result of the following command:
 
