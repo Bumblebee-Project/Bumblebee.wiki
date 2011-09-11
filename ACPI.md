@@ -41,6 +41,17 @@ If you didn't see your computer in this list (please check each value), please d
   <th>nVidia Card</th>
 </tr>
 <tr>
+  <td>Alienware M11x R3</td>
+  <td>Alienware</td>
+  <td>M11xR3</td>
+  <td>A03</td>
+  <td>Alienware</td>
+  <td>M11xR3</td>
+  <td>A03</td>
+  <td>0116</td>
+  <td>0df4</td>
+</tr>
+<tr>
   <td>Acer Aspire 4830TG</td>
   <td>Acer</td>
   <td>JM40_HR</td>
