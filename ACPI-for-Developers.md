@@ -93,7 +93,14 @@ After analyzing some tables, there are some things to know :
  - You must never try to set a device to a state it is already in !!! Normally, level 4 calls, if triggered as they should be, should be verifying that. Asking a card to go to D3 when already in could lead to crash, unability to use the card, ...
  - We should power on the card before switching off or before going to sleep (for the computer, not you :P) because it can leads to some problems else.
 
-I'm doing that on my free time for my tables in order to understand how it works.
+### Tools
+ACPICA provides nice tools for working with this ACPI stuff. You may already have used `iasl` or `acpixtract`, but `acpiexec` is another useful tool. Download the source from http://www.acpica.org/downloads/unix_source_code.php, extract it and run:
+
+    cd acpica-unix-*/tools/acpiexec
+    make
+This will create the `acpiexec` executable in the current directory. If you get an error like the below, edit the `Makefile` file and remove the `-Werror` flag from `CWARNINGFLAGS`.
+
+> ../../os_specific/service_layers/osunixxf.c:352:29: error: variable 'Count' set but not used [-Werror=unused-but-set-variable]
 
  [1]: http://acpi.info/
  [2]: http://acpi.info/spec.htm
