@@ -1,5 +1,5 @@
-## Why was power management (ACPI calls) removed?
-Power management has temporary been removed because Bumblebee did the wrong ACPI
+## Why was power management (ACPI calls) initially removed?
+Power management was temporary removed because Bumblebee was using wrong ACPI
 calls in order to turn the card off and on. This had some side-effects:
 
 - "FATAL: Error inserting nvidia_current (.../nvidia-current.ko): No such device"
@@ -7,8 +7,6 @@ calls in order to turn the card off and on. This had some side-effects:
 - Hang during booting, shutdown or suspend
 - BIOS settings which appears to be modified
 - Other operating systems not recognizing the graphics card anymore
-
-In a future release, Power Managament might be added back again after some research.
 
 Below is a story which may make you understand better why our ACPI calls were
 wrong. It has been copied from a conversation on [#bumblebee on Freenode][1].
@@ -36,6 +34,46 @@ messenger, the `acpi_call` module. That worker is the Bumblebee developer team.
 
 We need to learn about ACPI which can be done by reading the [ACPI spec][2]
 (731 pages) and analysing .dsl files.
+
+## What about now ?
+
+Starting with 2.4, we added back support for Power Management. But it is still with
+potential risks, and we won't help us if you experience problem with it.
+
+All above problems can still occurs, although we make things more secure, so unless
+you're using very bad calls, that should be quite OK.
+
+If you understand all the above and still want to enable Power Management, then follow
+the guide.
+
+You need to install acpi_call module for your system.
+
+Ubuntu: available on the PPA. To install it, run:
+sudo apt-get install acpi-call-tools
+
+Arch Linux:
+AUR package: https://aur.archlinux.org/packages.php?ID=39470
+
+First, edit the bumblebee.conf file and set power management to Y.
+You should also set STOP_SERVICE_ON_EXIT to Y.
+
+Then, in the bumblebee conf dir, add to script called cardon and cardoff
+containing only the call you use to respectively enable and disable the card.
+
+Write your calls like that in those files (one per line) and nothing else or you will face errors :
+\_SB.PCI0.PEG0.GFX0_ON
+Or :
+\_SB.PCI0.RP00.VGA._DSM {0x01,0x02} 0x03 0x04 {0x1,0x0,0x0,0x3}
+\_SB.PCI0.RP00.VGA._PS0
+
+(Those calls are example ones and are not expected to work on any device)
+
+You may found some calls here (untested and untrusted):
+http://hybrid-graphics-linux.tuxfamily.org/index.php?title=ACPI_calls
+
+See [[ACPI]] and [[ACPI for Developers]] for more informations.
+
+After that, reboot (or restart daemon) to apply changes.
 
  [1]: irc://irc.freenode.net/bumblebee
  [2]: http://www.acpi.info/spec.htm
