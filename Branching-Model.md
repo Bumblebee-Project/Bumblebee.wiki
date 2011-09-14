@@ -104,7 +104,7 @@ And you may also want to push the change :
 
 `git push <remote> <branch_you_merged_in>`
 
-### Prcedure to merge into a main branch (master/develop)
+### Procedure to merge into a main branch (master/develop)
 
 In order to make a clean merge back into these main branches is preferable to do some extra steps:
 
@@ -122,6 +122,26 @@ Resolve any conflicts, test the code and then merge the branch back into the mai
 `git merge --no-ff <feature-branch>`
 
 This way all conflicts can be resolved and the test are made in the feature branch keeping the main branch as clean as possible.
+
+### Tagging a release
+
+When a release is ready it should be merged into branch `master` and be tagged immediately. You need to sign that tag with your GPG key so you must provide the ID in the `.git/config` file or pass it as an argument with the `-u` option (note that if you specify `-u` you don't need to specify `-s`). Currently Lekensteyn and Samsagax are the ones who signed the versions.
+When the key is ready, run the following command:
+
+````
+git tag -s <tagname>
+````
+
+The <tagname> is always in the form `vX.Y.Z` where 'X', 'Y' and 'Z' are the version numbers. You will need to provide a changelog. Make it as descriptive as possible and introducing references to issues closed.
+
+After creating the tag you need to create the tarball. To do so run the following command:
+
+
+````
+git archive --format=tar --prefix=bumblebee-$(cat VERSION)/ <tagname> | gzip > ../bumblebee-$(cat VERSION).tar.gz
+````
+
+Notice the `<tagname>` argument is needed. After that you can upload the tarball to the GitHub server.
 
 ## Delete a local copy of a branch
 
