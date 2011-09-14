@@ -57,8 +57,9 @@ AUR package: https://aur.archlinux.org/packages.php?ID=39470
 First, edit the bumblebee.conf file and set power management to Y.  
 You should also set STOP_SERVICE_ON_EXIT to Y.
 
-Then, in the bumblebee conf dir, add to script called cardon and cardoff
-containing only the call you use to respectively enable and disable the card.
+Then, in the bumblebee conf dir, create the textfiles 'cardon' and 'cardoff'
+which should just contain the calls to respectively enable and disable the card.  
+Each line should contain a call, comments are not allowed.
 
 Write your calls like that in those files (one per line) and nothing else or you will face errors :
 
