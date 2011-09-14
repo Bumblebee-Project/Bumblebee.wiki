@@ -371,6 +371,17 @@ If you didn't see your computer in this list (please check each value), please d
   <td>0df4</td>
 </tr>
 <tr>
+  <td>MSI X460DX</td>
+  <td>Micro-Star International Co., Ltd</td>
+  <td>MS-1491</td>
+  <td>To be filled by O.E.M.</td>
+  <td>Micro-Star International Co., Ltd</td>
+  <td>X460/X460DX</td>
+  <td>To be filled by O.E.M.</td>
+  <td>0116</td>
+  <td>0df4</td>
+</tr>
+<tr>
   <td>Samsung RF711</td>
   <td>SAMSUNG ELECTRONICS CO., LTD.</td>
   <td>RF511_RF411 _RF711</td>
