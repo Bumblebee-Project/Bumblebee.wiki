@@ -48,12 +48,10 @@ the guide.
 
 You need to install acpi_call module for your system.
 
-Ubuntu: available on the PPA. To install it, run:
+Ubuntu: available on the PPA. To install it, run:  
+`sudo apt-get install acpi-call-tools`
 
-sudo apt-get install acpi-call-tools
-
-Arch Linux:
-
+Arch Linux:  
 AUR package: https://aur.archlinux.org/packages.php?ID=39470
 
 First, edit the bumblebee.conf file and set power management to Y.  
