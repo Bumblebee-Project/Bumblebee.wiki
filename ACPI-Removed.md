@@ -49,26 +49,31 @@ the guide.
 You need to install acpi_call module for your system.
 
 Ubuntu: available on the PPA. To install it, run:
+
 sudo apt-get install acpi-call-tools
 
 Arch Linux:
+
 AUR package: https://aur.archlinux.org/packages.php?ID=39470
 
-First, edit the bumblebee.conf file and set power management to Y.
+First, edit the bumblebee.conf file and set power management to Y.  
 You should also set STOP_SERVICE_ON_EXIT to Y.
 
 Then, in the bumblebee conf dir, add to script called cardon and cardoff
 containing only the call you use to respectively enable and disable the card.
 
 Write your calls like that in those files (one per line) and nothing else or you will face errors :
+
 \_SB.PCI0.PEG0.GFX0_ON
+
 Or :
-\_SB.PCI0.RP00.VGA._DSM {0x01,0x02} 0x03 0x04 {0x1,0x0,0x0,0x3}
+
+\_SB.PCI0.RP00.VGA._DSM {0x01,0x02} 0x03 0x04 {0x1,0x0,0x0,0x3}  
 \_SB.PCI0.RP00.VGA._PS0
 
 (Those calls are example ones and are not expected to work on any device)
 
-You may found some calls here (untested and untrusted):
+You may found some calls here (untested and untrusted):  
 http://hybrid-graphics-linux.tuxfamily.org/index.php?title=ACPI_calls
 
 See [[ACPI]] and [[ACPI for Developers]] for more informations.
