@@ -85,6 +85,17 @@ If you didn't see your computer in this list (please check each value), please d
   <td>1050</td>
 </tr>
 <tr>
+  <td>Asus EeePC 1015PN</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>1015PN</td>
+  <td>x.xx</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>1015PN</td>
+  <td>x.x</td>
+  <td>a011</td>
+  <td>0a6f</td>
+</tr>
+<tr>
   <td>Asus EeePC 1215N</td>
   <td>ASUSTeK Computer Inc.</td>
   <td>1215N</td>
@@ -215,6 +226,17 @@ If you didn't see your computer in this list (please check each value), please d
   <td>N/A</td>
   <td>0116</td>
   <td>0dce</td>
+</tr>
+<tr>
+  <td>Dell Inspiron 15R/N5110</td>
+  <td>Dell Inc.</td>
+  <td>0HVRTT</td>
+  <td>A03</td>
+  <td>Dell Inc.</td>
+  <td>Inspiron N5110</td>
+  <td>Not Specified</td>
+  <td>0116</td>
+  <td>0df5</td>
 </tr>
 <tr>
   <td>Dell Inspiron 15R/N5110</td>
@@ -380,6 +402,17 @@ If you didn't see your computer in this list (please check each value), please d
   <td>To be filled by O.E.M.</td>
   <td>0116</td>
   <td>0df4</td>
+</tr>
+<tr>
+  <td>Packard Bell EasyNote TK85</td>
+  <td>Packard Bell</td>
+  <td>EasyNote TK85</td>
+  <td>v1.23</td>
+  <td>Packard Bell</td>
+  <td>EasyNote TK85</td>
+  <td>v1.23</td>
+  <td>0046</td>
+  <td>0df1</td>
 </tr>
 <tr>
   <td>Samsung RF711</td>
