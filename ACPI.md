@@ -26,17 +26,17 @@ Since August 5th, additional information have been requested. Those submissions 
 
 Hover over the table header for showing the unabbreviated text in a tooltip. The Intel and nVidia Card numbers are their product IDs. To find out the related name, look in `/usr/share/misc/pci.ids` (Ubuntu) or `/usr/share/hwdata/pci.ids` (Fedora and Archlinux).
 
-If you didn't see your computer in this list (please check each value), please do the followings and mail the resulting archive to hybrid.graphics@free.fr:
+If you didn't see your computer in this list (please check each value, you can find yours by running `sudo dmidecode -s <name of the field>` for field from 2 to 7), please do the followings and email the resulting archive to hybrid.graphics@free.fr:
 
 <table>
 <tr>
   <th>Marketing Name</th>
-  <th title="Baseboard manufacturer">BM</th>
-  <th title="Baseboard productname">BP</th>
-  <th title="Baseboard version">BV</th>
-  <th title="System manufacturer">SM</th>
-  <th title="System productname">SP</th>
-  <th title="System version">SV</th>
+  <th title="baseboard-manufacturer">BM</th>
+  <th title="baseboard-product-name">BP</th>
+  <th title="baseboard-version">BV</th>
+  <th title="system-manufacturer">SM</th>
+  <th title="system-product-name">SP</th>
+  <th title="system-version">SV</th>
   <th>Intel Card</th>
   <th>nVidia Card</th>
 </tr>
@@ -462,3 +462,5 @@ Please copy the name of the archive in the mail's subject (to help me sort them)
     lspci -vnn | grep '\''[030[02]\]'
 
 Please also precise the marketing reference of your computer (name under which you bought it).
+
+Also, if you're not having any ACPI calls working for your laptop, mention it, we will answer you with at least level 1 ones (see [[ACPI-Removed]]).
