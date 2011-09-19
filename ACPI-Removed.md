@@ -37,45 +37,40 @@ We need to learn about ACPI which can be done by reading the [ACPI spec][2]
 
 ## What about now ?
 
-Starting with 2.4, we added back support for Power Management. But it is still with
-potential risks, and we won't help us if you experience problem with it.
+Starting with 2.4, we added back support for Power Management. But it is still a potential risk, and we will not give support if you experience problem with it at the moment.
+All above problems can still occur, although we make things more secure, so unless you're using very bad calls, that should be quite OK.
+If you understand all the above and still want to enable Power Management, then follow this guide.
 
-All above problems can still occurs, although we make things more secure, so unless
-you're using very bad calls, that should be quite OK.
+### Install `acpi_call` kernel module
+You will need to install `acpi_call` module for your system.
 
-If you understand all the above and still want to enable Power Management, then follow
-the guide.
-
-You need to install acpi_call module for your system.
-
-Ubuntu: available on the PPA. To install it, run:  
+**Ubuntu:** available on the PPA. To install it, run:  
 `sudo apt-get install acpi-call-tools`
 
-Arch Linux:  
-AUR package: https://aur.archlinux.org/packages.php?ID=39470
+**Arch Linux:** AUR package: https://aur.archlinux.org/packages.php?ID=39470
 
-First, edit the bumblebee.conf file and set power management to Y.  
-You should also set STOP_SERVICE_ON_EXIT to Y.
-
-Then, in the bumblebee conf dir, create the textfiles 'cardon' and 'cardoff'
-which should just contain the calls to respectively enable and disable the card.  
-Each line should contain a call, comments are not allowed.
+### Set the calls
+In the bumblebee configuration directory (i.e. `/etc/bumblebee/`), create `cardon` and `cardoff` files (i.e. `/etc/bumblebee/cardon` and `/etc/bumblebee/cardoff`) which should contain the calls to enable and disable the card, respectively. Each line should contain one call only, comments are not allowed.
 
 Write your calls like that in those files (one per line) and nothing else or you will face errors :
-
+###### Example `cardon`
+````
 \_SB.PCI0.PEG0.GFX0_ON
-
-Or :
-
+````
+###### Example `cardoff`
+````
 \_SB.PCI0.RP00.VGA._DSM {0x01,0x02} 0x03 0x04 {0x1,0x0,0x0,0x3}  
-\_SB.PCI0.RP00.VGA._PS0
-
-(Those calls are example ones and are not expected to work on any device)
+\_SB.PCI0.RP00.VGA._PS3
+````
+_**Note:** Those calls are example ones and are not expected to work on any device_
 
 You may found some calls here (untested and untrusted):  
 http://hybrid-graphics-linux.tuxfamily.org/index.php?title=ACPI_calls
 
-See [[ACPI]] and [[ACPI for Developers]] for more informations.
+### Bumblebee configuration
+Edit the file `bumblebee.conf` and set `ENABLE_POWER_MANAGEMENT=Y`. You should also set `STOP_SERVICE_ON_EXIT=Y`.
+
+See [[ACPI]] and [[ACPI for Developers]] for more information.
 
 After that, reboot (or restart daemon) to apply changes.
 
