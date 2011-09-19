@@ -9,7 +9,6 @@ Asus K73SV - 1.0
 Asus N53Jf - 1.0  
 Asus N53Jg - 1.0  
 Asus N71Jv - 1.0  
-Asus P52Jc - 1.0  
 Asus U35JC - 1.0  
 Asus UL80Jt - 1.0  
 Clevo B5130M  
@@ -182,6 +181,17 @@ If you didn't see your computer in this list (please check each value, you can f
   <td>1.0</td>
   <td>0116</td>
   <td>0df4</td>
+</tr>
+<tr>
+  <td>Asus P52Jc</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>P52Jc</td>
+  <td>1.0</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>P52Jc</td>
+  <td>1.0</td>
+  <td>0046</td>
+  <td>0a70</td>
 </tr>
 <tr>
   <td>Asus U31SD</td>
