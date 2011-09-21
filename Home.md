@@ -5,7 +5,7 @@ This wiki is under construction, you are most welcome to share your knowledge!
 ## Contents
 
 * [[Features]]
-* [[nVidia Driver]]
+* [[Supported drivers]]
 * [[ACPI]]
 * [[ACPI Removed]]
 * [[Reporting Issues]]
