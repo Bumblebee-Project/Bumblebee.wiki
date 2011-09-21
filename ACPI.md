@@ -370,6 +370,17 @@ If you didn't see your computer in this list (please check each value, you can f
   <td>0a6c</td>
 </tr>
 <tr>
+  <td>Lenovo ThinkPad T420s</td>
+  <td>LENOVO</td>
+  <td>4173RB4</td>
+  <td>Not Available</td>
+  <td>LENOVO</td>
+  <td>4173RB4</td>
+  <td>ThinkPad T420s</td>
+  <td>0126</td>
+  <td>1056</td>
+</tr>
+<tr>
   <td>Medion Erazer X6816</td>
   <td>Medion</td>
   <td>X6816</td>
