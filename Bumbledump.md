@@ -2,9 +2,9 @@
 This page will serve as a centralized location for documentation of Hybrid-Windump's functionality and potential uses in Bumblebee. Simply put, Windump renders windows on the Nvidia card before dumping them onto the Intel-rendered desktop. This is advantageous over the VirtualGL method because hardware interfaces such as NV17 Xv and VDPAU are exposed. 
 
 ## Screencast Demos
-### Classic Windump
+### Classic Windump (harp1n git master)
 http://www.youtube.com/watch?v=WI_f2mXe92I
-### Bumbledump - Single Window Dumping
+### Bumbledump - Single Window Dumping (LLStarks git master)
 http://www.youtube.com/watch?v=WVBMLdeRoUU
-### Bumbledump - Desktop Dumping
+### Bumbledump - Desktop Dumping (harp1n git master)
 http://www.youtube.com/watch?v=pxziIAPFIFY
