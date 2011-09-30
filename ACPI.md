@@ -217,6 +217,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>1050</td>
 </tr>
 <tr>
+  <td>Asus U36JC</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>U36JC</td>
+  <td>1.0</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>U36JC</td>
+  <td>1.0</td>
+  <td>0046</td>
+  <td>0a70</td>
+</tr>
+<tr>
   <td>Asus U36SD</td>
   <td>ASUSTeK Computer Inc.</td>
   <td>U36SD</td>
