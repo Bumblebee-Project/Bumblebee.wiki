@@ -404,6 +404,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0a6c</td>
 </tr>
 <tr>
+  <td>Lenovo ThinkPad T420</td>
+  <td>LENOVO</td>
+  <td>4180P39</td>
+  <td>Not Available</td>
+  <td>LENOVO</td>
+  <td>4180P39</td>
+  <td>ThinkPad T420</td>
+  <td>0126</td>
+  <td>1057</td>
+</tr>
+<tr>
   <td>Lenovo ThinkPad T420s</td>
   <td>LENOVO</td>
   <td>4173RB4</td>
