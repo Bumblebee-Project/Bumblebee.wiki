@@ -230,10 +230,10 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
 <tr>
   <td>Clevo WH150HNQ / W150HNM / Sager NP5160</td>
   <td>CLEVO CO.</td>
-  <td>W150HNM/W170HN</td>
+  <td>W150HNM /W170HN</td>
   <td>D03</td>
   <td>CLEVO CO.</td>
-  <td>W150HNM/W170HN</td>
+  <td>W150HNM /W170HN</td>
   <td>0.1</td>
   <td>0116</td>
   <td>0df4</td>
