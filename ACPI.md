@@ -1,31 +1,10 @@
 Discrete Graphics card can be disabled by using ACPI methods. The module `acpi_call` allows Bumblebee to do this. Please note that `acpi_call` is just the postman, it should not be blamed for inexistent methods or misbehavior. See also [[ACPI Removed]].
 
-To be able to manage the card at ACPI level, we need to know the model-specific calls for each computer. In order to do that, we are setting up a Wiki at http://hybrid.graphics.free.fr. To help us support your model, first see if your computer is in the above list:
-
-Computer for which I have the tables (sorted by manufacturer and then alphabetic order):
-
-Alienware M14xR1 - A03  
-Asus K73SV - 1.0  
-Asus N53Jf - 1.0  
-Asus N53Jg - 1.0  
-Asus N71Jv - 1.0  
-Asus U35JC - 1.0  
-Asus UL80Jt - 1.0  
-Clevo B5130M  
-Clevo P150HMx  
-Clevo W170HR (B7110)  
-Dell Latitude E6520 - 01  
-LG A520-5500 (A520-P.BE51P1-TBD)  
-MSI FX 600 MX (MS-16G7 - Ver.001)  
-MSI FX 603 Rev 1.0  
-Samsung SF310-S01  (QX310_QX410_QX510_SF310_SF410_SF510 - 05MX)  
-Samsung SF310-02  
+To be able to manage the card at ACPI level, we need to know the model-specific calls for each computer. In order to do that, we are setting up a Wiki at http://hybrid.graphics.free.fr. 
 
 Since August 5th, additional information have been requested. Those submissions with these additional details have been listed in the below table.
 
 Hover over the table header for showing the unabbreviated text in a tooltip. The Intel and nVidia Card numbers are their product IDs. To find out the related name, look in `/usr/share/misc/pci.ids` (Ubuntu) or `/usr/share/hwdata/pci.ids` (Fedora and Archlinux).
-
-If you didn't see your computer in this list (please check each value, you can find yours by running `sudo dmidecode -s <name of the field>` for field from 2 to 7), please do the followings and email the resulting archive to hybrid.graphics@free.fr:
 
 <table>
 <tr>
@@ -469,6 +448,8 @@ If you didn't see your computer in this list (please check each value, you can f
   <td>1251</td>
 </tr>
 </table>
+
+To help us support your model, if you didn't see your computer in this list (please check each value, you can find yours by running `sudo dmidecode -s <name of the field>` for field from 2 to 7), please do the followings and email the resulting archive to hybrid.graphics@free.fr:
 
 If on Ubuntu:
 
