@@ -52,6 +52,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0df4</td>
 </tr>
 <tr>
+  <td>Acer Aspire TimeLineX 5830TG</td>
+  <td>Acer</td>
+  <td>JM50_HR</td>
+  <td>Base Board Version</td>
+  <td>Acer</td>
+  <td>Aspire 5830TG</td>
+  <td>V1.04</td>
+  <td>0116</td>
+  <td>0df4</td>
+</tr>
+<tr>
   <td>Acer Aspire 7739ZG</td>
   <td>Acer</td>
   <td>HMA71_CP- Type2</td>
