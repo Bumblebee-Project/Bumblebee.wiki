@@ -8,3 +8,6 @@ http://www.youtube.com/watch?v=WI_f2mXe92I
 http://www.youtube.com/watch?v=WVBMLdeRoUU
 ### Bumbledump - Desktop Dumping (harp1n git master)
 http://www.youtube.com/watch?v=pxziIAPFIFY
+
+## Issue Tracker
+https://github.com/Bumblebee-Project/Bumblebee/issues/38
