@@ -19,3 +19,4 @@ Targeted at developers:
 * [[About the installer and packaging]]
 * [[Bumblebee Versioning]]
 * [[ACPI for Developers]]
+* [[Windump as a backend]]
