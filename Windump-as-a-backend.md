@@ -4,9 +4,9 @@ This page will serve as a centralized location for documentation of Hybrid-Windu
 ## Screencast Demos
 ### Classic Windump (harp1n git master)
 http://www.youtube.com/watch?v=WI_f2mXe92I
-### Bumbledump - Single Window Dumping (LLStarks git master)
+### Single Window Dumping (LLStarks git master)
 http://www.youtube.com/watch?v=WVBMLdeRoUU
-### Bumbledump - Desktop Dumping (harp1n git master)
+### Desktop Dumping (harp1n git master)
 http://www.youtube.com/watch?v=pxziIAPFIFY
 
 ## Issue Tracker
