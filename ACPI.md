@@ -1,6 +1,6 @@
 Discrete Graphics card can be disabled by using ACPI methods. The module `acpi_call` allows Bumblebee to do this. Please note that `acpi_call` is just the postman, it should not be blamed for inexistent methods or misbehavior. See also [[ACPI Removed]].
 
-To be able to manage the card at ACPI level, we need to know the model-specific calls for each computer. In order to do that, we are setting up a Wiki at http://hybrid.graphics.free.fr. 
+To be able to manage the card at ACPI level, we need to know the model-specific calls for each computer. Work is in progress to make online database containing the models and ACPI tables, but until then, you've to submit it manually.
 
 Since August 5th, additional information have been requested. Those submissions with these additional details have been listed in the below table.
 
