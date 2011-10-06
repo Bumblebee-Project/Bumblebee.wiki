@@ -393,6 +393,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0df4</td>
 </tr>
 <tr>
+  <td>Dell XPS 17</td>
+  <td>Dell Inc.</td>
+  <td>0K4H3G</td>
+  <td>FAB1</td>
+  <td>Dell Inc.</td>
+  <td>Dell System XPS L702X</td>
+  <td>Not Specified</td>
+  <td>0126</td>
+  <td>0dd6</td>
+</tr>
+<tr>
   <td>Lenovo ThinkPad T410</td>
   <td>LENOVO</td>
   <td>2539BW6</td>
@@ -512,6 +523,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>PSBY5C-01H00Q</td>
   <td>0116</td>
   <td>1251</td>
+</tr>
+<tr>
+  <td>Toshiba Satellite A660</td>
+  <td>TOSHIBA</td>
+  <td>NWQAA</td>
+  <td>1.00</td>
+  <td>TOSHIBA</td>
+  <td>Satellite A660</td>
+  <td>PSAW3E-0M0040FR</td>
+  <td>0046</td>
+  <td>0a29</td>
 </tr>
 </table>
 
