@@ -327,6 +327,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>1056</td>
 </tr>
 <tr>
+  <td>Dell Latitude E6520</td>
+  <td>Dell Inc.</td>
+  <td>0J4TFW</td>
+  <td>A01</td>
+  <td>Dell Inc.</td>
+  <td>Latitude E6520</td>
+  <td>01</td>
+  <td>???</td>
+  <td>1056</td>
+</tr>
+<tr>
   <td>Dell Precision M4600</td>
   <td>Dell Inc.</td>
   <td>08V9YG</td>
