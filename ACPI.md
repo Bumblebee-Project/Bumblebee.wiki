@@ -384,6 +384,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
 <tr>
   <td>Dell XPS 15</td>
   <td>Dell Inc.</td>
+  <td>00CKNG</td>
+  <td>A04</td>
+  <td>Dell Inc.</td>
+  <td>XPS L501X</td>
+  <td>A04</td>
+  <td>0046</td>
+  <td>0df1</td>
+</tr>
+<tr>
+  <td>Dell XPS 15</td>
+  <td>Dell Inc.</td>
   <td>XXXXXX</td>
   <td>A00</td>
   <td>Dell Inc.</td>
