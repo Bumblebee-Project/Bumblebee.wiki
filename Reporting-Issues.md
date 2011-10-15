@@ -1,4 +1,4 @@
-In order to help us helping you, please do the following when reporting issues.
+Please check the [[Troubleshooting]] page before reporting a bug here. To provide optimal help, we'll need to have some information about your installation and laptop model.
 
 In front of your issue, add the following:
 
@@ -13,4 +13,6 @@ If you're not using a distro that uses `sudo`, login as root (`su -`) and perfor
 
 Then, describe as accurately as possible your problem.
 
-Please also run the bugreport tool (bumblebee-bugreport).
+Please also run the bugreport tool (`bumblebee-bugreport`) and mail it to us, including the issue number in the title. If you have a [Launchpad account][1], send it to bumblebee@lists.launchpad.net, otherwise register for one or mail it to a Bumblebee developer (e.g. lekensteyn@gmail.com) who will forward the mail.
+
+ [1]: https://launchpad.net/+login
