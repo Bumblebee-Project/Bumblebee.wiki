@@ -23,6 +23,18 @@ If you're using Ubuntu and installed a PPA version of Bumblebee or Ironhide from
     sudo ppa-purge ppa:mj-casalogic/ironhide
 Note that you'll need have `ppa-purge` installed for this purpose which can be installed with `sudo apt-get install ppa-purge` if you haven't already.
 
+## Error: couldn't get an RGB, Double-buffered visual
+If you've upgraded to Ubuntu Oneiric and:
+
+- get the above message when running programs from the terminal
+- have broken graphics effects
+- run with fallback graphics
+
+then you've likely added the `ubuntu-x-swat/x-updates` PPA before which was removed during the upgrade. Simply enable this PPA again and upgrade your `nvidia-current` driver:
+
+    sudo apt-add-repository ppa:ubuntu-x-swat/x-updates
+    sudo apt-get upgrade
+After upgrading, restart the X server (or just reboot the machine).
 
 ## optirun does not work
 `optirun` is quite helpful in debugging, i.e. when you need to re-login after installation or if you forgot to add yourself to the `bumblebee` group. There are many reasons why `optirun` would fail to run and give the error message ` The Bumblebee X server was not available, please check the Bumblebee logfile at /var/log/bumblebee.log`. To start debugging, look in `/var/log/bumblebee.log` and `/var/log/Xorg.8.log` (replace `8` by the `VGL_DISPLAY` setting in `/etc/bumblebee/bumblebee.conf`). New log messages are appended to the end, so make sure you look at the end of your log file for recent messages.
