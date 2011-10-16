@@ -30,6 +30,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0df4</td>
 </tr>
 <tr>
+  <td>Alienware M11x R3</td>
+  <td>Alienware</td>
+  <td>M11xR3</td>
+  <td>A04</td>
+  <td>Alienware</td>
+  <td>M11xR3</td>
+  <td>A04</td>
+  <td>0116</td>
+  <td>0df4</td>
+</tr>
+<tr>
   <td>Acer Aspire 4830TG</td>
   <td>Acer</td>
   <td>JM40_HR</td>
@@ -204,6 +215,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>1.0</td>
   <td>0046</td>
   <td>0a70</td>
+</tr>
+<tr>
+  <td>Asus U30Sd</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>U30Sd</td>
+  <td>1.0</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>U30Sd</td>
+  <td>1.0</td>
+  <td>0116</td>
+  <td>1050</td>
 </tr>
 <tr>
   <td>Asus U31SD</td>
