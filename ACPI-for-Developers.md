@@ -60,10 +60,20 @@ In ASL, there are two different things :
 
 All of those things are having a name of maximum four latin caracters or _ (e.g. FUNC, VAR, but also _VAR, ...).
 
+### Naming
+I (Lekensteyn) could not find a good reference for the names used for the identifiers and was especially wondering what `PEGP` stands for. I've found a reference to PEG in the [Intel documentation on the i7 processor][5], and from that, I've guessed the name below.
+
+Extracting each part from `\_SB_.PCI0.P0P2.PEGP._STA`:
+
+- `\_SB` - System bus tree (Package)
+- `PCI0` - PCI Bus (Bus Object)
+- `P0P2` - ??? (note that it's a P - Zero - P and not P - O - P.
+- `PEGP` - PCI Express Graphics Port (guessed)
+- `_STA` - a method for checking whether a device is enabled or not
 
 ### Methods
 - `_REG` - initialize all Operation Regions
-- `_STA`, `_INI` - initialize Device, Processor and Thermal objects. If there is no `_INI` method, `_STA` won't be considered
+- `_STA`, `_INI` - initialize Device, Processor and Thermal objects. If there is no `_INI` method, `_STA` won't be considered. `_STA` returns `One` if a device is enabled and `Zero` otherwise. If this method is not found on a device, it's assumed to be powered on.
 - `_PRW` - identify and define GPEs (General Purpose Event) that are used for wake events (suspend etc?)
 - `_HID` - get hardware ID, "PNP0A03" is PCI Root Bridge, "PNP0A08" for PCI Express)
 
@@ -108,3 +118,4 @@ This will create the `acpiexec` executable in the current directory. If you get 
  [2]: http://acpi.info/spec.htm
  [3]: http://www.usenix.org/event/usenix02/tech/freenix/full_papers/watanabe/watanabe_html/
  [4]: http://www.acpica.org/
+ [5]: http://download.intel.com/design/chipsets/embedded/323094.pdf
