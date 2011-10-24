@@ -217,6 +217,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0a35</td>
 </tr>
 <tr>
+  <td>Asus N71Jv/X77J</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>N71Jv</td>
+  <td>1.0</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>N71Jv</td>
+  <td>1.0</td>
+  <td>0046</td>
+  <td>0a35</td>
+</tr>
+<tr>
   <td>Asus N73SV</td>
   <td>ASUSTeK Computer Inc.</td>
   <td>N73SV</td>
@@ -525,6 +536,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0dce</td>
 </tr>
 <tr>
+  <td>MSI ?</td>
+  <td>MICRO-STAR INTERNATIONAL CO., LTD</td>
+  <td>MS-168A</td>
+  <td>REV 1.0</td>
+  <td>MICRO-STAR INTERNATIONAL CO., LTD</td>
+  <td>MS-168A</td>
+  <td>REV 1.0</td>
+  <td>0046</td>
+  <td>0a70</td>
+</tr>
+<tr>
   <td>MSI FR600 3D</td>
   <td>Micro-Star International Co., Ltd</td>
   <td>MS-16G1</td>
@@ -569,6 +591,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0df4</td>
 </tr>
 <tr>
+  <td>Packard Bell EasyNote TS13HR</td>
+  <td>Packard Bell</td>
+  <td>SJV50_HR</td>
+  <td>Base Board Version</td>
+  <td>Packard Bell</td>
+  <td>EasyNote TS13_HR</td>
+  <td>v1.10</td>
+  <td>0116</td>
+  <td>1050</td>
+</tr>
+<tr>
   <td>Packard Bell EasyNote TK85</td>
   <td>Packard Bell</td>
   <td>EasyNote TK85</td>
@@ -578,6 +611,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>v1.23</td>
   <td>0046</td>
   <td>0df1</td>
+</tr>
+<tr>
+  <td>Samsung RF511</td>
+  <td>SAMSUNG ELECTRONICS CO., LTD.</td>
+  <td>RF511_RF411 _RF711</td>
+  <td>12HX</td>
+  <td>SAMSUNG ELECTRONICS CO., LTD.</td>
+  <td>RF511_RF411 _RF711</td>
+  <td>12HX</td>
+  <td>0116</td>
+  <td>0df4</td>
 </tr>
 <tr>
   <td>Samsung RF711</td>
