@@ -4,7 +4,7 @@ We now have a configurable installer that can be used as stand-alone installer f
 
 ## Using the installer
 
-This documentation is intended for somewhat advanced users and packagers. Should only be followed by users whiling to test new features yet to be published or in cases when a distribution package is not available. See [https://github.com/Bumblebee-Project/Bumblebee/issues/111 #111] for reference.
+This documentation is intended for somewhat advanced users and packagers. Should only be followed by users whiling to test new features yet to be published or in cases when a distribution package is not available. See [[https://github.com/Bumblebee-Project/Bumblebee/issues/111 #111]] for reference.
 
 ### Prerequisites
 Before installation you will need:
@@ -26,8 +26,17 @@ There are some variables regarding installation paths that can be tweaked to fit
 
 #### Using Nouveau driver
 
-No particular path setting is needed to configure Bumblebee to be used with Nouveau driver
+No particular path setting is needed to configure Bumblebee to be used with Nouveau driver.
+
+#### Using Nvidia driver
+
 ### Installation
+After configuration is complete, you can install Bumblebee by running `make`and then `make install` as root. Optionally you can pass a `DESTDIR=<path>` variable to `make install` to install Bumblebee to a different root (useful for packagers).
+
+````Shell
+$ make
+# make install
+````
 
 ## About the former (deprecated) installer
 
