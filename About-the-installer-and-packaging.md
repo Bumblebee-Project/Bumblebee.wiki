@@ -18,18 +18,44 @@ The configuration is a work in progress and is completely manual for now (we are
 
 ### Configuration
 There are some variables regarding installation paths that can be tweaked to fit your directory structure. Some of them are intended for nVidia driver tweaking when it's necessary.
+#### Setting the drivers to be used
+You can select which driver to use by setting the `--driver` option to either `nouveau`, `nvidia` or both (`nouveau,nvidia`). The last driver passed is used by default in the configuration.
 
-You can install Bumblebee system-wide by changing the `--prefix` variable to `/usr`
+To install nouveau support only
 
 ````Shell
-$ ./configure --prefix=/usr
+$ ./configure --driver=nouveau
 ````
 
-#### Using Nouveau driver
 
-No particular path setting is needed to configure Bumblebee to be used with Nouveau driver.
+To install nvidia support only
 
-#### Using Nvidia driver
+````Shell
+$ ./configure --driver=nvidia
+````
+
+To install nvidia and nouveau support, using nouveau as default
+
+````Shell
+$ ./configure --driver=nvidia,nouveau
+````
+
+##### Additional steps for nvidia driver configuration
+When `nvidia`is set as driver, additional parameters should be passed telling Bumblebee where to find the nvidia binaries (we installed nvidia drivers in a different location than default, remember). Then you must set the variables `--xorg-module-path` and `--nv-lib-path` and optionally `--nv-lib32-path` to point where the nvidia libraries are. On ArchLinux you do:
+
+````Shell
+$ ./configure --driver=nvidia \
+    --xorg-module-path=/usr/lib/nvidia-bumblebee \
+    --nv-lib-path=/usr/lib/nvidia-bumblebee \
+    --nv-lib32-path=/usr/lib32/nvidia-bumblebee 
+````
+#### Installing system-wide
+You can install Bumblebee system-wide by changing the `--prefix` variable to `/usr` (defaults to `/usr/local`) and `--confdir` to `/etc`.
+
+````Shell
+$ ./configure --prefix=/usr \
+    --confdir=/etc
+````
 
 ### Installation
 After configuration is complete, you can install Bumblebee by running `make`and then `make install` as root. Optionally you can pass a `DESTDIR=<path>` variable to `make install` to install Bumblebee to a different root (useful for packagers).
@@ -41,10 +67,89 @@ $ make
 
 Or when making a package:
 
-
 ````Shell
 $ make
 # make install DESTDIR=$pkgdir
+````
+
+### Post-installation steps
+When installed this way. Bumblebee needs some distribution-specific and machine-specific configurations.
+
+#### Add the user to the `bumblebee`group
+For a user to be able to run Bumblebee, (s)he needs to be part of the `bumblebee` group. To do so:
+
+````Shell
+# usermod -a -G bumblebee <username>
+````
+
+#### Setting up the daemon handler
+You must install a daemon handler and register it to the system services for Bumblebee to work. There is a distro-agnostic handler located on the data directory (default to `/usr/local/share/bumblebee`) that can be used when no distribution-specific handler is present. You should copy the handler executable file to your init directory (`/etc/init.d/` in Ubuntu, `/etc/rc.d/` in ArchLinux) and register it to start at boot.
+
+#### Configuring the BusID of the nvidia card
+Then you will need to edit the files `CONFDIR/xorg.conf.{nvidia,nouveau}` to set the PCI BusID of your nvidia card. To get the BusID of your card:
+
+````Shell
+$ lspci -d 10de: -n | grep '030[02]:' | cut -d' ' -f1 | tr . :
+````
+
+Then copy the output in this manner:
+
+````
+...
+Section "Device"
+    ...
+    BusID "PCI:<BUISID>"
+EndSection
+...
+````
+
+### TODO: AUTOMATING POST INSTALL
+
+Here is an example post installation script for the ArchLinux package:
+
+````
+_replace_busid() {
+    NVIDIABUSID=$(lspci -d 10de: -n | grep '030[02]:' | cut -d' ' -f1 | tr . :)
+
+    case $(wc -l <<<"$NVIDIABUSID") in
+      0)
+        echo "The BusID of the nVidia card can't be determined."
+        ;;
+      1)
+        NVIDIABUSID="PCI:$NVIDIABUSID"
+        echo "Detected Bus ID: $NVIDIABUSID"
+        ;;
+      *)
+        # You'll never know.
+        echo "Multiple graphics cards are not supported by Bumblebee yet. The"
+        echo "following PCI Bus IDs have been detected:"
+        echo "$NVIDIABUSID"
+        echo "If this information is wrong, please report it to:"
+        echo "https://github.com/Bumblebee-Project/Bumblebee/issues"
+        # empty the ID so we can detect this as error
+        NVIDIABUSID=
+        ;;
+    esac
+
+    re_busid='^( *BusID +")[^"]*'
+
+    sed -E -i "$1" -e "s,${re_busid},\1${NVIDIABUSID},"
+}
+post_install() {
+    if [ -f /etc/bumblebee/xorg.conf.nvidia ]; then
+        _replace_busid /etc/bumblebee/xorg.conf.nvidia
+    fi
+    if [ -f /etc/bumblebee/xorg.conf.nouveau ]; then
+        _replace_busid /etc/bumblebee/xorg.conf.nouveau
+    fi
+    groupadd bumblebee && echo "Bumblebee group created"
+    echo
+    echo "Installation complete..."
+    echo "Visit ArchWiki page on Bumblebee for documentation on how to finish setup,"
+    echo "configure and run applications with Bumblebee:"
+    echo "http://wiki.archlinux.org/index.php/Bumblebee"
+    echo
+}
 ````
 ## About the former (deprecated) installer
 
