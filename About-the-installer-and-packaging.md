@@ -1,11 +1,8 @@
 Work in progress... soon will be ready.
 
 We now have a configurable installer that can be used as stand-alone installer for Bumblebee and also can be used to package bumblebee for distribution. The old installer (shipped with versions <=2.4.1) is to be deprecated and it's usage is not recommended in later versions, still at the end of this article you will find the documentation for it.
-
 ## Using the installer
-
-This documentation is intended for somewhat advanced users and packagers. Should only be followed by users whiling to test new features yet to be published or in cases when a distribution package is not available. See [[https://github.com/Bumblebee-Project/Bumblebee/issues/111 #111]] for reference.
-
+This documentation is intended for somewhat advanced users and packagers. Should only be followed by users whiling to test new features yet to be published or in cases when a distribution package is not available. See [issue #111][1] for reference.
 ### Prerequisites
 Before installation you will need:
 
@@ -14,15 +11,18 @@ Before installation you will need:
 
 #### Nouveau driver
 To use Bumblebee with Nouveau driver you will need the experimental Gallium3D library. To install it you will need a package providing mesa (LibGL)and xf86-video-nouveau (nouveau Xorg driver).
-
 #### Nvidia driver
 The Nvidia binaries should be installed in some way that won't interfere with mesa package. Otherwise it will break 3D acceleration on the intel card entirely. This could be accomplished by installing the binaries in a different location (like `/usr/lib/nvidia-bumblebee`) and then link the libraries via `LD_LIBRARY_PATH` environment variable. When using Bumblebee with Nvidia there are some variables needed to be set at configuration time.
 
 The configuration is a work in progress and is completely manual for now (we are working on some autoconfiguration) but is usable.
 
 ### Configuration
-
 There are some variables regarding installation paths that can be tweaked to fit your directory structure. Some of them are intended for nVidia driver tweaking when it's necessary.
+
+You can install Bumblebee system-wide by changing the `--prefix` variable to `/usr`
+````Shell
+$ ./configure --prefix=/usr
+````
 
 #### Using Nouveau driver
 
@@ -210,3 +210,5 @@ There are some variables that can be overriden by command arguments. Here is a l
     Use PATH instead of '.build' for storing files built by the installer. PATH
     must exist to avoid accidentally overwritting directories. The entries
     PATH/stages and PATH/install-files are removed.
+
+[1]: https://github.com/Bumblebee-Project/Bumblebee/issues/111
