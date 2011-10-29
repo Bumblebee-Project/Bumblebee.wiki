@@ -1,8 +1,15 @@
 Work in progress... soon will be ready.
 
-We now have a configurable installer that can be used as stand-alone installer for Bumblebee and also can be used to package bumblebee for distribution.
+We now have a configurable installer that can be used as stand-alone installer for Bumblebee and also can be used to package bumblebee for distribution. The old installer (shipped with versions <=2.4.1) is to be deprecated and it's usage is not recommended in later versions, still at the end of this article you will find the documentation for it.
 
-## About the installer and it's usage
+## Using the installer
+
+See #111 for reference.
+
+
+## About the former (deprecated) installer
+
+_Warning:_ This installer is to be deprecated and it's usage is discouraged.
 
 The installer is divided into steps and has several configurable variables to make it as flexible as possible. Each stage is grouped into categories according to their task. Some stages can be skipped. For a description of each stage see "Stages" below.
 
