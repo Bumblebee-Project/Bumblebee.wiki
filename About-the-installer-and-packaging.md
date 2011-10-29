@@ -18,6 +18,8 @@ The configuration is a work in progress and is completely manual for now (we are
 
 ### Configuration
 There are some variables regarding installation paths that can be tweaked to fit your directory structure. Some of them are intended for nVidia driver tweaking when it's necessary.
+#### TODO: VARIABLE SETTING SUMMARY
+
 #### Setting the drivers to be used
 You can select which driver to use by setting the `--driver` option to either `nouveau`, `nvidia` or both (`nouveau,nvidia`). The last driver passed is used by default in the configuration.
 
