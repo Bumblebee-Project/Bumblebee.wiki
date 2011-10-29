@@ -20,6 +20,7 @@ The configuration is a work in progress and is completely manual for now (we are
 There are some variables regarding installation paths that can be tweaked to fit your directory structure. Some of them are intended for nVidia driver tweaking when it's necessary.
 
 You can install Bumblebee system-wide by changing the `--prefix` variable to `/usr`
+
 ````Shell
 $ ./configure --prefix=/usr
 ````
@@ -38,6 +39,13 @@ $ make
 # make install
 ````
 
+Or when making a package:
+
+
+````Shell
+$ make
+# make install DESTDIR=$pkgdir
+````
 ## About the former (deprecated) installer
 
 _Warning:_ This installer is to be deprecated and it's usage is discouraged.
