@@ -4,8 +4,30 @@ We now have a configurable installer that can be used as stand-alone installer f
 
 ## Using the installer
 
-See #111 for reference.
+This documentation is intended for somewhat advanced users and packagers. Should only be followed by users whiling to test new features yet to be published or in cases when a distribution package is not available. See [https://github.com/Bumblebee-Project/Bumblebee/issues/111 #111] for reference.
 
+### Prerequisites
+Before installation you will need:
+
+- VirtualGL
+- drivers packages for your Nvidia card (Nouveau + Gallium3D or Nvidia binaries):
+
+#### Nouveau driver
+To use Bumblebee with Nouveau driver you will need the experimental Gallium3D library. To install it you will need a package providing mesa (LibGL)and xf86-video-nouveau (nouveau Xorg driver).
+
+#### Nvidia driver
+The Nvidia binaries should be installed in some way that won't interfere with mesa package. Otherwise it will break 3D acceleration on the intel card entirely. This could be accomplished by installing the binaries in a different location (like `/usr/lib/nvidia-bumblebee`) and then link the libraries via `LD_LIBRARY_PATH` environment variable. When using Bumblebee with Nvidia there are some variables needed to be set at configuration time.
+
+The configuration is a work in progress and is completely manual for now (we are working on some autoconfiguration) but is usable.
+
+### Configuration
+
+There are some variables regarding installation paths that can be tweaked to fit your directory structure. Some of them are intended for nVidia driver tweaking when it's necessary.
+
+#### Using Nouveau driver
+
+No particular path setting is needed to configure Bumblebee to be used with Nouveau driver
+### Installation
 
 ## About the former (deprecated) installer
 
