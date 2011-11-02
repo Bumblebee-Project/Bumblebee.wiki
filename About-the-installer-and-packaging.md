@@ -1,26 +1,88 @@
 Work in progress... soon will be ready.
 
 We now have a configurable installer that can be used as stand-alone installer for Bumblebee and also can be used to package bumblebee for distribution. The old installer (shipped with versions <=2.4.1) is to be deprecated and it's usage is not recommended in later versions, still at the end of this article you will find the documentation for it.
-## Using the installer
+# Using the installer
 This documentation is intended for somewhat advanced users and packagers. Should only be followed by users whiling to test new features yet to be published or in cases when a distribution package is not available. See [issue #111][1] for reference.
-### Prerequisites
+## Prerequisites
 Before installation you will need:
 
 - VirtualGL
 - drivers packages for your Nvidia card (Nouveau + Gallium3D or Nvidia binaries):
 
-#### Nouveau driver
+### Nouveau driver
 To use Bumblebee with Nouveau driver you will need the experimental Gallium3D library. To install it you will need a package providing mesa (LibGL)and xf86-video-nouveau (nouveau Xorg driver).
-#### Nvidia driver
+### Nvidia driver
 The Nvidia binaries should be installed in some way that won't interfere with mesa package. Otherwise it will break 3D acceleration on the intel card entirely. This could be accomplished by installing the binaries in a different location (like `/usr/lib/nvidia-bumblebee`) and then link the libraries via `LD_LIBRARY_PATH` environment variable. When using Bumblebee with Nvidia there are some variables needed to be set at configuration time.
 
 The configuration is a work in progress and is completely manual for now (we are working on some autoconfiguration) but is usable.
 
-### Configuration
+## Configuration
 There are some variables regarding installation paths that can be tweaked to fit your directory structure. Some of them are intended for nVidia driver tweaking when it's necessary.
-#### TODO: VARIABLE SETTING SUMMARY
 
-#### Setting the drivers to be used
+### Variables summary
+For a complete list of the variables and their meaning run: `$ ./configure --help`
+
+````
+--prefix=PREFIX
+````
+
+Install files under directory PREFIX. Defaults to `/usr/local`.
+
+````
+--bindir=DIR
+````
+
+Install binary files to directory DIR. Defaults to `PREFIX/bin`. Not that changing this variable setting is relative to the root directory, PREFIX won't apply.
+
+````
+--sbindir=DIR
+````
+
+Install system binary files to directory DIR. Defaults to `PREFIX/sbin`. Not that changing this variable setting is relative to the root directory, PREFIX won't apply.
+
+````
+--libdir=DIR
+````
+
+Install library files to directory DIR. A subdirectory named `bumblebee` will be created. Defaults to `PREFIX/lib`. Not that changing this variable setting is relative to the root directory, PREFIX won't apply.
+
+````
+--datadir=DIR
+````
+
+Install read-only architecture-independent data to directory DIR. A subdirectory named `bumblebee` will be created. Defaults to `PREFIX/share`. Not that changing this variable setting is relative to the root directory, PREFIX won't apply.
+
+````
+--confdir=DIR
+````
+
+Install configuration files to directory DIR. A subdirectory named `bumblebee` will be created. Defaults to `PREFIX/etc`. Not that changing this variable setting is relative to the root directory, PREFIX won't apply.
+
+````
+--build-dir=DIR
+````
+
+Use DIR instead of '.build' for storing files built by the installer. DIR must exist to avoid accidentally overwriting directories. The entries DIR/stages and DIR/install-files are removed.
+
+````
+--xorg-module-path=XORG_MODULEPATH
+````
+
+This variable tells the installer where to find the nvidia Xorg driver. Is needed only if `nvidia` driver is set.
+
+````
+--nv-lib-path=NV_LIBPATH
+````
+
+This variable tells the installer where to find the nvidia libraries. Is needed only if nvidia driver is set.
+
+````
+--nv-lib32-path=NV_LIBPATH
+````
+
+This variable tells the installer where to find the nvidia 32-bit libraries in a 64-bit system. Is needed only if nvidia driver is set.
+
+### Setting the drivers to be used
 You can select which driver to use by setting the `--driver` option to either `nouveau`, `nvidia` or both (`nouveau,nvidia`). The last driver passed is used by default in the configuration.
 
 To install nouveau support only
@@ -42,7 +104,7 @@ To install nvidia and nouveau support, using nouveau as default
 $ ./configure --driver=nvidia,nouveau
 ````
 
-##### Additional steps for nvidia driver configuration
+#### Additional steps for nvidia driver configuration
 When `nvidia`is set as driver, additional parameters should be passed telling Bumblebee where to find the nvidia binaries (we installed nvidia drivers in a different location than default, remember). Then you must set the variables `--xorg-module-path` and `--nv-lib-path` and optionally `--nv-lib32-path` to point where the nvidia libraries are. On ArchLinux you do:
 
 ````Shell
@@ -51,7 +113,7 @@ $ ./configure --driver=nvidia \
     --nv-lib-path=/usr/lib/nvidia-bumblebee \
     --nv-lib32-path=/usr/lib32/nvidia-bumblebee 
 ````
-#### Installing system-wide
+### Installing system-wide
 You can install Bumblebee system-wide by changing the `--prefix` variable to `/usr` (defaults to `/usr/local`) and `--confdir` to `/etc`.
 
 ````Shell
@@ -59,7 +121,7 @@ $ ./configure --prefix=/usr \
     --confdir=/etc
 ````
 
-### Installation
+## Installation
 After configuration is complete, you can install Bumblebee by running `make`and then `make install` as root. Optionally you can pass a `DESTDIR=<path>` variable to `make install` to install Bumblebee to a different root (useful for packagers).
 
 ````Shell
@@ -74,20 +136,20 @@ $ make
 # make install DESTDIR=$pkgdir
 ````
 
-### Post-installation steps
+## Post-installation steps
 When installed this way. Bumblebee needs some distribution-specific and machine-specific configurations.
 
-#### Add the user to the `bumblebee`group
+### Add the user to the `bumblebee`group
 For a user to be able to run Bumblebee, (s)he needs to be part of the `bumblebee` group. To do so:
 
 ````Shell
 # usermod -a -G bumblebee <username>
 ````
 
-#### Setting up the daemon handler
+### Setting up the daemon handler
 You must install a daemon handler and register it to the system services for Bumblebee to work. There is a distro-agnostic handler located on the data directory (default to `/usr/local/share/bumblebee`) that can be used when no distribution-specific handler is present. You should copy the handler executable file to your init directory (`/etc/init.d/` in Ubuntu, `/etc/rc.d/` in ArchLinux) and register it to start at boot.
 
-#### Configuring the BusID of the nvidia card
+### Configuring the BusID of the nvidia card
 Then you will need to edit the files `CONFDIR/xorg.conf.{nvidia,nouveau}` to set the PCI BusID of your nvidia card. To get the BusID of your card:
 
 ````Shell
@@ -105,7 +167,7 @@ EndSection
 ...
 ````
 
-### TODO: AUTOMATING POST INSTALL
+## TODO: AUTOMATING POST INSTALL
 
 Here is an example post installation script for the ArchLinux package:
 
@@ -153,7 +215,8 @@ post_install() {
     echo
 }
 ````
-## About the former (deprecated) installer
+
+# About the former (deprecated) installer
 
 _Warning:_ This installer is to be deprecated and it's usage is discouraged.
 
