@@ -8,7 +8,7 @@ This wiki is under construction, you are most welcome to share your knowledge!
 * [[Supported drivers]]
 * [[ACPI]]
 * [[ACPI Removed]]
-* [[Reporting Issues]]
+* [[Troubleshooting]]
 * [[Developers]]
 
 Targeted at developers:
