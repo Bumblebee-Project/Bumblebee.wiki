@@ -15,4 +15,6 @@ Then, describe as accurately as possible your problem.
 
 Please also run the bugreport tool (`bumblebee-bugreport`) and mail it to us, including the issue number in the title. If you have a [Launchpad account][1], send it to bumblebee@lists.launchpad.net, otherwise register for one or mail it to a Bumblebee developer (e.g. lekensteyn@gmail.com) who will forward the mail.
 
+_ArchLinux users, please note the package `dmidecode` is needed to run `bumblebee-bugreport`._
+
  [1]: https://launchpad.net/+login
