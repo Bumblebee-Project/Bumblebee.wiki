@@ -149,6 +149,9 @@ For a user to be able to run Bumblebee, (s)he needs to be part of the `bumblebee
 ### Setting up the daemon handler
 You must install a daemon handler and register it to the system services for Bumblebee to work. There is a distro-agnostic handler located on the data directory (default to `/usr/local/share/bumblebee`) that can be used when no distribution-specific handler is present. You should copy the handler executable file to your init directory (`/etc/init.d/` in Ubuntu, `/etc/rc.d/` in ArchLinux) and register it to start at boot.
 
+### Setting up bash completion (optional)
+There is a file for bash completion on the data folder, that must be installed manually on the appropriate directory. Under Archlinux is `/etc/bash_completion.d/optirun`
+
 ### Configuring the BusID of the nvidia card
 Then you will need to edit the files `CONFDIR/xorg.conf.{nvidia,nouveau}` to set the PCI BusID of your nvidia card. To get the BusID of your card:
 
