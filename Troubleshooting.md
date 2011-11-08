@@ -36,6 +36,12 @@ then you've likely added the `ubuntu-x-swat/x-updates` PPA before which was remo
     sudo apt-get upgrade
 After upgrading, restart the X server (or just reboot the machine).
 
+## Desktop effects do not work anymore
+If you've generated `/etc/X11/xorg.conf` using `nvidia-xconfig`, remove that file. It's not compatible with Optimus laptops:
+
+    sudo rm /etc/X11/xorg.conf
+See also *If you've installed from MrMEEE repository* and *Error: couldn't get an RGB, Double-buffered visual*.
+
 ## optirun does not work
 `optirun` is quite helpful in debugging, i.e. when you need to re-login after installation or if you forgot to add yourself to the `bumblebee` group. There are many reasons why `optirun` would fail to run and give the error message ` The Bumblebee X server was not available, please check the Bumblebee logfile at /var/log/bumblebee.log`. To start debugging, look in `/var/log/bumblebee.log` and `/var/log/Xorg.8.log` (replace `8` by the `VGL_DISPLAY` setting in `/etc/bumblebee/bumblebee.conf`). New log messages are appended to the end, so make sure you look at the end of your log file for recent messages.
 
