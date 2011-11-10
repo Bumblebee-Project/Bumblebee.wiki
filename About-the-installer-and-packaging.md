@@ -10,7 +10,7 @@ Before installation you will need:
 - drivers packages for your Nvidia card (Nouveau + Gallium3D or Nvidia binaries):
 
 ### Nouveau driver
-To use Bumblebee with Nouveau driver you will need the experimental Gallium3D library. To install it you will need a package providing mesa (LibGL)and xf86-video-nouveau (nouveau Xorg driver).
+To use Bumblebee with Nouveau driver you will need the experimental Gallium3D library. To install it you will need a package providing mesa (LibGL), xf86-video-nouveau (nouveau Xorg driver) and nouveau-dri.
 ### Nvidia driver
 The Nvidia binaries should be installed in some way that won't interfere with mesa package. Otherwise it will break 3D acceleration on the intel card entirely. This could be accomplished by installing the binaries in a different location (like `/usr/lib/nvidia-bumblebee`) and then link the libraries via `LD_LIBRARY_PATH` environment variable. When using Bumblebee with Nvidia there are some variables needed to be set at configuration time.
 
