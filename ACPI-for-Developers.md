@@ -67,7 +67,7 @@ Extracting each part from `\_SB_.PCI0.P0P2.PEGP._STA`:
 
 - `\_SB` - System bus tree (Package)
 - `PCI0` - PCI Bus (Bus Object)
-- `P0P2` - ??? (note that it's a P - Zero - P and not P - O - P.
+- `P0P2` - Device (note that it's a P - Zero - P and not P - O - P.
 - `PEGP` - PCI Express Graphics Port (guessed)
 - `_STA` - a method for checking whether a device is enabled or not
 
