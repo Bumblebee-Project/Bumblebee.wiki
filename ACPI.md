@@ -19,6 +19,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <th>nVidia Card</th>
 </tr>
 <tr>
+  <td>Alienware M11x R1</td>
+  <td>Alienware</td>
+  <td>0VWGCV</td>
+  <td>A05</td>
+  <td>Alienware</td>
+  <td>M11x</td>
+  <td>A05</td>
+  <td>2a42</td>
+  <td>0caf</td>
+</tr>
+<tr>
   <td>Alienware M11x R3</td>
   <td>Alienware</td>
   <td>M11xR3</td>
@@ -39,6 +50,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>A04</td>
   <td>0116</td>
   <td>0df4</td>
+</tr>
+<tr>
+  <td>Alienware M14x R1</td>
+  <td>Alienware</td>
+  <td>M14xR1</td>
+  <td>A01</td>
+  <td>Alienware</td>
+  <td>M14xR1</td>
+  <td>A01</td>
+  <td>0126</td>
+  <td>0dcd</td>
 </tr>
 <tr>
   <td>Acer Aspire 3830TG</td>
@@ -85,10 +107,21 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0df4</td>
 </tr>
 <tr>
+  <td>Acer Aspire 7739G</td>
+  <td>Acer</td>
+  <td>HMA71_CP</td>
+  <td>Type2 - Board Version</td>
+  <td>Acer</td>
+  <td>Acer-Aspire 7739G</td>
+  <td>V1.01</td>
+  <td>0046</td>
+  <td>1050</td>
+</tr>
+<tr>
   <td>Acer Aspire 7739ZG</td>
   <td>Acer</td>
-  <td>HMA71_CP- Type2</td>
-  <td>Board Version</td>
+  <td>HMA71_CP</td>
+  <td>Type2 - Board Version</td>
   <td>Acer</td>
   <td>Acer-Aspire 7739ZG</td>
   <td>V1.00</td>
@@ -151,12 +184,34 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0df4</td>
 </tr>
 <tr>
+  <td>Asus K73SV/X73SV</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>K73SV</td>
+  <td>1.0</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>K73SV</td>
+  <td>1.0</td>
+  <td>0116</td>
+  <td>0df4</td>
+</tr>
+<tr>
   <td>Asus K93SV/X93SV</td>
   <td>ASUSTeK Computer Inc.</td>
   <td>K93SV</td>
   <td>1.0</td>
   <td>ASUSTeK Computer Inc.</td>
   <td>K93SV</td>
+  <td>1.0</td>
+  <td>0116</td>
+  <td>0df4</td>
+</tr>
+<tr>
+  <td>Asus N43SL</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>N43SL</td>
+  <td>1.0</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>N43SL</td>
   <td>1.0</td>
   <td>0116</td>
   <td>0df4</td>
@@ -226,6 +281,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>1.0</td>
   <td>0046</td>
   <td>0a35</td>
+</tr>
+<tr>
+  <td>Asus N73JF</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>N73JF</td>
+  <td>1.0</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>N73JF</td>
+  <td>1.0</td>
+  <td>0046</td>
+  <td>0df0</td>
 </tr>
 <tr>
   <td>Asus N73SV</td>
