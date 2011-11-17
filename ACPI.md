@@ -140,7 +140,7 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>1050</td>
 </tr>
 <tr>
-  <td>Asus K53SV</td>
+  <td>Asus K53SV/X53SV</td>
   <td>ASUSTeK Computer Inc.</td>
   <td>K53SV</td>
   <td>1.0</td>
@@ -151,7 +151,7 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0df4</td>
 </tr>
 <tr>
-  <td>Asus K93SV</td>
+  <td>Asus K93SV/X93SV</td>
   <td>ASUSTeK Computer Inc.</td>
   <td>K93SV</td>
   <td>1.0</td>
@@ -237,6 +237,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>1.0</td>
   <td>0116</td>
   <td>0df4</td>
+</tr>
+<tr>
+  <td>Asus N82JV</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>N82JV</td>
+  <td>1.0</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>N82JV</td>
+  <td>1.0</td>
+  <td>0046</td>
+  <td>0caf</td>
 </tr>
 <tr>
   <td>Asus P52Jc</td>
@@ -404,6 +415,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0dda</td>
 </tr>
 <tr>
+  <td>Dell Precision M6600</td>
+  <td>Dell Inc.</td>
+  <td>04YY4M</td>
+  <td>A00</td>
+  <td>Dell Inc.</td>
+  <td>Precision M6600</td>
+  <td>01</td>
+  <td>0126</td>
+  <td>0e3a</td>
+</tr>
+<tr>
   <td>Dell Vostro 3500</td>
   <td>Dell Inc.</td>
   <td>0NVXFV</td>
@@ -413,6 +435,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>A10</td>
   <td>0046</td>
   <td>0a75</td>
+</tr>
+<tr>
+  <td>Dell Vostro 3700</td>
+  <td>Dell Inc.</td>
+  <td>07VWR8</td>
+  <td>A10</td>
+  <td>Dell Inc.</td>
+  <td>Vostro 3700</td>
+  <td>A10</td>
+  <td>0046</td>
+  <td>0a29</td>
 </tr>
 <tr>
   <td>Dell Vostro 3750</td>
@@ -444,6 +477,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>Dell Inc.</td>
   <td>XPS L501X</td>
   <td>A04</td>
+  <td>0046</td>
+  <td>0df1</td>
+</tr>
+<tr>
+  <td>Dell XPS 15</td>
+  <td>Dell Inc.</td>
+  <td>00CKNG</td>
+  <td>A08</td>
+  <td>Dell Inc.</td>
+  <td>XPS L501X</td>
+  <td>A08</td>
   <td>0046</td>
   <td>0df1</td>
 </tr>
