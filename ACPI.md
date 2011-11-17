@@ -723,6 +723,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0df1</td>
 </tr>
 <tr>
+  <td>Samsung RC530</td>
+  <td>SAMSUNG ELECTRONICS CO., LTD.</td>
+  <td>RC530_RC730</td>
+  <td>01WD</td>
+  <td>SAMSUNG ELECTRONICS CO., LTD.</td>
+  <td>RC530_RC730</td>
+  <td>01WD</td>
+  <td>0116</td>
+  <td>0df4</td>
+</tr>
+<tr>
   <td>Samsung RF511</td>
   <td>SAMSUNG ELECTRONICS CO., LTD.</td>
   <td>RF511_RF411 _RF711</td>
