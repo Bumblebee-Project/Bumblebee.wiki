@@ -96,6 +96,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0df4</td>
 </tr>
 <tr>
+  <td>Acer Aspire 5750G</td>
+  <td>Acer</td>
+  <td>JE50_HR</td>
+  <td>Base Board Version</td>
+  <td>Acer</td>
+  <td>Aspire 5750G</td>
+  <td>V1.15</td>
+  <td>0116</td>
+  <td>0df7</td>
+</tr>
+<tr>
   <td>Acer Aspire TimeLineX 5830TG</td>
   <td>Acer</td>
   <td>JM50_HR</td>
@@ -630,6 +641,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>Not Available</td>
   <td>LENOVO</td>
   <td>4173RB4</td>
+  <td>ThinkPad T420s</td>
+  <td>0126</td>
+  <td>1056</td>
+</tr>
+<tr>
+  <td>Lenovo ThinkPad T420s</td>
+  <td>LENOVO</td>
+  <td>4174PEG</td>
+  <td>Not Available</td>
+  <td>LENOVO</td>
+  <td>4174PEG</td>
   <td>ThinkPad T420s</td>
   <td>0126</td>
   <td>1056</td>
