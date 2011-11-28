@@ -62,7 +62,8 @@ Write your calls like that in those files (one per line) and nothing else or you
 \_SB.PCI0.RP00.VGA._DSM {0x01,0x02} 0x03 0x04 {0x1,0x0,0x0,0x3}  
 \_SB.PCI0.RP00.VGA._PS3
 ````
-_**Note:** Those calls are example ones and are not expected to work on any device_
+_**Note:** These calls are example ones and are not expected to work on any device_
+After inserting these calls, you need to enable power management by replacing `ENABLE_POWER_MANAGEMENT=N` with `ENABLE_POWER_MANAGEMENT=Y` in `/etc/bumblebee/bumblebee.conf`.
 
 You may found some calls here (untested and untrusted):  
 http://hybrid-graphics-linux.tuxfamily.org/index.php?title=ACPI_calls
