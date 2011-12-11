@@ -119,12 +119,12 @@ A repository dedicated to tools for ACPI tables analysis can be found at https:/
 ### PCI configuration space
 While this has little to do with ACPI itself, this information is relevant for PM. If the card is disabled before suspend, `lspci -d10de: -vvv` will show something like this:
 
-> 01:00.0 VGA compatible controller: nVidia Corporation GF108 [GeForce GT 425M] (rev ff) (prog-if ff)  
->        !!! Unknown header type 7f
+    01:00.0 VGA compatible controller: nVidia Corporation GF108 [GeForce GT 425M] (rev ff) (prog-if ff)  
+           !!! Unknown header type 7f
 
 After resume, this is gone and the regular information is shown instead. With one big difference: the drivers won't load / X won't start. The `nouveau` will complain with:
 
-> [drm] nouveau 0000:01:00.0: Unsupported chipset 0xffffffff
+    [drm] nouveau 0000:01:00.0: Unsupported chipset 0xffffffff
 
 This is caused by the fact that before suspend, the kernel saves the configuration space. If the card is disabled, the returned configuration space will contain enabled bits only (all 1's, hexadecimal FF...). On resume, the card is enabled (D0 state) and this configuration space is restored. Since the card is enabled, the configuration space is meaningful, but overwritten by junk data.
 After restoring the correct configuration space (which would be performed by rebooting as well), the driver would load again. This space can be written in `/proc/bus/pci/01/00.0` assuming PCI Bus ID 01.00.0.
