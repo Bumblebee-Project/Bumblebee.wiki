@@ -151,8 +151,11 @@ Consider the below side-by-side diff of the configuration space. On the left sid
 ```
 (this diff was generated using `diff -W 80 -y` from data retrieved from `/proc/bus/pci/01/00.0`)
 
+The configuration space is saved on suspend if [no driver is loaded][6]. See also http://www.mjmwired.net/kernel/Documentation/power/pci.txt#427 and http://www.mjmwired.net/kernel/Documentation/power/devices.txt#328
+
  [1]: http://acpi.info/
  [2]: http://acpi.info/spec.htm
  [3]: http://www.usenix.org/event/usenix02/tech/freenix/full_papers/watanabe/watanabe_html/
  [4]: http://www.acpica.org/
  [5]: http://download.intel.com/design/chipsets/embedded/323094.pdf
+ [6]: http://lxr.linux.no/#linux+v3.1.5/drivers/pci/pci-driver.c#L706
