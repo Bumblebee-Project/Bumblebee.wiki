@@ -1,24 +1,23 @@
 This page tries to establish a design for Bumblebee. It's aimed at developers. Developers are encouraged to discuss the points below.
 
-## Installation 
+## Installation
 The installation is distinct from configuration because it has to be executed only once.
 
 - clean the mess named bumblebee-enablecard and other unremoved files (a seperate script)
 - uninstall previous Bumblebee versions
 - <s>display driver installation (currently nvidia, nouveau as option for the future)</s>
-- check for dependencies, but do **not** install these: virtualgl; nvidia (in the future: nvidia or nouveau at your choice)
-- (Ubuntu, possibly others?) to avoid breaking the Intel display, set the default GL lib to Mesa
+- check for dependencies, but do **not** install these: virtualgl; nvidia/nouveau driver
+- To avoid breaking the Intel display, the nvidia libraries need to be installed in a way they don't overwrite libGL from mesa.
 - setup initscript that starts the daemon (`bumblebee -d`)
-- add a group which is allowed to use bumblebee and instruct users to add themselves to it (XXX: do we need to add users from a certain group to it?)
+- add a group which is allowed to use bumblebee and instruct users to add themselves to it (group: `bumblebee`)
 
 ### Installation configuration
-- Xorg settings (these should propably be moved to Installation, at leas):
- - <s>`ConnectedMonitor` setting, known values: `CRT-x`, `DFP-x`</s> `ConnectedMonitor "DFP"` works fine as VirtualGL is faking a CRT screen if needed. Maybe removing this option entirely could be working.
- - `BusID` setting, should be the PCI Bus ID of the nVidia card
+- Xorg settings, a minimum file is provided:
+ - `ConnectedMonitor "DFP"` works fine for nvidia driver as VirtualGL is faking a CRT screen if needed. Nouvea driver doesn't need this option.
+ - `BusID` setting, should be the PCI Bus ID of the nVidia card.
 
 ### Runtime configuration
-We should allow for unattended installations and choose sensible defaults.
-
+Most defaults are set to sane values known to work but they can be tweaked for better performance.
 - VGL preferences (see also [User's Guide for VirtualGL: 19 Advanced configuration][1])
  - `VGL_COMPRESS` sets the compression method for framestransport possible
    values: `yuv`, `jpeg`, `proxy` (VGL default), `xv` (BB default), `rgb`
