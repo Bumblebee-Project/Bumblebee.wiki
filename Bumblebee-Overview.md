@@ -57,7 +57,9 @@ Most defaults are set to sane values known to work but they can be tweaked for b
 This should be distribution specific but there is some basic dependencies that should be met:
 
 - [VirtualGL][3] is the key component. It can be found in binary packages for different distributions (deb and rpm) and can be compiled. It should be packed separately and set as a dependency of bumblebee.
-- Nvidia kernel module and binary drivers. They should be packed in a way that don't interfere with the open LibGL needed to enable 3D acceleration on the intel card (Gallium 3D render engine). This will eventually be optional as the Nouveau driver works on Gallium 3D engine and will be set as default. In such case the packaging will be less painful.
+- Driver modules and libraries. 
+ Nvidia kernel module and binary drivers. They should be packed in a way that don't interfere with the open LibGL needed to enable 3D acceleration on the intel card (Gallium 3D render engine).
+ Nouveau driver works on Gallium 3D engine and will be set as default. In such case the packaging will be less painful.
 - Bumblebee (yes, us!) can be packed easily using the configurable installer (See [[About the installer and packaging]])
 
  [1]: http://virtualgl.cvs.sourceforge.net/viewvc/virtualgl/vgl/doc/index.html#hd0019
