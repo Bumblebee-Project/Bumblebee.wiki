@@ -73,7 +73,18 @@ Restart Bumblebee using `sudo /etc/init.d/bumblebee restart` or `sudo rc.d resta
 ### Failed to initialize the NVIDIA GPU at PCI:1:0:0. Please ...
 `PCI:1:0:0` may vary, but take a look at the last lines of the kernel log (usually located at `/var/log/kern.log`, `/var/log/kernel` or `/var/log/messages`). You're probably using an outdated driver or messed a bit with improper ACPI calls (see above).
 
+### ERROR: ld.so: object 'libdlfaker.so' from LD_PRELOAD cannot be preloaded: ignored.
+If you run Wine (or a 32-bit application) on Ubuntu Oneiric or later and get this error, you need to install the 32-bit libraries for VirtualGL:
+
+    sudo apt-get install virtualgl-libs:i386
+Other reasons why you get this reason:
+
+- The program you're trying to run is a statically linked program. There is no workaround for this
+- The program you're trying to run has a setuid/setgid bit set which makes the program run under the owner of the file. For security reasons, virtualgl cannot hook into it. There is [a workaround with `chmod u+s`][3], but it's very unsafe and not recommended.
+- The environment variable `LD_LIBRARY_PATH` is cleared. See the previous workaround for ways to solve it.
+
 If you cannot solve your issue, continue at [[Reporting Issues]].
 
  [1]: irc://irc.freenode.net/bumblebee
  [2]: http://webchat.freenode.net/?channels=#bumblebee
+ [3]: http://virtualgl.svn.sourceforge.net/viewvc/virtualgl/vgl/trunk/doc/index.html#hd0012
