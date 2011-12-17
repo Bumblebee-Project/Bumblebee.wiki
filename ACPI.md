@@ -63,6 +63,28 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>0dcd</td>
 </tr>
 <tr>
+  <td>Alienware M14x R1</td>
+  <td>Alienware</td>
+  <td>M14xR1</td>
+  <td>A05</td>
+  <td>Alienware</td>
+  <td>M14xR1</td>
+  <td>A05</td>
+  <td>0116</td>
+  <td>0dcd</td>
+</tr>
+<tr>
+  <td>Acer Aspire 3750G</td>
+  <td>Acer</td>
+  <td>JE30</td>
+  <td>Base Board Version</td>
+  <td>Acer</td>
+  <td>Aspire 3750G</td>
+  <td>V1.12</td>
+  <td>0116</td>
+  <td>1050</td>
+</tr>
+<tr>
   <td>Acer Aspire 3830TG</td>
   <td>Acer</td>
   <td>JM30_HR</td>
@@ -171,6 +193,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>1.0</td>
   <td>0046</td>
   <td>0a70</td>
+</tr>
+<tr>
+  <td>Asus K53SC</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>K53SC</td>
+  <td>1.0</td>
+  <td>ASUSTeK Computer Inc.</td>
+  <td>K53SC</td>
+  <td>1.0</td>
+  <td>0116</td>
+  <td>1051</td>
 </tr>
 <tr>
   <td>Asus K53SJ</td>
@@ -655,6 +688,17 @@ Hover over the table header for showing the unabbreviated text in a tooltip. The
   <td>ThinkPad T420s</td>
   <td>0126</td>
   <td>1056</td>
+</tr>
+<tr>
+  <td>Medion Akoya P7812</td>
+  <td>Medion</td>
+  <td>P7812</td>
+  <td>To be filled by O.E.M.</td>
+  <td>Medion</td>
+  <td>P7812</td>
+  <td>To be filled by O.E.M.</td>
+  <td>0116</td>
+  <td>1248</td>
 </tr>
 <tr>
   <td>Medion Erazer X6816</td>
