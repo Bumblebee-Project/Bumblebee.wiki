@@ -19,6 +19,7 @@ Disadvantages:
 This kernel module has been created after months of experience with ACPI calls and supports "legacy" Optimus (with a _DSM function for switching?) and "new" Optimus. It's currently available in the [acpi-stuff][acpi-stuff] repository although it's planned to be migrated to TBP. The file `/proc/acpi/bbswitch` is used.
 
 Advantages:
+
 - Automatically detects the necessary calls for Optimus laptop models, no need for finding ACPI calls on your own.
 - Survives a suspend, i.e. the card stays off after suspend and still works
 - Provides an extra measure to avoid lockups: the card cannot be disabled if a driver is loaded
