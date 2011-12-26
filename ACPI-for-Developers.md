@@ -83,6 +83,7 @@ Resources:
 - The [ACPI spec][2] is the most authoritative resource, the current version is 4.0a (released April 5, 2010; 731 pages)
 - The [ACPI Component Architecture][4]
 - [ACPI implementation on FreeBSD][3]
+- Perhaps also interesting: [ACPI Integrated Graphics Device OpRegion Specification](http://intellinuxgraphics.org/ACPI_IGD_OpRegion_%20Spec.pdf) as mentioned on http://mjg59.livejournal.com/106456.html
 
 ### ACPI and the nvidia card
 
