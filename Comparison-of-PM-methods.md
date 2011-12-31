@@ -40,9 +40,12 @@ Disadvantages:
 
 - Drivers must support this method. The opensource driver `nouveau` is supported, the proprietary `nvidia` driver (from nvidia.com) is not.
 - The card must be turned on before suspend (this is actually a bug, a patch is in progress)
+- Kernel lockups may occur if the graphics card is being accessed while it's sleeping ([issue 8 in Bumblebeed][bbd-issue8])
+- If the state has become corrupted, further ON/OFF calls may cause a soft kernel oops. This could occur on old nouveau versions without the Optimus support and suspend patch or if the nvidia proprietary driver is messing with nouveau.
 
  [acpi_call]: https://github.com/Bumblebee-Project/acpi_call
  [mkottman]: https://github.com/mkottman
  [acpi-stuff]: https://github.com/Lekensteyn/acpi-stuff
  [airlied]: http://airlied.livejournal.com/
  [nouveau-switcheroo-patch]: http://lists.freedesktop.org/archives/nouveau/2011-December/009744.html
+ [bbd-issue8]: https://github.com/Bumblebee-Project/bumblebeed/issues/8
