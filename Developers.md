@@ -21,7 +21,7 @@ The below distributions are supported by the following Bumblebee developers.
 ## Other developers
 - glyptostroboides (Bumblebee UI)
 - MrMEEE (initiator of Bumblebee, continues with his own fork [Ironhide][6])
-- LLStarks (Ubuntu/Mint testing and investigating alternative backends)
+- LLStarks (Ubuntu/Arch QA testing and investigating alternative backends)
 
  [1]: https://github.com/Bumblebee-Project/Bumblebee/issues/new
  [2]: irc://irc.freenode.net/bumblebee-dev
