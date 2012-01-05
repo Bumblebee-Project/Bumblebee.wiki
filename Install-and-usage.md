@@ -53,6 +53,28 @@ Log out and in again to apply changes.
 
 # Usage
 First you would like to take a look at [[Configuration]] to tweak Bumblebee to your liking.
+Then you must run the Bumblebee daemon
+
+````Shell
+# bumblebeed -vv
+````
+
+Run `$ bumblebeed --help` for more options.
+
+To run a program you just run 
+
+````Shell
+$ optirun <program-name>
+````
+
+**Example**
+
+````Shell
+$ optirun glxgears
+````
+
+will run `glxgears` on your dedicated GPU.
+
 WIP
 
 #Deprecated below
