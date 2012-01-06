@@ -3,7 +3,7 @@ Bumblebee was originally designed as a workaround to use the nvidia graphics car
 ## Features
 
 - Allow the use of the graphics card through VirtualGL (stable)
-- Power saving by disabling the discrete card when not needed (unstable) (see [[ACPI Removed]])
+- Power saving by disabling the discrete card when not needed (testing) (see [[bbswitch]], [[ACPI Removed]])
 
 ## Current goals
 
@@ -12,4 +12,3 @@ Bumblebee was originally designed as a workaround to use the nvidia graphics car
 
    - New cards which are unsupported (nvidia drivers support: ftp://download.nvidia.com/XFree86/Linux-x86_64/280.11/README/supportedchips.html; nouveau: http://nouveau.freedesktop.org/wiki/FeatureMatrix)
    - ACPI methods (needs research, see [[ACPI]])
-   - Multiple cards (?)
