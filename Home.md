@@ -6,17 +6,8 @@ This wiki is under construction, you are most welcome to share your knowledge!
 
 * [[Features]]
 * [[Supported drivers]]
-* [[ACPI]]
-* [[ACPI Removed]]
+* [[Install and usage]]
+* [[Configuration]]
+* [[FAQ]]
 * [[Troubleshooting]]
 * [[Developers]]
-
-Targeted at developers:
-
-* [[Coding Standards]]
-* [[Branching Model]]
-* [[Bumblebee Overview]]
-* [[About the installer and packaging]]
-* [[Bumblebee Versioning]]
-* [[ACPI for Developers]]
-* [[Windump as a backend]]
