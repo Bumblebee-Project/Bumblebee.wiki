@@ -855,16 +855,19 @@ If on Fedora:
 
     sudo yum install pmtools iasl
 
-To gather the information, run:
+To gather the information (ACPI tables, motherboard, model and BIOS names/version), run:
 
     mkdir ~/acpiinfo ; cd ~/acpiinfo
     sudo acpidump > acpidump.txt
     acpixtract acpidump.txt
-    ls *.dat | while read i; do iasl -d "$i"; done
+    for i in *.dat; do iasl -d "$i"; done
     : > dmidecode.txt
-    for key in baseboard-manufacturer baseboard-product-name baseboard-version system-manufacturer system-product-name system-version; do printf "%-22s: %s\n" $key "$(sudo dmidecode -s $key)" >> dmidecode.txt; done
-    name="$(cut -d: -f2- dmidecode.txt | sed 's/ *$//;s/^ *//;s/[^A-Za-z0-9.,-]/_/g' | tr '\n' - | sed 's/-$//')"
-    mkdir "$name" && cp *.dsl *.txt "$name" && tar czf "$name.tar.gz" "$name" && ls -l "$PWD/$name.tar.gz"
+    info="system-manufacturer system-product-name system-version"
+    info="$info baseboard-manufacturer baseboard-product-name baseboard-version"
+    info="$info bios-vendor bios-version bios-release-date"
+    for key in $info;do printf "%-22s: %s\n" $key "$(sudo dmidecode -s $key)" >>dmidecode.txt;done
+    name="$(head -2 dmidecode.txt | sed 's/ *$//;s/^[^:]*: *//;s/[^A-Za-z0-9.,-]/_/g' | tr '\n' - | sed 's/-$//')"
+    mkdir -p "$name" && cp *.dsl *.txt "$name" && tar czf "$name.tar.gz" "$name" && ls -l "$PWD/$name.tar.gz"
 
 Please copy the name of the archive in the mail's subject (to help me sort them) and add in your mail the result of the following command:
 
