@@ -1,8 +1,8 @@
 Bumblebee supports both Nvidia proprietary driver and Nouveau.
 
-## Using Nouveau
+# Using Nouveau
 You must be sure your card is supported by looking at Nouveau's [feature matrix](http://nouveau.freedesktop.org/wiki/FeatureMatrix), the other way around is to test it. Then you must have a fairly recent kernel (>=3.1) for such features to work. In most cases the newer the kernel, the more a better features added since Nouveau developers are moving fast on 3D support for Nvidia cards.
-####Packages needed
+###Packages needed
 You will need the experimental Gallium3D libraries shipped in:
 
 -xf86-video-nouveau
@@ -28,7 +28,7 @@ Driver=nouveau
 ...
 ````
 
-## Using Nvidia
+# Using Nvidia
 
 _**WARNING:**You must install the Nvidia binaries in a way that won't break Mesa's LibGL, it's needed for 3D acceleration on the intel card. This means that on most distros you will need a Bumblebee specific package for it to run, the stock packages on most cases will break LibGL._
 
