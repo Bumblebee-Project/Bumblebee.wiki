@@ -19,7 +19,14 @@ Section "Device"
 EndSection
 ````
 
-It should come by default in the stock configuration of Bumblebee.
+It should come by default in the stock configuration of Bumblebee. Next make sure the `bumblebee.conf` file has the `Driver` option set to `nouveau`. See [[Configuration]] for details.
+
+````Shell
+[bumblebeed]
+...
+Driver=nouveau
+...
+````
 
 ## Using Nvidia
 
