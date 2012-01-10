@@ -23,7 +23,7 @@ It should come by default in the stock configuration of Bumblebee.
 
 ## Using Nvidia
 
-You must install the Nvidia binaries in a way that won't break Mesa's LibGL, it's needed for 3D acceleration on the intel card. This means that on most distros you will need a Bumblebee specific package for it to run, the stock packages on most cases will break LibGL.
+_**WARNING:**You must install the Nvidia binaries in a way that won't break Mesa's LibGL, it's needed for 3D acceleration on the intel card. This means that on most distros you will need a Bumblebee specific package for it to run, the stock packages on most cases will break LibGL._
 
 Then make sure the following line is in your configuration file of the Bumblebee Xorg server:
 
