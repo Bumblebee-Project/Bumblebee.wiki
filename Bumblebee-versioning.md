@@ -36,8 +36,6 @@ Bumblebee version are named x.y.z-n+gityyyymmdd.gitrevision~distroppam, where:
 * distro is as above  
 * m is incremented if there is change in the build script specific to dev branch and restarts when we release the version (in order to track the number of changes done to the build script while developing a version)
 
-You could discuss that in issue #62.
-
 ## Versioning in ArchLinux AUR
 ### Stable release
 The versioning system will follow the general x.y.z for the package version. The '-n' will refer only to changes in the PKGBUILD or the maintainer scripts.
