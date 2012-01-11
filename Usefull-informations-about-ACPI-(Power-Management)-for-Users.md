@@ -1,4 +1,4 @@
-Discrete Graphics card can be disabled by using ACPI methods. We're using either bbswitch (a module developed by Lekensteyn) or vga_switcheroo to do this in Bumblebee.
+The discrete graphics card can be disabled by using ACPI methods. We're using either bbswitch (a module developed by Lekensteyn) or vga_switcheroo to do this in Bumblebee.
 
 With bbswitch, we have a way to detects what ACPI methods belong to each laptop, but it may fails sometimes. If it's your case, please follow the instructions at the bottom of the page. Here is a table of the problematic models for which we have the necessary informations to work on.
 
