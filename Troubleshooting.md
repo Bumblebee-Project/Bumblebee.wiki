@@ -1,10 +1,10 @@
 Common issues and their solution can be found here.
 
 ## Are you really using an nVidia Optimus card?
-Only **laptops** have these kind of nVidia Optimus card, so this project won't apply to desktops (for now). Cards from the GT 4xxM series are all Optimus-enabled. The `M` stands for "Mobile".
+Only **laptops** have these kind of nVidia Optimus card, so this project won't apply to desktops (for now). Cards from the GT 4xxM and newer series are all Optimus-enabled. The `M` stands for "Mobile".
 
 ## Have you installed a recent nvidia driver?
-Version 260.19.12 was the first to support a part of the GT 4xxN series. Ensure that you've a recent driver installed. If you're using Ubuntu, install the `ubuntu-x-swat/x-updates` PPA and upgrade `nvidia-current`:
+Version 260.19.12 was the first to support a part of the GT 4xxM series. Ensure that you've a recent driver installed. If you're using Ubuntu, install the `ubuntu-x-swat/x-updates` PPA and upgrade `nvidia-current`:
 
     sudo apt-add-repository ppa:ubuntu-x-swat/x-updates
     sudo apt-get upgrade
@@ -17,7 +17,7 @@ If you've installed Bumblebee or Ironhide from MrMEEE (or the mj-casalogic) repo
     chmod +x cleanup
     sudo ./cleanup
 
-If you're using Ubuntu and installed a PPA version of Bumblebee or Ironhide from mj-casalogic, run:
+If you're using Ubuntu and installed a PPA version of Bumblebee or Ironhide from mj-casalogic, run accordingly:
 
     sudo ppa-purge ppa:mj-casalogic/bumblebee
     sudo ppa-purge ppa:mj-casalogic/ironhide
