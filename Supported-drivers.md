@@ -28,9 +28,11 @@ Driver=nouveau
 ...
 ````
 
+For Power management on this driver you have the option to use [[bbswitch]] or vga-switcheroo. Be aware that vga-switcheroo still have some issues.
+
 # Using Nvidia
 
-_**WARNING:**You must install the Nvidia binaries in a way that won't break Mesa's LibGL, it's needed for 3D acceleration on the intel card. This means that on most distros you will need a Bumblebee specific package for it to run, the stock packages on most cases will break LibGL._
+_**WARNING:**You must install the Nvidia binaries in a way that won't break Mesa's LibGL, it's needed for 3D acceleration on the intel card. This means that on most distros you will need a Bumblebee specific package for it to run, the stock packages on most cases will break LibGL. See #33_
 
 Then make sure the following line is in your configuration file of the Bumblebee Xorg server:
 
@@ -38,15 +40,10 @@ Then make sure the following line is in your configuration file of the Bumblebee
 Section "Device"
     ...
     Driver "nvidia"
-    BusID "PCI:X:X:X"
     ...
 EndSection
 ````
 
-It should come by default in the stock configuration of Bumblebee. The BusID option should be matched with your graphics card Bus ID. You can find it by running:
-
-````Shell
-lspci -v -d 10de:
-````
+For Power management on this driver you have to install and load [[bbswitch]].
 
 You may want to use a newer driver than the one in your distro repo. If on Ubuntu, you may get the latest stable release from here : https://launchpad.net/~ubuntu-x-swat/+archive/x-updates
