@@ -10,14 +10,14 @@ GNU/Linux systems. Such feature involves two graphics cards with two different
 power consumption profiles plugged in a layered way sharing a single
 framebuffer.
 
-#### Where did the name "Bumblebee" come from?
+##### Where did the name "Bumblebee" come from?
 Nvidia' technology is called "Optimus", Dave Airlie' work for supporting
 Optimus hardware is named "PRIME". All of these names come from the
 [Transformers movie][2]. Martin Juhl initially named the idea for this project
 "PRIME-NG" but since it was by no means a real solution nor better idea for
 PRIME, it was renamed to "Bumblebee".
 
-##### I'm confused about so many projects. Which one should I install?
+##### I'm confused about so many projects (MrMeee/Bumblebee, Ironhide, TBP/Bumblebee). Which one should I install?
 
 ### How it works?
 The Bumblebee server disables the discrete video card if no client is detected
