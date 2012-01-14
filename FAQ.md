@@ -17,6 +17,8 @@ Optimus hardware is named "PRIME". All of these names come from the
 "PRIME-NG" but since it was by no means a real solution nor better idea for
 PRIME, it was renamed to "Bumblebee".
 
+##### I'm confused about so many projects. Which one should I install?
+
 ### How it works?
 The Bumblebee server disables the discrete video card if no client is detected
 (if power management is enabled which is the default setting). This is done by
