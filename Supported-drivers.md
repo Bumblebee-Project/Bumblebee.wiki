@@ -3,11 +3,12 @@ Bumblebee supports both Nvidia proprietary driver and Nouveau.
 # Using Nouveau
 You must be sure your card is supported by looking at Nouveau's [feature matrix](http://nouveau.freedesktop.org/wiki/FeatureMatrix), the other way around is to test it. Then you must have a fairly recent kernel (>=3.1) for such features to work. In most cases the newer the kernel, the more a better features added since Nouveau developers are moving fast on 3D support for Nvidia cards.
 ###Packages needed
+
 You will need the experimental Gallium3D libraries shipped in:
 
--xf86-video-nouveau
--nouveau-dri
--libgl
+ - xf86-video-nouveau
+ - nouveau-dri
+ - libgl
 
 Look for the relevant packages in your distro (the package names may differ) and you are all set. Then make sure the following line is in your configuration file of the Bumblebee Xorg server:
 
@@ -42,6 +43,20 @@ Section "Device"
     Driver "nvidia"
     ...
 EndSection
+````
+
+Then make sure you have the `Driver` line in `bumblebee.conf` set to `nvidia`. Additionally you must set the correct paths for the Nvidia Xorg modules and libraries
+
+````Shell
+[bumblebeed]
+...
+Driver=nvidia
+...
+[driver-nvidia]
+...
+LibraryPath=/usr/lib/nvidia-bumblebee:/usr/lib32/nvidia-bumblebee
+XorgModulePath=/usr/lib/nvidia-bumblebee/xorg/,/usr/lib/xorg/modules
+...
 ````
 
 For Power management on this driver you have to install and load [[bbswitch]].
