@@ -4,7 +4,6 @@ This wiki is under construction, you are most welcome to share your knowledge!
 
 ## Contents
 
-* [[Features]]
 * [[Supported drivers]]
 * [[Install and usage]]
 * [[Configuration]]
