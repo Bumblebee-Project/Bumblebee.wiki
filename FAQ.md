@@ -28,6 +28,10 @@ An online database has been added to it, containing user-submitted configuration
 
 While Ironhide is work from one man (Martin) and receives no code review from other developers, the Bumblebee Project team has several developers with varying distributions.
 
+With help of Thulinma, Bumblebee received a development boost which yielded a C daemon+client with better communication possiblities, a more reliable way to detect the server. [acpi_call](https://github.com/mkottman/acpi_call) has been dropped as it does not play nicely with suspend. [[bbswitch]] and vga_switcheroo has been added.
+
+Hopefully you now get a better overview of TBP/Bumblebee and the difference with MrMeee's projects.
+
 ### How it works?
 The Bumblebee server disables the discrete video card if no client is detected
 (if power management is enabled which is the default setting). This is done by
