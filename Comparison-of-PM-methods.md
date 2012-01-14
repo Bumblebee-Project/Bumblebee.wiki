@@ -34,7 +34,7 @@ This method has been available for a longer time and was created by [David Airli
 Advantages:
 
 - The `nouveau` driver does not need to be unloaded
-- No extra modules needs to be loaded, vga_switcheroo is compiled in the kernel and nouveau already supports vga_switcheroo. A patch is necessary for newer Optimus models which is available. (see [properly check for _DSM function support and Optimus support for vga_switcheroo][nouveau-switcheroo-patch])
+- No extra modules needs to be loaded, vga_switcheroo is compiled in the kernel and nouveau already supports vga_switcheroo. A patch is necessary for newer Optimus models which is available. (see [properly check for _DSM function support and Optimus support for vga_switcheroo][nouveau-switcheroo-patch]; this patch has been [accepted for kernel 3.3][dsm-patch-33])
 
 Disadvantages:
 
@@ -49,3 +49,4 @@ Disadvantages:
  [airlied]: http://airlied.livejournal.com/
  [nouveau-switcheroo-patch]: http://lists.freedesktop.org/archives/nouveau/2011-December/009744.html
  [bbd-issue8]: https://github.com/Bumblebee-Project/bumblebeed/issues/8
+ [dsm-patch-33]: http://www.phoronix.com/scan.php?page=news_item&px=MTA0MjY
