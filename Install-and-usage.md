@@ -87,7 +87,7 @@ First you would like to take a look at [[Configuration]] to tweak Bumblebee to y
 Then you must run the Bumblebee daemon
 
 ````Shell
-# bumblebeed -vv
+# bumblebeed -vv --daemon
 ````
 
 Run `$ bumblebeed --help` for more options.
@@ -98,6 +98,8 @@ To run a program you just run
 $ optirun <program-name>
 ````
 
+Run `$ optirun --help` for options
+
 **Example**
 
 ````Shell
@@ -105,28 +107,3 @@ $ optirun glxgears
 ````
 
 will run `glxgears` on your dedicated GPU.
-
-WIP
-
-#Deprecated below
-
-### Setting up bash completion (optional)
-There is a file for bash completion on the data folder, that must be installed manually on the appropriate directory. Under Archlinux is `/etc/bash_completion.d/optirun`
-
-### Configuring the BusID of the nvidia card
-Then you will need to edit the files `CONFDIR/xorg.conf.{nvidia,nouveau}` to set the PCI BusID of your nvidia card. To get the BusID of your card:
-
-````Shell
-$ lspci -d 10de: -n | grep '030[02]:' | cut -d' ' -f1 | tr . :
-````
-
-Then copy the output in this manner:
-
-````
-...
-Section "Device"
-    ...
-    BusID "PCI:<BUISID>"
-EndSection
-...
-````
