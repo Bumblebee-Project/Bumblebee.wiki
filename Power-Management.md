@@ -31,3 +31,5 @@ Please copy the name of the archive in the mail's subject (to help us sort them)
     lspci -vnn | grep '\''[030[02]\]'
 
 Please also precise the marketing reference of your computer (name under which you bought it).
+
+ [1]: https://github.com/Bumblebee-Project/bbswitch
