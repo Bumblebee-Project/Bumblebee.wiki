@@ -35,7 +35,7 @@ the best for that is the nVidia description of their own technology:
 > seamlessly optimizes the notebook to offer the best performance or best
 > battery life depending on the application. And it simply works.
 
-... under Windows.
+... under Windows 7.
 
 ## The first project started to support Optimus under Linux: Prime
 
