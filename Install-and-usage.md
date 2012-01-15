@@ -10,7 +10,7 @@ ArchWiki: https://wiki.archlinux.org/index.php/Bumblebee
 
 ### Ubuntu
 
-PPA:
+PPA: https://launchpad.net/~bumblebee/+archive/stable
 
 Ubuntu Wiki: 
 
@@ -21,19 +21,19 @@ Here are some instructions on how to build the Bumblebee daemon (`bumblebeed`) a
 
 ##### Build Requirements
 
+- git for fetching the code
 - pkg-config
 - autotools (2.68+ recommended)
 - libX11 and developer headers
 - libbsd and developer headers
-- git
 
 ##### Runtime Requirements
 
 - VirtualGL software (www.virtualgl.org)
-- [[bbswitch]] (optional for [[Power Management]])
+- [bbswitch][bbswitch] (optional for [[Power Management]])
 
 ### Build and install
-Now go to a directory of our liking, clone the repository and configure.
+Now go to a directory of your liking, clone the repository and configure.
 
 ````Shell
 $ git clone git://github.com/Bumblebee-Project/bumblebeed.git
