@@ -83,7 +83,7 @@ Below is a story which may make you understand better why our ACPI calls were wr
 
 The ACPI call methods are rocks. The kid is just a messenger, the `acpi_call` module. That worker is the Bumblebee developer team.
 
-# Return of the Power Management
+## Return of the Power Management
 
 Starting with 2.4, we added back support for Power Management. We didn't had finished to read the 700 pages of the ACPI specifications, so that it was still a potential risk, and we warned that we won't give any support if users experienced problem with it at this time. All above problems were still suceptible to occur, although we had made things more secure, so that unless people were using very bad calls, it would have been quite OK. And indeed, it had been, but they were still some issues we want to get rid of.
 
@@ -93,14 +93,20 @@ After some more researches on ACPI, and thanks to the users submitting their ACP
 
 At the same time, Thulinma started to rewrite the project again, transcoding everything to C. A new person in the team also give the project a great boost, which yielded in a whole new Bumblebee. After two months of development, the new Bumblebee 3.0 "Tumbleweed", got out of the repo, providing to everyone the best support that has ever existed for Optimus under Linux. Great performances, automatic power management, a lot of new features, that's what resulted from our team work until now.
 
+## An end to the story ?
+
+We've not been sitting down as you can see, and we're not going to do so now, because we still have a lot of things we want to put in Bumblebee: HDMI output support, VDPAU and alternatives backend, an UI for the users, ...
+
+But this story will have an end, because one day, Prime will land in Linux, and also Wayland should, and this will make Bumblebee obsolete. But they will ever be things from this project in our memories, and also in our system, as some of our work has been included in the Linux kernel.
+
+## Afterword
+
 While Ironhide is the work from one man (Martin) and receives no code review from other developers, the Bumblebee Project team has several developers with varying distributions. The main contributors (in random order) are:
 
 - Samsagax (Arch Linux + nouveau)
 - ArchangeGabriel (Ubuntu + nvidia)
 - Thulinma (new since Bumblebee 3 (unreleased yet), Mandriva + nvidia)
 - Lekensteyn (Ubuntu + nouveau / nvidia)
-
-We've not been sitting down as you can see, and we're not going to do so now, because we still have a lot of things we want to put in Bumblebee.
 
 Hopefully you now get a better overview of TBP/Bumblebee and the difference
 with Martins projects.
