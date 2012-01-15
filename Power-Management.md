@@ -14,6 +14,10 @@ If on Fedora:
 
     sudo yum install pmtools iasl
 
+If on ArchLinux:
+
+   # pacman -S pmtools iasl dmidecode
+
 To gather the information (ACPI tables, motherboard, model and BIOS names/version), run:
 
     mkdir ~/acpiinfo ; cd ~/acpiinfo
