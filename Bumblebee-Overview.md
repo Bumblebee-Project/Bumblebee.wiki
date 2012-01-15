@@ -3,18 +3,16 @@ This page tries to establish a design for Bumblebee. It's aimed at developers. D
 ## Installation
 The installation is distinct from configuration because it has to be executed only once.
 
-- clean the mess named bumblebee-enablecard and other unremoved files (a seperate script)
-- uninstall previous Bumblebee versions
-- <s>display driver installation (currently nvidia, nouveau as option for the future)</s>
-- check for dependencies, but do **not** install these: virtualgl; nvidia/nouveau driver
-- To avoid breaking the Intel display, the nvidia libraries need to be installed in a way they don't overwrite libGL from mesa.
+- clean the mess created by MrMEEE/Bumblebee and MrMEEE/IronHide, namely bumblebee-enablecard and other unremoved files (a seperate script, cleanup.sh)
+- uninstall previous Bumblebee versions, make sure the card is on
+- dependencies: virtualgl, nouveau or nvidia, bbswitch
+- to avoid breaking the Intel display, the nvidia libraries need to be installed in a way they don't overwrite libGL from mesa.
 - setup initscript that starts the daemon (`bumblebee -d`)
 - add a group which is allowed to use bumblebee and instruct users to add themselves to it (group: `bumblebee`)
 
 ### Installation configuration
-- Xorg settings, a minimum file is provided:
- - `ConnectedMonitor "DFP"` works fine for nvidia driver as VirtualGL is faking a CRT screen if needed. Nouvea driver doesn't need this option.
- - `BusID` setting, should be the PCI Bus ID of the nVidia card.
+- Xorg settings, a minimum file is provided.
+- For nVidia, ConnectedMonitor needs to be set, `ConnectedMonitor "DFP"` is the default as a CRT screen may works with it, but a DFP one won't work with CRT as the default.
 
 ### Runtime configuration
 Most defaults are set to sane values known to work but they can be tweaked for better performance.
@@ -24,9 +22,6 @@ Most defaults are set to sane values known to work but they can be tweaked for b
    values: `yuv`, `jpeg`, `proxy` (VGL default), `xv` (BB default), `rgb`
  - `VGL_DISPLAY` sets the X display to be used (this display is started by
    Bumblebee)
-- Bumblebee-specific stuff:
- - `ECO_MODE` - if not connected to a power supply, new programs do not use the
-   nvidia card when `ECO_MODE` is set to `1`.
 
 ## Daemon
 - should start X server on request
