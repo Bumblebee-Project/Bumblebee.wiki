@@ -1,5 +1,5 @@
 ## Contributing
-Help is always welcome. If you've found a bug, [[report it|Reporting Issues]. You are of course welcome to send in patches too or help solving issues. IRC is used for direct communication, feel free to join [#bumblebee-dev on Freenode][2] ([webchat][3]). Note: that channel is solely for development talk, the general help channel is [#bumblebee][4] ([webchat][5])
+Help is always welcome. If you've found a bug, [[report it|Reporting Issues]]. You are of course welcome to send in patches too or help solving issues. IRC is used for direct communication, feel free to join [#bumblebee-dev on Freenode][2] ([webchat][3]). Note: that channel is solely for development talk, the general help channel is [#bumblebee][4] ([webchat][5])
 
 ## Bumblebee developement
 
