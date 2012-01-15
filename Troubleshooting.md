@@ -23,7 +23,7 @@ If you're using Ubuntu and installed a PPA version of Bumblebee or Ironhide from
     sudo ppa-purge ppa:mj-casalogic/ironhide
 Note that you'll need have `ppa-purge` installed for this purpose which can be installed with `sudo apt-get install ppa-purge` if you haven't already.
 
-## Error: couldn't get an RGB, Double-buffered visual
+## Error: couldn't get an RGB, Double-buffered visual (<=2.4.1)
 If you've upgraded to Ubuntu Oneiric and:
 
 - get the above message when running programs from the terminal
@@ -36,16 +36,16 @@ then you've likely added the `ubuntu-x-swat/x-updates` PPA before which was remo
     sudo apt-get upgrade
 After upgrading, restart the X server (or just reboot the machine).
 
-## Desktop effects do not work anymore
+## Desktop effects do not work anymore (<=2.4.1)
 If you've generated `/etc/X11/xorg.conf` using `nvidia-xconfig`, remove that file. It's not compatible with Optimus laptops:
 
     sudo rm /etc/X11/xorg.conf
 See also *If you've installed from MrMEEE repository* and *Error: couldn't get an RGB, Double-buffered visual*.
 
-## optirun does not work
+## optirun does not work (<=2.4.1)
 `optirun` is quite helpful in debugging, i.e. when you need to re-login after installation or if you forgot to add yourself to the `bumblebee` group. There are many reasons why `optirun` would fail to run and give the error message ` The Bumblebee X server was not available, please check the Bumblebee logfile at /var/log/bumblebee.log`. To start debugging, look in `/var/log/bumblebee.log` and `/var/log/Xorg.8.log` (replace `8` by the `VGL_DISPLAY` setting in `/etc/bumblebee/bumblebee.conf`). New log messages are appended to the end, so make sure you look at the end of your log file for recent messages.
 
-## bumblebee.log: FATAL: Error inserting nvidia_current (...): No such device
+## bumblebee.log: FATAL: Error inserting nvidia_current (...): No such device (<=2.4.1)
 If you've previously had installed `ironhide` or `bumblebee` from MrMEEE (or `mj-casalogic`), you've likely messed up your card. It can still be recovered however. Run `lspci -d 10de: -vvnn` and look for blocks starting containing "VGA compatible controller" or "3D controller". If you cannot find any, your card is turned off completely. `!!! Unknown header type 7f` indicates that the card is off too as shown below.
 
     02:00.0 3D controller [0302]: nVidia Corporation Device [10de:0a7a] (rev ff) (prog-if ff)
@@ -54,13 +54,13 @@ In both cases, you can try to run the scripts for enabling your card. If you don
 
 Related: [[ACPI Removed]]
 
-## bumblebee.log: The Bumblebee X server failed to start. Please check /var/log/Xorg.8.log
+## bumblebee.log: The Bumblebee X server failed to start. Please check /var/log/Xorg.8.log (<=2.4.1)
 Check your `/var/log/Xorg.8.log` for possible errors. Use `grep -Fn '(EE' /var/log/Xorg.8.log` for finding errors quickly, prefixed with the line number. Known errors messages and their description are listed below.
 
-### (EE) Failed to load module "kbd" (module does not exist, 0)
+### (EE) Failed to load module "kbd" (module does not exist, 0) (<=2.4.1)
 This is a harmless message.
 
-### (EE) NVIDIA(0): No display devices found for this X screen.
+### (EE) NVIDIA(0): No display devices found for this X screen. (<=2.4.1)
 If you scroll a bit above that error and see something like:
 
     (WW) NVIDIA(GPU-0): Invalid ConnectedMonitor request; request was for 'DFP', but
@@ -70,10 +70,10 @@ Then edit `/etc/bumblebee/xorg.conf.nvidia` and replace `DFP` by `CRT-0` in the 
         Option "ConnectedMonitor" "DFP"
 Restart Bumblebee using `sudo /etc/init.d/bumblebee restart` or `sudo rc.d restart bumblebee`.
 
-### Failed to initialize the NVIDIA GPU at PCI:1:0:0. Please ...
+### Failed to initialize the NVIDIA GPU at PCI:1:0:0. Please ... (<=2.4.1)
 `PCI:1:0:0` may vary, but take a look at the last lines of the kernel log (usually located at `/var/log/kern.log`, `/var/log/kernel` or `/var/log/messages`). You're probably using an outdated driver or messed a bit with improper ACPI calls (see above).
 
-### ERROR: ld.so: object 'libdlfaker.so' from LD_PRELOAD cannot be preloaded: ignored.
+### ERROR: ld.so: object 'libdlfaker.so' from LD_PRELOAD cannot be preloaded: ignored. (<=2.4.1)
 If you run Wine (or a 32-bit application) on Ubuntu Oneiric or later and get this error, you need to install the 32-bit libraries for VirtualGL:
 
     sudo apt-get install virtualgl-libs:i386
