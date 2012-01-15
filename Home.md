@@ -20,7 +20,7 @@ This wiki is under construction, you are most welcome to share your knowledge!
 
 ## Project Management
 
-* [[Working in the team]]
+* [[Contributing and joining the team]]
 * [[Coding Standards]]
 * [[Git Branching Model|Branching Model]]
 * [[Versionning]]
