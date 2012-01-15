@@ -1,4 +1,6 @@
-Welcome to The Bumblebee Project wiki!
+# The Bumblebee Project Wiki
+
+Welcome to our wiki!
 
 (Note : we need a description of the project here (i.e. Features))
 
