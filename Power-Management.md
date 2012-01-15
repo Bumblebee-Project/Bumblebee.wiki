@@ -2,7 +2,7 @@
 
 The discrete graphics card can be disabled by using ACPI methods. We're using either [bbswitch][1] (a module developed by Lekensteyn) or vga_switcheroo (kernel module, experimental) to do this in Bumblebee.
 
-Since Bumblebee 3.0, this feature is enabled by default, using bbswitch. This allow automatic PM, without any configuration needs. However, it's a developement module, so it's not perfect and may fail on some laptops.
+Since Bumblebee 3.0, this feature is enabled by default, using bbswitch. This allow automatic PM, without any configuration needs. However, it's a module in development, so it's not perfect and may fail on some laptops.
 
 If Power Management doesn't work (please check the FAQ to be sure of this first) on your model, to help us support it, please do the followings and email the created archive to hybrid.graphics@free.fr:
 
