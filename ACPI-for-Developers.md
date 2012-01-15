@@ -1,4 +1,4 @@
-*please share your ACPI knowledge*
+*Please share your ACPI knowledge*
 
 ACPI is an abbreviation of Advanced Configuration and Power Interface. The standard can be found at [http://acpi.info][1].
 
