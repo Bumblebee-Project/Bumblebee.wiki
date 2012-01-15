@@ -5,22 +5,29 @@ Here you will find instructions in many ways to install, test and use Bumblebee.
 # Install
 The best an recommended way to install Bumblebee is through your distribution repositories. If not such packages exist, then you can still install Bumblebee from git.
 ## Install from packages
-WIP
 ### ArchLinux
+AUR Package: https://aur.archlinux.org/packages.php?ID=52210
+ArchWiki: https://wiki.archlinux.org/index.php/Bumblebee
 ### Ubuntu
 
 ## Install from Git
 Here are some instructions on how to build the Bumblebee daemon (`bumblebeed`) and client (`optirun`). Whenever you see a command preceded by `#` means it must be run as root (i.e. with `sudo`).
 
 ### Prerequisites
-You will need the following:
 
+#### Build Requirements
 - Your card's drivers with 3D acceleration enabled (either nvidia or nouveau)
 - VirtualGL software (www.virtualgl.org)
 - pkg-config
 - autotools (2.68+ recommended)
 - libX11 and developer headers
+- libbsd and developer headers
 - git
+- [[bbswitch]] (optional for [[Power Management]])
+
+#### Runtime Requirements
+
+- VirtualGL software (www.virtualgl.org)
 - [[bbswitch]] (optional for [[Power Management]])
 
 ### Build and install
