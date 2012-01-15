@@ -31,6 +31,7 @@ Here are some instructions on how to build the Bumblebee daemon (`bumblebeed`) a
 
 - VirtualGL software (www.virtualgl.org)
 - [bbswitch][bbswitch] (optional for [[Power Management]])
+- nvidia driver if you want to use it. Please note that you have to install it in a way its library files won't replace intel one in Xorg.
 
 ### Build and install
 Now go to a directory of your liking, clone the repository and configure.
@@ -79,6 +80,8 @@ Log out and in again to apply changes.
 Optionally you can use an init script to start the daemon at boot time.
 
 WIP: Add init options
+
+***
 
 # Usage
 First you would like to take a look at [[Configuration]] to tweak Bumblebee to your liking.
