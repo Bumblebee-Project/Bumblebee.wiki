@@ -1,4 +1,3 @@
-# Bumblebee versioning
 ## General versioning
 
 Bumblebee version are numbered x.y.z-n, where:
