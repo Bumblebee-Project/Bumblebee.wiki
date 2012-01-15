@@ -1,3 +1,5 @@
+# Power Management (PM)
+
 The discrete graphics card can be disabled by using ACPI methods. We're using either [bbswitch][1] (a module developed by Lekensteyn) or vga_switcheroo (kernel module, experimental) to do this in Bumblebee.
 
 Since Bumblebee 3.0, this feature is enabled by default, using bbswitch. This allow automatic PM, without any configuration needs. However, it's a developement module, so it's not perfect and may fail on some laptops.
