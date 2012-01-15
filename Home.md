@@ -23,7 +23,7 @@ This wiki is under construction, you are most welcome to share your knowledge!
 * [[Contributing and joining the team]]
 * [[Coding Standards]]
 * [[Git Branching Model|Branching Model]]
-* [[Versionning]]
+* [[Bumblebee Versionning]]
 * [[Packaging]]
 
 ## Project Developement
