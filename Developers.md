@@ -1,5 +1,4 @@
-## Contributing
-Help is always welcome. If you've found a bug, [[report it|Reporting Issues]]. You are of course welcome to send in patches too or help solving issues. IRC is used for direct communication, feel free to join [#bumblebee-dev on Freenode][2] ([webchat][3]). Note: that channel is solely for development talk, the general help channel is [#bumblebee][4] ([webchat][5])
+Here is a list of different developers involved in the project.
 
 ## Bumblebee developement
 
@@ -27,16 +26,16 @@ The below distributions are supported by the following Bumblebee developers.
 ### Fedora
 - paulvriens
 
-### OpenSUSE
-- Ximi1970
-
 ## Other members
-- MrMEEE (initiator of Bumblebee, continues with his own fork [Ironhide][6])
 - LLStarks (Ubuntu/Arch QA testing and investigating alternative backends)
 - glyptostroboides (developer of bumblebee-ui)
+- danger89 (documentation, testing)
 
- [2]: irc://irc.freenode.net/bumblebee-dev
- [3]: http://webchat.freenode.net/?channels=#bumblebee-dev
- [4]: irc://irc.freenode.net/bumblebee
- [5]: http://webchat.freenode.net/?channels=#bumblebee
- [6]: https://github.com/MrMEEE/ironhide
+## Special thanks
+- MrMEEE (initiator of [Bumblebee][1], continues with his own fork [Ironhide][2])
+
+## Old members
+- Ximi1970 (worked on openSuSE packages formerly)
+
+ [1]: https://github.com/MrMEEE/bumblebee
+ [2]: https://github.com/MrMEEE/ironhide
