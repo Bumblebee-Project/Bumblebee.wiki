@@ -8,17 +8,17 @@ This branch is the most stable one, from here are branching off every other bran
 
 ## hotfix
 
-May branch off from: master  
-Must merge back into: master, develop  
-Branch naming convention: hotfix-*
+**May branch off from:** _master_  
+**Must merge back into:** _master_, _develop_  
+**Branch naming convention:** _hotfix-*_
 
 Such branches are intended to fix as fast as possible issues in the master branch.
 
 ## release
 
-May branch off from: develop  
-Must merge back into: master, develop  
-Branch naming convention: release-*
+**May branch off from:** _develop_  
+**Must merge back into:** _master_, _develop_  
+**Branch naming convention:** _release-*_
 
 Such branches are for testing new versions before releasing them. We may create a beta package building bumblebee from here.
 
@@ -30,25 +30,25 @@ This is the branch that receive all the new features that are implemented. The d
 
 ### common-feature
 
-May branch off from: develop  
-Must merge back into: develop  
-Branch naming convention: common-feature_name
+**May branch off from:** _develop_  
+**Must merge back into:** _develop_  
+**Branch naming convention:** _common-feature_name_
 
 Such branches contain new features for which implementation is in progress and that are common for all distros.
 
-### distro-feature
+### distro-feature (maybe obsolete starting with 3.0)
 
-May branch off from: develop  
-Must merge back into: develop  
-Branch naming convention: distro-feature_name
+**May branch off from:** _develop_  
+**Must merge back into:** _develop_  
+**Branch naming convention:** _distro-feature_name_
 
 Such branches contain new features for which implementation is in progress and that are specific to the distro. It includes as well feature that have been implemented for others distro and are being implemented for this as feature that are really specific to the distro (such as using a distro tools for doing something particular).
 
 distro should be replaced by distro name (ex: Ubuntu, Fedora, ...).
 
-#About the "to_clean" branch
+# About the "to_clean" branch in Bumblebee-old
 
-This branch is a temporary one created for the BIG CLEAN purposes. It will be deleted when everything in it will be no longer needed. Please don't make any changes to this branch.
+This branch was a temporary one created for the BIG CLEAN purposes. It would have been deleted when everything in it would have been no longer needed.
 
 # How to work with branches
 
@@ -161,6 +161,6 @@ If a branch appears to be a bad idea for a reason or another, you may want to de
 
 ## Delete a branch on a remote
 
-Please let ArchangeGabriel do this on the team repo (it is here mostly for his deficient memory)
+Please let ArchangeGabriel do this on the team repo (it is here mostly for his deficient memory).
 
 `git push <remote> :heads/<branch_to_delete>`
