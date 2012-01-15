@@ -16,7 +16,7 @@ If on Fedora:
 
 If on ArchLinux:
 
-   # pacman -S pmtools iasl dmidecode
+    # pacman -S pmtools iasl dmidecode
 
 To gather the information (ACPI tables, motherboard, model and BIOS names/version), run:
 
