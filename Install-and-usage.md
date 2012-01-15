@@ -1,5 +1,3 @@
-Work in progress... soon will be ready.
-
 Here you will find instructions in many ways to install, test and use Bumblebee.
 
 # Install
