@@ -46,7 +46,7 @@ Such branches contain new features for which implementation is in progress and t
 
 distro should be replaced by distro name (ex: Ubuntu, Fedora, ...).
 
-# About the "to_clean" branch in Bumblebee-old
+## About the "to_clean" branch in Bumblebee-old
 
 This branch was a temporary one created for the BIG CLEAN purposes. It would have been deleted when everything in it would have been no longer needed.
 
