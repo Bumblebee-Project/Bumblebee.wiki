@@ -1,6 +1,4 @@
-WIP
-
-Configuration of both Bumblebee daemon (`bumblebeed`) and client (`optirun`) are made on a single file located on `$CONFDIR/bumblebee/bumblebee.conf`, depending on how you installed Bumblebee, `CONFDIR` could be `/usr/local/etc` or `/etc`. The file `bumblebee.conf` is self documented.
+WConfiguration of both Bumblebee daemon (`bumblebeed`) and client (`optirun`) are made on a single file located on `$CONFDIR/bumblebee/bumblebee.conf`, depending on how you installed Bumblebee, `CONFDIR` could be `/usr/local/etc` or `/etc`. The file `bumblebee.conf` is self documented.
 
 ## Using Nouveau driver
 
@@ -31,4 +29,4 @@ XorgConfFile=/etc/bumblebee/xorg.conf.nvidia
 ...
 ````
 
-## Power Management
+On Ubuntu, Module is nvidia-current, not nvidia.
