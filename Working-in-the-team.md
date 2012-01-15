@@ -1,6 +1,7 @@
 ## Contributing
 Help is always welcome. If you've found a bug, [[report it|Reporting Issues]]. You are of course welcome to send in patches (using pull requests) too or help solving issues.
 
+## Joining
 If you want to get a step further and help us developing on this project, they are several things to do.
 
 First, start reading our wiki, especially pages in the "Targetted to developers" section.
