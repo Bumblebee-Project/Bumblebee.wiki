@@ -101,7 +101,7 @@ Run `$ optirun --help` for options
 **Example**
 
 ````Shell
-$ optirun glxgears
+$ optirun glxspheres
 ````
 
-will run `glxgears` on your dedicated GPU.
+will run `glxspheres` on your dedicated GPU.
