@@ -2,7 +2,7 @@
 
 Welcome to our wiki!
 
-(Note : we need a description of the project here (i.e. Features))
+The Bumblebee Project is a set of tools developed by people aiming to provide Optimus support under Linux (legacy nVidia hybrid graphics is supported too).
 
 This wiki is under construction, you are most welcome to share your knowledge!
 
