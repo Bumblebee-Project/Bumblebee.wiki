@@ -1,4 +1,4 @@
-*This article is WIP, please discuss at [issue #554][1]*
+*This article is WIP, please discuss at [issue #554 on MrMEEE/bumblebee][1]*
 
 - Indentation cluster: four spaces (not tabs, you can change the tab behavior on most editors to produce spaces when hitting TAB key)
 - Keep it readable, use proper indentation, do not use excessive CAPS or question and exclamation marks.
