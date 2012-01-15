@@ -6,7 +6,7 @@ Welcome to our wiki!
 
 This wiki is under construction, you are most welcome to share your knowledge!
 
-## Usefull pages for users
+# Usefull pages for users
 
 * [[Install and usage]]
 * [[Supported drivers]]
@@ -16,9 +16,9 @@ This wiki is under construction, you are most welcome to share your knowledge!
 * [[Troubleshooting]]
 * [[Reporting Issues]]
 
-## Pages targetted at developers
+# Pages targetted at developers
 
-### Project Management
+## Project Management
 
 * [[Working in the team]]
 * [[Coding Standards]]
@@ -26,13 +26,13 @@ This wiki is under construction, you are most welcome to share your knowledge!
 * [[Versionning]]
 * [[Packaging]]
 
-### Project Developement
+## Project Developement
 
 * [[ACPI|ACPI for Developers]]
 * [[PM methods|Comparison of PM methods]]
 * [[Windump|Windump]]
 
-## Other pages
+# Other pages
 
 * [[History of the project]]
 * [[Developers]]
