@@ -1,4 +1,4 @@
-From discussion in issue [#520](https://github.com/MrMEEE/bumblebee/issues/520).
+From discussion in issue [#520 on MrMEEE/bumblebee](https://github.com/MrMEEE/bumblebee/issues/520).
 
 This is the branching model for Bumblebee developpement. Please read [this](http://nvie.com/posts/a-successful-git-branching-model/). (It will be writed here in function of our needs)
 
