@@ -105,3 +105,5 @@ $ optirun glxspheres
 ````
 
 will run `glxspheres` on your dedicated GPU.
+
+ [bbswitch]: https://github.com/Bumblebee-Project/bbswitch
