@@ -22,14 +22,12 @@ Here are some instructions on how to build the Bumblebee daemon (`bumblebeed`) a
 ### Prerequisites
 
 #### Build Requirements
-- Your card's drivers with 3D acceleration enabled (either nvidia or nouveau)
-- VirtualGL software (www.virtualgl.org)
+
 - pkg-config
 - autotools (2.68+ recommended)
 - libX11 and developer headers
 - libbsd and developer headers
 - git
-- [[bbswitch]] (optional for [[Power Management]])
 
 #### Runtime Requirements
 
