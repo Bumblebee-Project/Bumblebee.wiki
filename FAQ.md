@@ -3,21 +3,21 @@ Work in progress.
 Developers: please add all you want and consider relevant, please use references
 whenever possible.
 
-##### What is Bumblebee?
+### What is Bumblebee?
 
 Bumblebee is a effort to make [Nvidia Optimus][1] enabled laptops work in
 GNU/Linux systems. Such feature involves two graphics cards with two different
 power consumption profiles plugged in a layered way sharing a single
 framebuffer.
 
-##### Where did the name "Bumblebee" come from?
+### Where did the name "Bumblebee" come from?
 Nvidia' technology is called "Optimus", Dave Airlie' work for supporting
 Optimus hardware is named "PRIME". All of these names come from the
 [Transformers movie][2]. Martin Juhl initially named the idea for this project
 "PRIME-NG" but since it was by no means a real solution nor better idea for
 PRIME, it was renamed to "Bumblebee".
 
-##### I'm confused about so many projects (MrMeee/Bumblebee, Ironhide, TBP/Bumblebee). Which one should I install?
+### I'm confused about so many projects (MrMeee/Bumblebee, Ironhide, TBP/Bumblebee). Which one should I install?
 _Based on Lekensteyn's answer [here](https://lists.launchpad.net/hybrid-graphics-linux/msg02031.html):_
 
 In the beginning, there was nothing. Nvidia Optimus users cried for a solution. Then came Martin Juhl with a workaround which he named Prime-NG. Since it was not even remotely close to a real solution like Prime, he renamed it to Bumblebee. The workaround (he called it a "solution", but we prefer to speak of a
