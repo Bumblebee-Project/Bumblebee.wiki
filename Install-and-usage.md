@@ -19,7 +19,7 @@ Here are some instructions on how to build the Bumblebee daemon (`bumblebeed`) a
 
 ### Prerequisites
 
-#### Build Requirements
+##### Build Requirements
 
 - pkg-config
 - autotools (2.68+ recommended)
@@ -27,7 +27,7 @@ Here are some instructions on how to build the Bumblebee daemon (`bumblebeed`) a
 - libbsd and developer headers
 - git
 
-#### Runtime Requirements
+##### Runtime Requirements
 
 - VirtualGL software (www.virtualgl.org)
 - [[bbswitch]] (optional for [[Power Management]])
