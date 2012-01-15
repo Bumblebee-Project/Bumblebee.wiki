@@ -50,6 +50,8 @@ distro should be replaced by distro name (ex: Ubuntu, Fedora, ...).
 
 This branch was a temporary one created for the BIG CLEAN purposes. It would have been deleted when everything in it would have been no longer needed.
 
+***
+
 # How to work with branches
 
 ## Creating a new branch
