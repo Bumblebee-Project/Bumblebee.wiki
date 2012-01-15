@@ -9,8 +9,7 @@ Then, start reading our wiki, especially pages in the "Targetted to developers" 
 
 You should also start to join us on our means of communication.
 
-IRC is used for direct communication, feel free to join [#bumblebee-dev on Freenode][2] ([webchat][3]).
+IRC is used for direct communication, feel free to join [#bumblebee-dev on Freenode][1] ([webchat][2]).
 
  [1]: irc://irc.freenode.net/bumblebee-dev
  [2]: http://webchat.freenode.net/?channels=#bumblebee-dev
-
