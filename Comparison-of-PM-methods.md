@@ -1,7 +1,7 @@
-The discrete nVidia card can be disabled by several methods. The currently mentioned methods (acpi_call, bbswitch and vga_switcheroo) all require manual interaction to enable/disable the device which means that you need to write to a special file. The use of `acpi_call` is discouraged, bbswitch is a better hack for now but eventually vga_switcheroo should be the way to go.
+The discrete nVidia card can be disabled by several methods. The currently mentioned methods (acpi_call, bbswitch and vga_switcheroo) all require manual interaction to enable/disable the device which means that you need to write to a special file. The use of acpi_call is discouraged, bbswitch is a better hack for now but eventually vga_switcheroo should be the way to go.
 
 ### acpi_call
-The dGPU can be disabled using ACPI calls. These calls can be performed with help of a messenger, the kernel module [`acpi_call`][acpi_call]. This module was initially developed by [Michal Kottman][mkottman]. This is the oldest known method. The file `/proc/acpi/call` is used.
+The dGPU can be disabled using ACPI calls. These calls can be performed with help of a messenger, the kernel module [acpi_call][acpi_call]. This module was initially developed by [Michal Kottman][mkottman]. This is the oldest known method. The file `/proc/acpi/call` is used.
 
 Advantages:
 
@@ -12,11 +12,11 @@ Disadvantages:
 - You need to know the ACPI calls for the machine. There are databases for these calls, mainly http://hybrid-graphics-linux.tuxfamily.org/index.php?title=ACPI_calls and http://www.martin-juhl.dk/ironhide/, but these contains a lot misinformation and the mentioned calls may even cause instability
 - Improper calls may lockup the machine or in the worst case lead to requiring a hard reset (power plugs off)
 - The driver must be unloaded.
-- This messenger does not check any conditions. If a driver was loaded and an attempt to disable the dGPU is performed, the machine will lock up shortly afterwards
-- The dGPU cannot be used after resume although it appears as enabled if it was not turned on before suspend (see the bottom of [[ACPI for Developers]] for the cause)
+- This messenger does not check any conditions. If a driver was loaded and an attempt to disable the dGPU is performed, the machine will lock up shortly afterwards.
+- The dGPU cannot be used after resume although it appears as enabled if it was not turned on before suspend (see the bottom of [[ACPI for Developers]] for the cause).
 
 ### bbswitch
-This kernel module has been created after months of experience with ACPI calls and supports "legacy" Optimus (with a _DSM function for switching?) and "new" Optimus. It's currently available in the [acpi-stuff][acpi-stuff] repository although it's planned to be migrated to TBP. The file `/proc/acpi/bbswitch` is used.
+This kernel module has been created after months of experience with ACPI calls and supports "legacy" Optimus (laptop without a _DSM call needed before switching) and "new" Optimus. It's available [here][bbswitch] The file `/proc/acpi/bbswitch` is used.
 
 Advantages:
 
@@ -45,7 +45,7 @@ Disadvantages:
 
  [acpi_call]: https://github.com/Bumblebee-Project/acpi_call
  [mkottman]: https://github.com/mkottman
- [acpi-stuff]: https://github.com/Lekensteyn/acpi-stuff
+ [bbswitch]: https://github.com/Bumblebee-Project/bbswitch
  [airlied]: http://airlied.livejournal.com/
  [nouveau-switcheroo-patch]: http://lists.freedesktop.org/archives/nouveau/2011-December/009744.html
  [bbd-issue8]: https://github.com/Bumblebee-Project/bumblebeed/issues/8
