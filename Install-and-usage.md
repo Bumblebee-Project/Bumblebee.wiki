@@ -7,8 +7,14 @@ The best an recommended way to install Bumblebee is through your distribution re
 ## Install from packages
 ### ArchLinux
 AUR Package: https://aur.archlinux.org/packages.php?ID=52210
+
 ArchWiki: https://wiki.archlinux.org/index.php/Bumblebee
+
 ### Ubuntu
+
+PPA:
+
+Ubuntu Wiki: 
 
 ## Install from Git
 Here are some instructions on how to build the Bumblebee daemon (`bumblebeed`) and client (`optirun`). Whenever you see a command preceded by `#` means it must be run as root (i.e. with `sudo`).
@@ -31,17 +37,32 @@ Here are some instructions on how to build the Bumblebee daemon (`bumblebeed`) a
 - [[bbswitch]] (optional for [[Power Management]])
 
 ### Build and install
-Now go to a directory of our liking, clone the repository and build the binaries
+Now go to a directory of our liking, clone the repository and configure.
 
 ````Shell
 $ git clone git://github.com/Bumblebee-Project/bumblebeed.git
 $ cd bumblebeed
 $ autoreconf -fi
 $ ./configure
-$ make
 ````
 
+To set your default driver to `nvidia` you need to pass some configuration flags to `./configure` step:
+
+````Shell
+$ ./configure CONF_DRIVER=nvidia CONF_DRIVER_MODULE_NVIDIA=nvidia-current \
+  CONF_LDPATH_NVIDIA=/usr/lib/nvidia-current:/usr/lib32/nvidia-current \
+  CONF_MODPATH_NVIDIA=/usr/lib/nvidia-current/xorg,/usr/lib/xorg/modules
+````
+
+_**Note:** Those settings are intended for Ubuntu users, your paths may differ. (See the Warning under Using Nvidia header in [[Supported Drivers]] and [[Configuration]] for more information)_
+
 _**Note:** for system-wide installations, additional arguments must be passed to `./configure` script. Most times `$ ./configure --prefix=/usr --sysconfdir=/etc` is enough. Run `$ ./configure --help` for more information_
+
+Once configuration is ready make the binaries:
+
+````Shell
+$ make
+````
 
 To install just run
 
