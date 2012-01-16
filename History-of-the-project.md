@@ -164,10 +164,9 @@ able to create a new module superseding `acpi_call`: bbswitch.
 
 ## And born again
 
-At the same time, Thulinma started to rewrite the project in the C programming
+At the same time, Samsagax started to rewrite the project in the C programming
 language which has more flexible and powerful features. This development (again
-targetted at security and stability) yielded a new version, Bumblebee 3.0
-"Tumbleweed". The end result: better support that has ever existed for Optimus
+targeted at security and stability) was took over by Thulinma who finished it and yielded a new version, Bumblebee 3.0 "Tumbleweed". The end result: better support that has ever existed for Optimus
 under Linux with the key parts being automatic power management.
 
 ## An end to the story ?
