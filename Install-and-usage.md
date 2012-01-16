@@ -68,23 +68,23 @@ For more configuration options, run `./configure --help` for more information.
 
 Once the configuration has completed, build the binaries:
 
-````Shell
+```Shell
 $ make
-````
+```
 
 To install it system-wide:
 
-````Shell
+```Shell
 # make install
-````
+```
 
 ### Post-installation
 Then you must create group `bumblebee` on your system and add yourself to it
 
-````Shell
+```Shell
 # groupadd bumblebee
 # usermod -a -G bumblebee $USER
-````
+```
 Re-login to apply changes.
 
 You're not ready to use Bumblebee yet, the daemon must be started first
@@ -117,9 +117,9 @@ documentation for instructions on installing one.
 
 To run a program you just run 
 
-````Shell
+```Shell
 $ optirun <program-name>
-````
+```
 
 ## Client (optirun)
 Run `optirun --help` for options or run `man optirun` if you've
