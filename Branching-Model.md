@@ -36,20 +36,10 @@ This is the branch that receive all the new features that are implemented. The d
 
 Such branches contain new features for which implementation is in progress and that are common for all distros.
 
-### distro-feature (maybe obsolete starting with 3.0)
+## dropped branches
+In the bash version of Bumblebee, "to_clean" was used to keep track of the orginal MrMEEE/bumblebee code. It is no longer used nor useful and therefore it has been removed.
 
-**May branch off from:** _develop_  
-**Must merge back into:** _develop_  
-**Branch naming convention:** _distro-feature_name_
-
-Such branches contain new features for which implementation is in progress and that are specific to the distro. It includes as well feature that have been implemented for others distro and are being implemented for this as feature that are really specific to the distro (such as using a distro tools for doing something particular).
-
-distro should be replaced by distro name (ex: Ubuntu, Fedora, ...).
-
-## About the "to_clean" branch in Bumblebee-old
-
-This branch was a temporary one created for the BIG CLEAN purposes. It would have been deleted when everything in it would have been no longer needed.
-
+"DISTRO-dev" would contain distribution-specific code that would eventually be merged back to the other branches. Since we try to be as distro-independent as possible, these branches have been removed. Distribution maintainers should separate their build script from our core code repository.
 ***
 
 # How to work with branches
