@@ -1,63 +1,64 @@
-*This article is WIP, please discuss at [issue #554 on MrMEEE/bumblebee][1]*
+*This article is WIP*
 
-- Indentation cluster: four spaces (not tabs, you can change the tab behavior on most editors to produce spaces when hitting TAB key)
+- Indentation: two spaces in regular C files, four spaces in header files (why?) (not tabs, you can change the tab behavior on most editors to produce spaces when hitting TAB key)
 - Keep it readable, use proper indentation, do not use excessive CAPS or question and exclamation marks.
 - Watch your language, be nice for others.
 - Try to stay within the 80 columns limit (especially comments).
-- function definitions :
+- the `{` for compound statements do not go on a separate line and are separated by one space:
 
-        # note: no space before `()`, one space after it (no newline)
-        func() {
-            local a="Use locals where possible"
-            local b="do not use local a=x b=y"
-            code
+        /* note: no space before `()`, one space after it (no newline) */
+        void func(void) {
+            int
         }
 - control flows:
 
-        # small commands are allowed
-        if single; then cmd; fi
-        
-        if condition; then
-            one
-        elif cond; then
-            two
-        else
-            three
-        fi
+        if (cond) {
+          /* ... */
+        } else if (cond) {
+          /* ... */
+        } else {
+          /* ... */
+        }
+        while (cond) {
+          /* ... */
+        }
 
-        while cond; do
-            stuff
-        done
+        for (i = 0; i < length; i++) {
+          /* ... */
+        }
 
-        for ((i=0; i<$length; i++)); do
-            echo "$i something"
-        done
+        switch (thing) {
+          case 1:
+            break;
+          case 2:
+            /* ... */
+            break;
+          default:
+            /* ... */
+            break;
+        }
 
-        case "$1" in
-          1)# note: two spaces indentation
-            anything
-            ;;
-          2)
-            whatever
-            ;;
-          *)
-            ;;
-        esac
+- Comments: try to explain a code block if it needs to ([examples of useless comments][2]). Try to separate code blocks with a newline. Regular comments should have a space after the `//`, disabled code should have no extra space after it. We now try to use `/* */` as much as possible.
 
-- Comments: try to explain a code block if it needs to ([examples of useless comments][2]). Try to separate code blocks with a newline. Regular comments should have a space after the `#`, disabled code should have no extra space after it.
+        /**
+         * Say hello if I like you
+         * @param name Your name
+         * @return 1 if I like you, 0 otherwise
+         */
+        int say_hello(char *name) {
+          if (strlen(name) % 2 != 0) {
+            /* I hate you */
+            return 0;
+          }
 
-        # turns on the graphical card and loads the driver if necessary
-        bumblebee-enablecard
+          printf("hello %s\n", name);
 
-        # check if optirun is already running
-        if pidof -x /usr/bin/optirun >/dev/null ; then
-            echo "Already running"
-        fi
-
-        # the below code was a bad idea, perhaps it needs to be removed?
-        #if is_coding_at_night; then
-        #    rm -rf /usr
-        #fi
+          /* the below code was a bad idea, perhaps it needs to be removed? */
+          //if (is_coding_at_night) {
+          //    system("rm -rf /usr");
+          //}
+          return 0;
+        }
 
 - Commits: Keep the commit message within 72 characters, split over lines if necessary. Use the first line for a short summary.
 
@@ -66,11 +67,11 @@
         (optional additional description)
 
         - Fixed a bug which could lead to data loss if it's night and the user 
-        about to commit some changes (Closes: GH-123)
+        about to commit some changes (Closes GH-123)
 
         - Removed obsolete references to Prime-NG (GH-554: Clean Up)
 
-    Note the use of `GH-<number>`, it links to an issue. If it's `Closes: GH-<number>`, it also closes issue `<number>`. An extra newline should exist between every new line.
+    Note the use of `GH-<number>`, it links to an issue. If it's [`Closes GH-<number>`, it also closes issue `<number>`][3]. An extra newline should exist between every new line.
 - Commits (2): don't create God commits: commits with a lot of modifications. Split changes. `git-gui` is a great tool for staging changes.
 - PPA Changelog : The changelog for PPA releases should contain relevant details. Our users are not interested in a version number, but in the changes:
 
@@ -87,3 +88,4 @@
 
  [1]: https://github.com/MrMEEE/bumblebee/issues/554
  [2]: http://stackoverflow.com/q/163600/427545
+ [3]: http://stackoverflow.com/q/1687262/427545
