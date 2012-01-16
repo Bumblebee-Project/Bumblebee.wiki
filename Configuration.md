@@ -1,10 +1,10 @@
-WConfiguration of both Bumblebee daemon (`bumblebeed`) and client (`optirun`) are made on a single file located on `$CONFDIR/bumblebee/bumblebee.conf`, depending on how you installed Bumblebee, `CONFDIR` could be `/usr/local/etc` or `/etc`. The file `bumblebee.conf` is self documented.
+Configuration of both Bumblebee daemon (`bumblebeed`) and client (`optirun`) are made on a single file located on `$CONFDIR/bumblebee/bumblebee.conf`, depending on how you installed Bumblebee, `CONFDIR` could be `/usr/local/etc` or `/etc`. The file `bumblebee.conf` has comments explaining the settings. The format is described at http://freedesktop.org/wiki/Specifications/desktop-entry-spec. Most notably, you should not use quotes around values.
 
 ## Using Nouveau driver
 
-Provided you have the packages needed and your card's 3D features are supported by Nouveau yo need to set this options in your `bumblebee.conf`.
+If you're using a very, very recent nouveau driver which supports your card, you can use the nouveau driver by setting the `Driver` setting to `nouveau`:
 
-````Shell
+```
 [bumblebeed]
 Driver=nouveau
 ...
@@ -12,21 +12,22 @@ Driver=nouveau
 KernelDriver=nouveau
 XorgConfFile=/etc/bumblebee/xorg.conf.nouveau
 ...
-````
+```
 
 ## Using Nvidia driver
 
-````Shell
+The NVIDIA driver needs more configuration. Note that `XorgModulePath` is comma-separated.
+
+```
 [bumblebeed]
 Driver=nvidia
 ...
 [driver-nvidia]
 KernelDriver=nvidia
 Module=nvidia
-LibraryPath=PATH TO NVIDIA LIBRARIES
-XorgModulePath=PATH TO NVIDIA XORG MODULES
+LibraryPath=/path/to/nvidia/libraries:/path/to/32-bit/libraries/if/applicable
+XorgModulePath=/path/to/dir/with/nvidia_drv.so/in/it,/path/to/default/xorg/modules
 XorgConfFile=/etc/bumblebee/xorg.conf.nvidia
 ...
-````
-
-On Ubuntu, Module is nvidia-current, not nvidia.
+```
+On Ubuntu and Mandriva, the value for `Module` is `nvidia-current`, not `nvidia`.
