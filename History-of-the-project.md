@@ -81,7 +81,7 @@ Some new features appeared and an online database has been added to bumblebee,
 containing user-submitted configurations (and at a later stage, ACPI calls).
 Occasionally, users contributed to the code, and at some point, ArchangeGabriel
 and Lekensteyn have become more active than MrMEEE on the project. Samsagax has
-also always been there, and he position was the quite the same.
+also always been there, and his position was the quite the same.
 
 Because working in a repository on which only the owner (MrMEEE) can approve
 changes slows down development down and disagreements on the bad development
@@ -96,7 +96,7 @@ removing an important folder.
 ## The rebirth
 
 We decided to rewrite the old MrMEEE/bumblebee codebase which contained some
-design flaws. We instaured a new development architecture, a managed
+design flaws. We established a new development architecture, a managed
 organization and started to rewrite everything from scratch. During this
 process, we got rid of the online database. This allowed for a more secure,
 offline installation. MrMEEE decided not to take part in this project and
@@ -108,11 +108,11 @@ MrMEEE/bumblebee project.
 Unfortunately, this led to the belief that Bumblebee was dead and that Ironhide
 is better or even "deprecates" TBP/Bumblebee. Although the configuration
 database is quite horrible (it downloads unconfirmed scripts which can contain
-even malicous or incomplete code), it sometimes just "works". The Bumblebee
+even malicious or incomplete code), it sometimes just "works". The Bumblebee
 Project team decided not to enable such a feature by default because we are
 focused on stability and do not want to give users a bad experience. A lot
 issues on https://github.com/MrMEEE/ironhide/issues are a result of
-misconfigured ACPI calls.
+misconfiguration of ACPI calls.
 
 ## A floating support of power management
 Initially, we've not provided support for power management using ACPI calls
@@ -134,11 +134,11 @@ call support. It has been copied from a conversation on #bumblebee on Freenode.
 
 > Okay, let's assume a building with dirty windows. You'd like to see more sun
 > and therefore asks a worker to hire someone to get that job done. The worker
-> has never learnt how to clean a dirty window properly, but guess that a rock
+> has never learned how to clean a dirty window properly, but guess that a rock
 > might be the right way to do it. He asks a kid to try cleaning the window
 > with a rock. Now, different things may happen:
 >
-> * the window gets scratched and it even gets more darky
+> * the window gets scratched and it even gets more darkly
 > * the window breaks and nothing blocks the sun anymore
 >
 > In the first case, it has gotten worse. That's the "Module not found" horror
@@ -167,7 +167,7 @@ able to create a new module superseding `acpi_call`: bbswitch.
 At the same time, Samsagax started to rewrite the project in the C programming
 language which has more flexible and powerful features. This development (again
 targeted at security and stability) was took over by Thulinma who finished it and yielded a new version, Bumblebee 3.0 "Tumbleweed". The end result: better support that has ever existed for Optimus
-under Linux with the key parts being automatic power management.
+under Linux, with the key parts being automatic power management.
 
 ## An end to the story ?
 
@@ -177,7 +177,7 @@ support, VDPAU and alternatives backend, an graphical configuration interface,
 ...
 
 This story will end one day with a matured release of PRIME in the Linux
-kernel and/ or other technologies like Wayland providing support for Optimus
+kernel and/or other technologies like Wayland providing support for Optimus
 which will make Bumblebee obsolete.
 
 ## Afterword
