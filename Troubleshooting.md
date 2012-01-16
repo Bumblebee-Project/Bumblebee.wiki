@@ -2,7 +2,9 @@ Common issues and their solution can be found here.
 
 ## Are you really using an nVidia Optimus card?
 Only **laptops** have these kind of nVidia Optimus card, so this project won't apply to desktops (for now). Cards from the 4xxM and newer series are all Optimus-enabled. The `M` stands for "Mobile". But having a 4xxM card isn't enough to be sure that you're having an Optimus laptop. There must also be an integrated video controller in your processor. To check that, run this command in a terminal:  
-`lspci lspci -vnn | grep '\''[030[02]\]'`  
+
+    lspci lspci -vnn | grep '\''[030[02]\]'
+
 If it outputs two lines, then you're likely having an Optimus laptop. Else, it's probably not one, ask on the [hybrid graphics mailing list][hgml] for more informations, providing the above command output.
 
 ## Have you installed a recent nvidia driver?
@@ -48,16 +50,16 @@ If you've generated `/etc/X11/xorg.conf` using `nvidia-xconfig`, remove that fil
 See also *If you've installed from MrMEEE repository* and *Error: couldn't get an RGB, Double-buffered visual*.
 
 ## optirun does not work
-`optirun` is quite helpful in debugging, i.e. when you need to re-login after installation or if you forgot to add yourself to the `bumblebee` group. There are many reasons why `optirun` would fail to run and give the error message ` The Bumblebee X server was not available, please check the Bumblebee logfile at /var/log/bumblebee.log`. To start debugging, look in `/var/log/sys.log` and `/var/log/Xorg.8.log` (replace `8` by the `VGL_DISPLAY` setting in `/etc/bumblebee/bumblebee.conf`). New log messages are appended to the end, so make sure you look at the end of your log file for recent messages.
+`optirun` is quite helpful in debugging, i.e. when you need to re-login after installation or if you forgot to add yourself to the `bumblebee` group. There are many reasons why `optirun` would fail to run. To start debugging, look in `/var/log/sys.log` and `/var/log/Xorg.8.log` (replace `8` by the `VirtualDisplay` setting in `/etc/bumblebee/bumblebee.conf`). New log messages are appended to the end, so make sure you look at the end of your log file for recent messages.
 
-## bumblebee.log: FATAL: Error inserting nvidia_current (...): No such device (<=2.4.1)
+## bumblebee.log: FATAL: Error inserting nvidia_current (...): No such device (<= 2.4.1)
 If you've previously had installed `ironhide` or `bumblebee` from MrMEEE (or `mj-casalogic`), you've likely messed up your card. It can still be recovered however. Run `lspci -d 10de: -vvnn` and look for blocks starting containing "VGA compatible controller" or "3D controller". If you cannot find any, your card is turned off completely. `!!! Unknown header type 7f` indicates that the card is off too as shown below.
 
     02:00.0 3D controller [0302]: nVidia Corporation Device [10de:0a7a] (rev ff) (prog-if ff)
             !!! Unknown header type 7f
 In both cases, you can try to run the scripts for enabling your card. If you don't know how to, join our IRC channel on [Freenode at #bumblebee][1] ([webchat][2]).
 
-## bumblebee.log: The Bumblebee X server failed to start. Please check /var/log/Xorg.8.log (<=2.4.1)
+## bumblebee.log: The Bumblebee X server failed to start. Please check /var/log/Xorg.8.log (<= 2.4.1)
 Check your `/var/log/Xorg.8.log` for possible errors. Use `grep -Fn '(EE' /var/log/Xorg.8.log` for finding errors quickly, prefixed with the line number. Known errors messages and their description are listed below.
 
 ### (EE) Failed to load module "kbd" (module does not exist, 0) (<=2.4.1)
