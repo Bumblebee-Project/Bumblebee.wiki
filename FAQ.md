@@ -62,6 +62,10 @@ the Mesa libraries for 3D acceleration. Read the README for installation
 instructions or check distribution specific documentation: [Arch Linux][5],
 [Ubuntu][6].
 
+### How can I disable my card?
+Bumblebee 3.0 automatically disables your card if it's unused. There is no need
+for additional configuration.
+
  [1]: http://www.nvidia.com/object/optimus_technology.html
  [2]: http://en.wikipedia.org/wiki/Transformers
  [vgl]: http://en.wikipedia.org/wiki/VirtualGL
