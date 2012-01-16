@@ -9,7 +9,7 @@ In front of your issue, add the following:
     for keyword in baseboard-manufacturer baseboard-product-name baseboard-version system-manufacturer system-product-name system-version; do printf "%-22s: " "$keyword";sudo dmidecode -s "$keyword"; done
 If you're not using a distro that uses `sudo`, login as root (`su -`) and perform the above command without `sudo`.
 
-**Bumblebee version**: Please add the version you're running.
+**Bumblebee version**: Please add the version you're running (it can be retrieved by running `optirun --version`)
 
 Then, describe as accurately as possible your problem.
 
