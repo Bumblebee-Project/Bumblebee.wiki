@@ -34,6 +34,18 @@ With help of Thulinma who continued with Samsagax' daemon code, Bumblebee receiv
 
 Hopefully you now get a better overview of TBP/Bumblebee and the difference with MrMEEE's projects.
 
+### There are so many repositories in the project, what are they?
+
+The Bumblebee Project has many repositories holding different parts of the entire collection of software used to make it work. Some parts are not used anymore and some new may come up. They are intended to add different functionality.
+
+**Bumblebee** holds the core application server/client (written in C from version 3.0) and is the one needed for the basic functionality of Bumblebee, GPU offloading on-demand.
+
+**bbswitch** is the repository containing the kernel module used for switching the card ON/OFF
+
+**Bumblebee-old** holds the previous version of Bumblebee (<=2.4.1). Since we rewritten it entirely in C, all issues were closed (when they no longer apply to the new version) and the relevant ones are moved to **Bumblebee**.
+
+**bumblebee-{PPA,AUR}** Hold the scripts needed for making packages for the bumblebee PPA's in Launchpad and PKGBUILDs for ArchLinux AUR.
+
 ### How it works?
 The Bumblebee server disables the discrete video card if no client is detected
 (if power management is enabled which is the default setting). This is done by
@@ -58,13 +70,40 @@ depends on the driver: [open-source nouveau][3] and [proprietary nvidia][4].
 The installation of the Bumblebee core is easy, especially with the nouveau
 driver. If you want to use the proprietary nvidia driver, it is going to be more
 difficult because certain nvidia libraries must be moved to avoid conflicts with
-the Mesa libraries for 3D acceleration. Read the README for installation
-instructions or check distribution specific documentation: [Arch Linux][5],
-[Ubuntu][6].
+the Mesa libraries for 3D acceleration. 
+
+Some distributions have their own Bumblebee packages on their repositories, this method is the most recommended. Read the README for installation instructions or check distribution specific documentation: [Arch Linux][5], [Ubuntu][6].
 
 ### How can I disable my card?
 Bumblebee 3.0 automatically disables your card if it's unused. There is no need
 for additional configuration.
+
+### Can I use my Nvidia card only? I don't care about power consumption.
+In short, no. A few laptops came with a BIOS option to do so, if that's the case of yours, then you can use it and not install Bumblebee.
+
+### Why do I need to launch applications using `optirun` in a terminal? Isn't there an easier way to do so?
+In fact there is a way to launch applications without a terminal. You need to edit your `.desktop` file of that application. We deliberately don't show you how to do it because if you know, you don't need any more information. If you do it wrong you may break something or cause some annoyances. There is a work in progress on this matter involving `bumblebee-ui` for convenience and stability.
+
+### nvidia-settings doesn't work (it tells me I'm not using the card)? 
+Try running
+
+`optirun nvidia-setting -c :8`
+
+### Can't use my HDMI output, is it related?
+We are working on this highly requested feature. It depends highly on the laptop's hard wire. For the moment just trial and error.
+
+### How to check nVidia card performances ? They seems low... (In fact, VirtualGL is dropping frame over 60 fps to avoid useless computation. We need to provide some option to configure VirtualGL to allow max perfs, a little work on VirtualGL configuration will allow that, a rewrite of it to suit perfectly our need too). How can I benchmark my nVidia card to compare to the Intel one ?
+
+/*WIP
+
+### How can I help you ?
+### How can I suggest ideas or request features (IMO, best way to do so is to set up a gmail that forward to LP. Will come back on that point later) ?
+### What is bbswitch ?
+### How to use nouveau instead of nvidia or nvidia instead of nouveau ?
+### What configuration options are available ?
+
+WIP*/
+
 
  [1]: http://www.nvidia.com/object/optimus_technology.html
  [2]: http://en.wikipedia.org/wiki/Transformers
