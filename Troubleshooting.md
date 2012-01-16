@@ -15,18 +15,19 @@ Version 260.19.12 was the first to support Optimus enabled card (but does not su
 
 Also make sure that you don't have drivers installed for older cards. On Ubuntu, these are the packages `nvidia-96`, `nvidia-173` and `nvidia-180`.
 
-## If you've installed from MrMEEE repository
-If you've installed Bumblebee or Ironhide from MrMEEE (or the mj-casalogic) repository, you need to run the cleanup script first because the "uninstaller" of MrMEEE's projects does not cleanup properly:
+## If you have installed from MrMEEE repository
+If you have installed Bumblebee or Ironhide from MrMEEE (or the mj-casalogic) repository
+you are screwed and a reinstallation may be the best option especially if you
+are using Ubuntu.
 
-    wget https://raw.github.com/Bumblebee-Project/Bumblebee/master/cleanup
-    chmod +x cleanup
-    sudo ./cleanup
-
-If you're using Ubuntu and installed a PPA version of Bumblebee or Ironhide from mj-casalogic, run accordingly:
+If you are using Ubuntu and installed a PPA version of Bumblebee or Ironhide from
+mj-casalogic, you can try to uninstall it with:
 
     sudo ppa-purge ppa:mj-casalogic/bumblebee
     sudo ppa-purge ppa:mj-casalogic/ironhide
-Note that you'll need have `ppa-purge` installed for this purpose which can be installed with `sudo apt-get install ppa-purge` if you haven't already.
+Note that you need to have `ppa-purge` installed which can be installed with
+`sudo apt-get install ppa-purge`. Reboot the machine for the crap get off your
+machine.
 
 ## Error: couldn't get an RGB, Double-buffered visual
 If you've upgraded to Ubuntu Oneiric and:
