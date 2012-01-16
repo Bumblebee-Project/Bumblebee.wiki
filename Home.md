@@ -8,7 +8,7 @@ The Bumblebee Project is a set of tools developed by people aiming to provide Op
 
 This wiki is under construction, you are most welcome to share your knowledge!
 
-# Usefull pages for users
+# Useful pages for users
 
 * [[Install and usage]]
 * [[Supported drivers]]
@@ -18,14 +18,14 @@ This wiki is under construction, you are most welcome to share your knowledge!
 * [[Troubleshooting]]
 * [[Reporting Issues]]
 
-# Pages targetted at developers
+# Pages targeted at developers
 
 ## Project Management
 
 * [[Contributing and joining the team]]
 * [[Coding Standards]]
 * [[Git Branching Model|Branching Model]]
-* [[Bumblebee Versionning]]
+* [[Bumblebee Versioning]]
 * [[Packaging]]
 
 ## Project Developement
