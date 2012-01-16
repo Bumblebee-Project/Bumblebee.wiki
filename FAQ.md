@@ -17,7 +17,7 @@ Optimus hardware is named "PRIME". All of these names come from the
 "PRIME-NG" but since it was by no means a real solution nor better idea for
 PRIME, it was renamed to "Bumblebee".
 
-### I'm confused about so many projects (MrMeee/Bumblebee, Ironhide, TBP/Bumblebee). Which one should I install?
+### I'm confused about so many projects (MrMEEE/Bumblebee, Ironhide, TBP/Bumblebee). Which one should I install?
 _Based on Lekensteyn's answer [here](https://lists.launchpad.net/hybrid-graphics-linux/msg02031.html), for a longer version see [[History of the project]]_
 
 In the beginning, there was nothing. Nvidia Optimus users cried for a solution. Then came Martin Juhl with a workaround which he named Prime-NG. Since it was not even remotely close to a real solution like Prime, he renamed it to Bumblebee. The workaround (he called it a "solution", but we prefer to speak of a
@@ -30,9 +30,9 @@ We decided to rewrite the old MrMEEE/bumblebee codebase which contained some des
 
 While Ironhide is work from one man (Martin) and receives no code review from other developers, the Bumblebee Project team has several developers with varying distributions.
 
-With help of Thulinma, Bumblebee received a development boost which yielded a C daemon+client with better communication possiblities, a more reliable way to detect the server. [acpi_call](https://github.com/mkottman/acpi_call) has been dropped as it does not play nicely with suspend. [[bbswitch]] and vga_switcheroo has been added.
+With help of Thulinma who continued with Samsagax' daemon code, Bumblebee received a development boost which yielded a C daemon+client with better communication possiblities, a more reliable way to detect the server. [acpi_call](https://github.com/mkottman/acpi_call) has been dropped as it does not play nicely with suspend. [[bbswitch]] and vga_switcheroo has been added.
 
-Hopefully you now get a better overview of TBP/Bumblebee and the difference with MrMeee's projects.
+Hopefully you now get a better overview of TBP/Bumblebee and the difference with MrMEEE's projects.
 
 ### How it works?
 The Bumblebee server disables the discrete video card if no client is detected
