@@ -1,7 +1,7 @@
 Here you will find instructions in many ways to install, test and use Bumblebee.
 
 # Install
-The best an recommended way to install Bumblebee is through your distribution repositories. If not such packages exist, then you can still install Bumblebee from git.
+The best an recommended way to install Bumblebee is through your distribution repositories. If not such packages exist, then you can still install Bumblebee manually from source.
 ## Install from packages
 ### ArchLinux
 AUR Package: https://aur.archlinux.org/packages.php?ID=52210
@@ -12,56 +12,67 @@ ArchWiki: https://wiki.archlinux.org/index.php/Bumblebee
 
 PPA: https://launchpad.net/~bumblebee/+archive/stable
 
-Ubuntu Wiki: 
+Ubuntu Wiki: https://wiki.ubuntu.com/Bumblebee
 
-## Install from Git
+## Install from source
 Here are some instructions on how to build the Bumblebee daemon (`bumblebeed`) and client (`optirun`). Whenever you see a command preceded by `#` means it must be run as root (i.e. with `sudo`).
 
 ### Prerequisites
 
 ##### Build Requirements
 
-- git for fetching the code
+- the source tarball from https://github.com/Bumblebee-Project/Bumblebee/downloads
+- a C compiler
 - pkg-config
 - autotools (2.68+ recommended)
-- libX11 and developer headers
-- libbsd and developer headers
+- libX11 and development headers
+- libbsd and development headers
+- help2man
 
 ##### Runtime Requirements
 
 - VirtualGL software (www.virtualgl.org)
-- [bbswitch][bbswitch] (optional for [[Power Management]])
-- nvidia driver if you want to use it. Please note that you have to install it in a way its library files won't replace intel one in Xorg.
+- [bbswitch][bbswitch] (optional but recommended for [[Power Management]])
+- drivers. nouveau is an opensource choice. If you want to use the proprietary NVIDIA driver, you have to install it in a way such that its library files won't conflict with the Mesa libraries (notably libGL.so).
 
 ### Build and install
-Now go to a directory of your liking, clone the repository and configure.
 
-````Shell
-$ git clone git://github.com/Bumblebee-Project/bumblebeed.git
-$ cd bumblebeed
-$ autoreconf -fi
+After downloading the source tarball, extract and configure it:
+
+```Shell
+$ tar xf bumblebee-VERSION.tar.gz
+$ cd bumblebee-VERSION
 $ ./configure
-````
+```
 
 To set your default driver to `nvidia` you need to pass some configuration flags to `./configure` step:
 
-````Shell
+```Shell
 $ ./configure CONF_DRIVER=nvidia CONF_DRIVER_MODULE_NVIDIA=nvidia-current \
   CONF_LDPATH_NVIDIA=/usr/lib/nvidia-current:/usr/lib32/nvidia-current \
   CONF_MODPATH_NVIDIA=/usr/lib/nvidia-current/xorg,/usr/lib/xorg/modules
-````
+```
 
-_**Note:** Those settings are intended for Ubuntu users, your paths may differ. (See the Warning under Using Nvidia header in [[Supported Drivers]] and [[Configuration]] for more information)_
+**Note:** Those settings are intended for Ubuntu users, your paths may
+differ. (See the Warning under Using Nvidia header in [[Supported Drivers]]
+and [[Configuration]] for more information)
 
-_**Note:** for system-wide installations, additional arguments must be passed to `./configure` script. Most times `$ ./configure --prefix=/usr --sysconfdir=/etc` is enough. Run `$ ./configure --help` for more information_
+**Note:** the default installation path is `/usr/local`, configuration files
+will be installed to `/usr/local/etc/bumblebee`. To change this to `/usr` and
+`/etc/bumblebee`, use:
 
-Once configuration is ready make the binaries:
+```shell
+$ ./configure --prefix=/usr --sysconfdir=/etc
+```
+For more configuration options, run `./configure --help` for more information.
+
+Once the configuration has completed, build the binaries:
 
 ````Shell
 $ make
 ````
 
-To install just run
+To install it system-wide:
 
 ````Shell
 # make install
@@ -74,24 +85,35 @@ Then you must create group `bumblebee` on your system and add yourself to it
 # groupadd bumblebee
 # usermod -a -G bumblebee $USER
 ````
+Re-login to apply changes.
 
-Log out and in again to apply changes.
-
-Optionally you can use an init script to start the daemon at boot time.
-
-WIP: Add init options
+You're not ready to use Bumblebee yet, the daemon must be started first
+(see *Usage* below). 
 
 ***
 
 # Usage
-First you would like to take a look at [[Configuration]] to tweak Bumblebee to your liking.
-Then you must run the Bumblebee daemon
 
-````Shell
-# bumblebeed -vv --daemon
-````
+The daemon must be started before the client can be used.
 
-Run `$ bumblebeed --help` for more options.
+## Daemon (bumblebeed)
+
+Have a look at [[Configuration]] for configuring Bumblebee. Often, no
+further modifications are needed.
+
+The daemon can be started manually with:
+
+```Shell
+# bumblebeed --daemon
+```
+
+For more command line options, run `bumblebeed --help` (or `man
+bumblebeed` if you've installed manpages).
+
+If you want to start Bumblebee automatically when the system starts,
+you need to use an initscript. Some example initscripts have been
+build in the `scripts/` directory. Refer to your distributions
+documentation for instructions on installing one.
 
 To run a program you just run 
 
@@ -99,14 +121,15 @@ To run a program you just run
 $ optirun <program-name>
 ````
 
-Run `$ optirun --help` for options
+## Client (optirun)
+Run `optirun --help` for options or run `man optirun` if you've
+installed manual pages.
 
-**Example**
+The next command runs the `glxspheres` program on the discrete
+video card:
 
-````Shell
+```Shell
 $ optirun glxspheres
-````
-
-will run `glxspheres` on your dedicated GPU.
+```
 
  [bbswitch]: https://github.com/Bumblebee-Project/bbswitch
