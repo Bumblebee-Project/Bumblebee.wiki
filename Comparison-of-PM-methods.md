@@ -29,7 +29,7 @@ Disadvantages:
 - The driver needs to be unloaded (a warning is printed in the kernel log if you try to disable the card while a driver is loaded). Bumblebee takes care of unloading the driver.
 
 ### vga_switcheroo
-This method has been available for a longer time and was created by [David Airlie][airlied]. It's compiled with a kernel and needs support from drivers. If debugfs is mounted and a switcheroo client has been registered, the file `/sys/kernel/debug/vgaswitcheroo/switch` is available for use.
+This method has been available for a longer time and was created by [Dave Airlie][airlied]. It's compiled with a kernel and needs support from drivers. If debugfs is mounted and a switcheroo client has been registered, the file `/sys/kernel/debug/vgaswitcheroo/switch` is available for use.
 
 Advantages:
 
