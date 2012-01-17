@@ -8,6 +8,9 @@ AUR Package: https://aur.archlinux.org/packages.php?ID=52210
 
 ArchWiki: https://wiki.archlinux.org/index.php/Bumblebee
 
+### Debian
+Debian Wiki: https://wiki.debian.org/Bumblebee
+
 ### Ubuntu
 
 PPA: https://launchpad.net/~bumblebee/+archive/stable
