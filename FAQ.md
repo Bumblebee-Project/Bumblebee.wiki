@@ -96,7 +96,17 @@ Try running
 ### Can't use my HDMI output, is it related?
 We are working on this highly requested feature. It depends highly on the laptop's hard wire. For the moment just trial and error.
 
-### How to check nVidia card performances ? They seems low... (In fact, VirtualGL is dropping frame over 60 fps to avoid useless computation. We need to provide some option to configure VirtualGL to allow max perfs, a little work on VirtualGL configuration will allow that, a rewrite of it to suit perfectly our need too). How can I benchmark my nVidia card to compare to the Intel one ?
+### How to check nVidia card performances ? They seems low...
+
+In fact, VirtualGL, our current backend for copying frames from the nVidia card to the screen, is dropping frame over 60 fps to avoid useless computation. Work is in progress to at least give some options for allowing better performances through VirtualGL, and in the long term to replace VirtualGL by a better system.
+
+### How can I benchmark my nVidia card to compare to the Intel one ?
+
+You will probably not be able to check full performances from the nVidia card, check the question just above.
+
+`glxspheres` can give you a first impression, personally (ArchangeGabriel), I like to use the [Flight of the Navigator][7] demo by Mozilla to make people understand why they need to have their nVidia card working.
+
+For a more relevant test, consider using a program that requires high performances, so that VirtualGL will try to give its best.
 
 ### What is bbswitch ?
 
