@@ -136,9 +136,11 @@ You've got several ways to do so:
  - Send a mail to our mailing list (requires you to have a LaunchPad account).  
  - Send a mail to one of the developers that will forward it to the rest of the team.  
 
-### How can I help you ?
+### How can I make a donation to your organization ?
 
-_WIP_
+We don't accept donations for now.
+
+By the way, the paypal account called The Bumblebee Project belongs to Martin Juhl (MrMEEE), which was a former developer of bumblebee (he is now working on his own fork, IronHide).
 
 
  [1]: http://www.nvidia.com/object/optimus_technology.html
