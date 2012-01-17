@@ -26,7 +26,7 @@ Advantages:
 
 Disadvantages:
 
-- The driver needs to be unloaded
+- The driver needs to be unloaded (a warning is printed in the kernel log if you try to disable the card while a driver is loaded). Bumblebee takes care of unloading the driver.
 
 ### vga_switcheroo
 This method has been available for a longer time and was created by [David Airlie][airlied]. It's compiled with a kernel and needs support from drivers. If debugfs is mounted and a switcheroo client has been registered, the file `/sys/kernel/debug/vgaswitcheroo/switch` is available for use.
@@ -40,7 +40,7 @@ Disadvantages:
 
 - Drivers must support this method. The opensource driver `nouveau` is supported, the proprietary `nvidia` driver (from nvidia.com) is not.
 - The card must be turned on before suspend (this is actually a bug, a patch is in progress)
-- Kernel lockups may occur if the graphics card is being accessed while it's sleeping ([issue 8 in Bumblebeed][bbd-issue8])
+- Kernel lockups may occur if the graphics card is being accessed while it's sleeping ([issue 8 in Bumblebee][bbd-issue8])
 - If the state has become corrupted, further ON/OFF calls may cause a soft kernel oops. This could occur on old nouveau versions without the Optimus support and suspend patch or if the nvidia proprietary driver is messing with nouveau.
 
  [acpi_call]: https://github.com/Bumblebee-Project/acpi_call
@@ -48,5 +48,5 @@ Disadvantages:
  [bbswitch]: https://github.com/Bumblebee-Project/bbswitch
  [airlied]: http://airlied.livejournal.com/
  [nouveau-switcheroo-patch]: http://lists.freedesktop.org/archives/nouveau/2011-December/009744.html
- [bbd-issue8]: https://github.com/Bumblebee-Project/bumblebeed/issues/8
+ [bbd-issue8]: https://github.com/Bumblebee-Project/Bumblebee/issues/8
  [dsm-patch-33]: http://www.phoronix.com/scan.php?page=news_item&px=MTA0MjY
