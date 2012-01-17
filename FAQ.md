@@ -136,6 +136,16 @@ You've got several ways to do so:
  - Send a mail to our mailing list (requires you to have a LaunchPad account).  
  - Send a mail to one of the developers that will forward it to the rest of the team.  
 
+### How to get accurate and fresh informations ?
+
+You may:  
+ - check our GitHub pages, repos and wiki  
+ - subscribe to hybrid.graphics mailing list at launchpad  
+ - follow us on twitter : @Team_Bumblebee for news only, @Bumblebee_Git to be flooded by commits  
+ - check our launchpad page (not updated frequently however)  
+ - join #bumblebee on Freenode to ask for news  
+ - join #bumblebee-dev to see us brainstorming, developing and such if you have time to waste  
+
 ### How can I make a donation to your organization ?
 
 We don't accept donations for now.
