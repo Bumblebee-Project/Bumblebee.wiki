@@ -166,8 +166,12 @@ able to create a new module superseding `acpi_call`: bbswitch.
 
 At the same time, Samsagax started to rewrite the project in the C programming
 language which has more flexible and powerful features. This development (again
-targeted at security and stability) was took over by Thulinma who finished it and yielded a new version, Bumblebee 3.0 "Tumbleweed". The end result: better support that has ever existed for Optimus
-under Linux, with the key parts being automatic power management.
+targeted at security and stability) was took over by Thulinma who finished it
+and yielded a new version, Bumblebee 3.0 "Tumbleweed". The end result: better
+support that has ever existed for Optimus under Linux, with the key parts being
+automatic power management. The development of this program was done under the
+name "bumblebeed" which refers to the name of the daemon, hence the codename
+"Tumbleweed".
 
 ## An end to the story ?
 
@@ -188,8 +192,8 @@ varying distributions. The main contributors (in random order) are:
 
 - Samsagax (Arch Linux + nouveau)
 - ArchangeGabriel (Ubuntu + nvidia)
-- Thulinma (new since Bumblebee 3 (unreleased yet), Mandriva + nvidia)
-- Lekensteyn (Ubuntu + nouveau / nvidia)
+- Thulinma (new since Bumblebee 3.0, Mandriva + nvidia)
+- Lekensteyn (Ubuntu + nouveau)
 
 Hopefully you now get a better overview of TBP/Bumblebee and the difference
 with Martins projects.
