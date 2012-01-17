@@ -40,11 +40,15 @@ The Bumblebee Project has many repositories holding different parts of the entir
 
 **Bumblebee** holds the core application server/client (written in C from version 3.0) and is the one needed for the basic functionality of Bumblebee, GPU offloading on-demand.
 
-**bbswitch** is the repository containing the kernel module used for switching the card ON/OFF
+**bbswitch** is the repository containing the kernel module used for switching the card ON/OFF.
+
+**bumblebee-{ppa,AUR}** hold the scripts needed for making packages for the bumblebee PPA's in Launchpad and PKGBUILDs for ArchLinux AUR.
+
+**bumblebee-ui** contains the first draft of our future UI for bumblebee. It's likely to be fully rewritten in the C programming language soon.
 
 **Bumblebee-old** holds the previous version of Bumblebee (<=2.4.1). Since we rewritten it entirely in C, all issues were closed (when they no longer apply to the new version) and the relevant ones are moved to **Bumblebee**.
 
-**bumblebee-{PPA,AUR}** Hold the scripts needed for making packages for the bumblebee PPA's in Launchpad and PKGBUILDs for ArchLinux AUR.
+**acpi-www** was a draft for a set of tools aiming to help us gather and analyse ACPI datas. Since we don't need it anymore, we just left it fall, and we're keeping files in case we need to do something similar in the future.
 
 ### How it works?
 The Bumblebee server disables the discrete video card if no client is detected
@@ -94,15 +98,37 @@ We are working on this highly requested feature. It depends highly on the laptop
 
 ### How to check nVidia card performances ? They seems low... (In fact, VirtualGL is dropping frame over 60 fps to avoid useless computation. We need to provide some option to configure VirtualGL to allow max perfs, a little work on VirtualGL configuration will allow that, a rewrite of it to suit perfectly our need too). How can I benchmark my nVidia card to compare to the Intel one ?
 
-/*WIP
-
-### How can I help you ?
-### How can I suggest ideas or request features (IMO, best way to do so is to set up a gmail that forward to LP. Will come back on that point later) ?
 ### What is bbswitch ?
+
+bbswitch is a kernel module developed by Lekensteyn based on the ACPI knowledge him and ArchangeGabriel acquired. This is the little thing that makes nvidia card power management working on your laptop.
+
 ### How to use nouveau instead of nvidia or nvidia instead of nouveau ?
+
+See [[Supported Drivers]]
+
 ### What configuration options are available ?
 
-WIP*/
+See [[Configuration]]
+
+### I can't find a lot of things I was used to find in the Bumblebee repo (issues, commits, branches, ...)
+
+When we started a full rewrite of Bumblebee in the C programming language, we opened a new repo, bumblebeed, to keep code separate. When Bumblebee 3.0, the new version based on bumblebeed, we did the following things :
+ - We closed all issues in the old Bumblebee repo (since most of them became irrelevant/useless), but we made a copy of interesting one into bumblebeed repo.
+ - We moved Bumblebee repo to Bumblebee-old
+ - We moved bumblebeed repo to Bumblebee
+
+Since, all what you we're use to see is in the Bumblebee-old repo, so that some links may be broken, but in order to have most links pointing to our latest version, we decided to do this change.
+
+### How can I suggest ideas or request features ?
+
+You've got several ways to do so:
+ - Use #bumblebee-dev channel on Freenode to submit the idea to a developer.
+ - Send a mail to our mailing list (requires you to have a LaunchPad account).
+ - Send a mail to one of the developers that will forward it to the rest of the team.
+
+### How can I help you ?
+
+_WIP_
 
 
  [1]: http://www.nvidia.com/object/optimus_technology.html
