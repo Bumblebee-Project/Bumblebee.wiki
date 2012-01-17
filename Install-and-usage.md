@@ -24,10 +24,14 @@ Here are some instructions on how to build the Bumblebee daemon (`bumblebeed`) a
 - the source tarball from https://github.com/Bumblebee-Project/Bumblebee/downloads
 - a C compiler
 - pkg-config
-- autotools (2.68+ recommended)
+- glib-2.0 and development headers
 - libX11 and development headers
 - libbsd and development headers
-- help2man
+- help2man (optional, but recommended)
+
+If you're building from git, you'll also need:
+
+- autotools (2.68+ recommended)
 
 ##### Runtime Requirements
 
@@ -44,6 +48,8 @@ $ tar xf bumblebee-VERSION.tar.gz
 $ cd bumblebee-VERSION
 $ ./configure
 ```
+
+If you have retrieved the code from the git repository, you need to run `autoreconf -fi` prior to running `./configure`.
 
 To set your default driver to `nvidia` you need to pass some configuration flags to `./configure` step:
 
