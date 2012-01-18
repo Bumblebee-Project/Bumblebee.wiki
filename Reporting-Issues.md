@@ -13,8 +13,8 @@ If you're not using a distro that uses `sudo`, login as root (`su -`) and perfor
 
 Then, describe as accurately as possible your problem.
 
-Please also run the bugreport tool (`bumblebee-bugreport`) and mail it to us, including the issue number in the title. If you have a [Launchpad account][1], send it to bumblebee@lists.launchpad.net, otherwise register for one or mail it to bumblebee.issues@gmail.com
+Please also run the bugreport tool (`bumblebee-bugreport`) and mail it to us, including the issue number in the title. If you have a [Launchpad account][1], send it to bumblebee@lists.launchpad.net, otherwise register for one or mail it to a developer who will forward it (e.g. lekensteyn@gmail.com). A better way to handle attachments is being discussed, for now we have to live with these limitations.
 
-_ArchLinux users, please note the package `dmidecode` is needed to run `bumblebee-bugreport`._
+_Arch Linux users, please note the package `dmidecode` is needed to run `bumblebee-bugreport`._
 
  [1]: https://launchpad.net/+login
