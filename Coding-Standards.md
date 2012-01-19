@@ -86,6 +86,5 @@
 
          -- User Name <name@example.com>  Thu, 04 Aug 2011 10:34:35 +0200
 
- [1]: https://github.com/MrMEEE/bumblebee/issues/554
  [2]: http://stackoverflow.com/q/163600/427545
  [3]: http://stackoverflow.com/q/1687262/427545

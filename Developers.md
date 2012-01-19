@@ -37,5 +37,5 @@ The below distributions are supported by the following Bumblebee developers.
 ## Old members
 - Ximi1970 (worked on openSuSE packages formerly)
 
- [1]: https://github.com/MrMEEE/bumblebee
+ [1]: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned
  [2]: https://github.com/MrMEEE/ironhide

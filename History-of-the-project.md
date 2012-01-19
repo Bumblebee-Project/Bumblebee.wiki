@@ -205,5 +205,5 @@ gave us at least an idea how to get the NVIDIA card to work.
 
  [1]: http://airlied.livejournal.com/70348.html
  [2]: https://lists.launchpad.net/hybrid-graphics-linux/msg00936.html
- [3]: https://github.com/MrMEEE/bumblebee/commit/a047be85247755cdbe0acce6f1dafc8beb84f2ac
+ [3]: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/commit/a047be85247755cdbe0acce6f1dafc8beb84f2ac
  [4]: http://acpi.info/spec.htm

@@ -46,7 +46,7 @@ This should be distribution specific but there is some basic dependencies that s
 - Driver modules and libraries. 
  - Nvidia kernel module and binary drivers. They should be packed in a way that don't interfere with the Mesa graphics library (libGL.so) needed to enable 3D acceleration on the intel card.
  - Nouveau driver works without additional configuration needed.
-- A standard GNU build system is used, see [[About the installer and packaging]]
+- A standard GNU build system is used, see [[Install-and-usage]].
 
  [1]: http://virtualgl.cvs.sourceforge.net/viewvc/virtualgl/vgl/doc/index.html#hd0019
  [3]: http://www.virtualgl.org/
