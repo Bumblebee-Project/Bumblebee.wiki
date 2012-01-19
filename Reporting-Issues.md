@@ -1,4 +1,4 @@
-Please check the [[Troubleshooting]] page before reporting a bug here. To provide optimal help, we'll need to have some information about your installation and laptop model.
+Please check the [[FAQ]] and [[Troubleshooting]] sections before reporting a bug. To provide optimal help, we'll need to have some information about your installation and laptop model.
 
 In front of your issue, add the following:
 
@@ -6,10 +6,16 @@ In front of your issue, add the following:
 **Kernel**: Please add the output of `uname -a`  
 **Manufacturer and model**: Please add here the results of the following commands:
 
-    for keyword in baseboard-manufacturer baseboard-product-name baseboard-version system-manufacturer system-product-name system-version bios-vendor bios-version bios-release-date; do printf "%-22s: " "$keyword";sudo dmidecode -s "$keyword"; done
+````
+$ for keyword in baseboard-manufacturer baseboard-product-name baseboard-version system-manufacturer system-product-name system-version bios-vendor bios-version bios-release-date; do
+$ printf "%-22s: " "$keyword";
+$ sudo dmidecode -s "$keyword";
+done
+````
+
 If you're not using a distro that uses `sudo`, login as root (`su -`) and perform the above command without `sudo`.
 
-**Bumblebee version**: Please add the version you're running (it can be retrieved by running `optirun --version`)
+**Bumblebee version**: Please add the version you're running (it can be retrieved by running `optirun -V`)
 
 Then, describe as accurately as possible your problem.
 
