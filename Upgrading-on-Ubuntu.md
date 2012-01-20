@@ -73,6 +73,11 @@ Now proceed with [Post-installation][1].
 
 <a href="post-install"></a>
 ## Post-installation
+If you are using 11.10 Oneiric and later and intend to use 32-bit applications
+on a 64-bit installation, install additional compatibility libraries:
+
+    sudo apt-get install virtualgl-libs:i386
+
 Allow yourself to use Bumblebee (replace `$USER` by your username):
 
     sudo usermod -a -G bumblebee $USER
