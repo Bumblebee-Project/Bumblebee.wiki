@@ -29,7 +29,7 @@ The below distributions are supported by the following Bumblebee developers.
 ## Other members
 - LLStarks (Ubuntu/Arch QA testing and investigating alternative backends)
 - glyptostroboides (developer of bumblebee-ui)
-- danger89 (documentation, testing)
+- danger89 (documentation, testing and Social media)
 
 ## Special thanks
 - MrMEEE (initiator of [Bumblebee][1], continues with his own fork [Ironhide][2])
