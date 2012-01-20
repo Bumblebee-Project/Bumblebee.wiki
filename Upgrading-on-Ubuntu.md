@@ -81,5 +81,10 @@ ramdisk:
     sudo update-initramfs -u
 Re-login or reboot for the changes take effect.
 
+## Cleaning up
+Bumblebee 3.0 does not use cardon or cardoff scripts anymore. You can safely
+remove the `/etc/bumblebee/cardoff` and `/etc/bumblebee/cardoff` files. All
+files ending with `.dpkg-backup` or similar can also be removed.
+
  [1]: #post-install
  [2]: #install
