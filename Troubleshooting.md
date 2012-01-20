@@ -15,19 +15,9 @@ Version 260.19.12 was the first to support Optimus enabled card (but does not su
 
 Also make sure that you don't have drivers installed for older cards. On Ubuntu, these are the packages `nvidia-96`, `nvidia-173` and `nvidia-180`.
 
-## If you have installed from MrMEEE repository
-If you have installed Bumblebee or Ironhide from MrMEEE (or the mj-casalogic) repository
-you are screwed and a reinstallation may be the best option especially if you
-are using Ubuntu.
-
-If you are using Ubuntu and installed a PPA version of Bumblebee or Ironhide from
-mj-casalogic, you can try to uninstall it with:
-
-    sudo ppa-purge ppa:mj-casalogic/bumblebee
-    sudo ppa-purge ppa:mj-casalogic/ironhide
-Note that you need to have `ppa-purge` installed which can be installed with
-`sudo apt-get install ppa-purge`. Reboot the machine for the crap get off your
-machine.
+## I used MrMEEE (or mj-casalogic) before, how can I upgrade?
+If you have installed Bumblebee or Ironhide from MrMEEE (or the mj-casalogic)
+repository, you are pretty doomed. Ubuntu users, check [[Upgrading on Ubuntu]].
 
 ## Error: couldn't get an RGB, Double-buffered visual
 If you've upgraded to Ubuntu Oneiric and:
@@ -42,6 +32,15 @@ then you've likely added the `ubuntu-x-swat/x-updates` PPA before which was remo
     sudo apt-get upgrade
 
 After upgrading, restart the X server (or just reboot the machine).
+
+## `[VGL] ERROR: Could not open display :8` with certain programs
+Some programs quit optirun by running detached. Workaround: run a shell with
+optirun and start the program from that shell:
+
+    optirun bash
+    $ yourprogram
+When done, you can exit the shell with `exit`. The idea is to keep at least one
+optirun instance running.
 
 ## Desktop effects do not work anymore
 If you've generated `/etc/X11/xorg.conf` using `nvidia-xconfig`, remove that file. It's not compatible with Optimus laptops:
