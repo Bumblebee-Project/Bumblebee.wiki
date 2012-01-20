@@ -21,6 +21,7 @@ This wiki is under construction, you are most welcome to share your knowledge!
 * [[FAQ]]
 * [[Troubleshooting]]
 * [[Reporting Issues]]
+* [[Upgrading on Ubuntu]]
 
 # Pages targeted at developers
 
