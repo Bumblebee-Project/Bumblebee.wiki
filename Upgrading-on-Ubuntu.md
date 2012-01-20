@@ -86,5 +86,14 @@ Bumblebee 3.0 does not use cardon or cardoff scripts anymore. You can safely
 remove the `/etc/bumblebee/cardoff` and `/etc/bumblebee/cardoff` files. All
 files ending with `.dpkg-backup` or similar can also be removed.
 
+## Configuration
+There is often no configuration needed to get everything to work. The
+configuration files are located at `/etc/bumblebee`. The `optirun` program
+can also give you suggestions to correct settings in case something is wrong.
+Messages are printed to `/var/log/syslog`. To get all error messages related to
+bumblebeed (the Bumblebee Daemon), run:
+
+    grep bumblebeed /var/log/syslog
+
  [1]: #post-install
  [2]: #install
