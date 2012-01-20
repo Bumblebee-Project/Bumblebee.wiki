@@ -19,6 +19,7 @@ Continue reading at [Post-installation][1].
 Upgrading is still easy, but you are recommended to use the ppa:bumblebee/stable
 PPA. Remove the testing PPA first:
 
+    sudo apt-get purge bumblebee acpi-call-dkms
     sudo ppa-purge ppa:bumblebee/testing
 Continue reading at [Installation][2].
 
