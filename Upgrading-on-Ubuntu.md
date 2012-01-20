@@ -42,8 +42,21 @@ This is a very old version and a lot settings have already been broken. A
 reinstallation of the OS is recommended.
 
 ## From source (git)
+There are a lot ways to install from source, whether it is easy to upgrade
+depends on the chosen options.
+
 ### MrMEEE/bumblebee
 This is an very old version. Reinstallation of the OS may be the easiest option.
+
+### Bumblebee-Project/Bumblebee (bash version)
+Run `sudo bumblebee-uninstall` and proceed with [Installation][2].
+
+### Bumblebee-Project/bumblebeed or Bumblebee-Project/Bumblebee (C version)
+From the source directory, run `sudo make uninstall`. If you copied an init
+script manually, remove it too:
+
+    sudo rm -f /etc/init/bumblebee.conf
+Continue with [Installation][2].
 
 <a name="install"></a>
 ## Installation
@@ -62,6 +75,10 @@ Now proceed with [Post-installation][1].
 Allow yourself to use Bumblebee (replace `$USER` by your username):
 
     sudo usermod -a -G bumblebee $USER
+For blacklisting to take effect, you may also have to update your initial
+ramdisk:
+
+    sudo update-initramfs -u
 Re-login or reboot for the changes take effect.
 
  [1]: #post-install
