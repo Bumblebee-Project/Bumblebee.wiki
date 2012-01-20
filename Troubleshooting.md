@@ -33,7 +33,7 @@ then you've likely added the `ubuntu-x-swat/x-updates` PPA before which was remo
 
 After upgrading, restart the X server (or just reboot the machine).
 
-## `[VGL] ERROR: Could not open display :8` with certain programs
+## [VGL] ERROR: Could not open display :8 with certain programs
 Some programs quit optirun by running detached. Workaround: run a shell with
 optirun and start the program from that shell:
 
