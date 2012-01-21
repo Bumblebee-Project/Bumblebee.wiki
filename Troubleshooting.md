@@ -37,8 +37,9 @@ After upgrading, restart the X server (or just reboot the machine).
 ## [WARN]Could not open configuration file: /etc/bumblebee/bumblebee.conf
 
 You may updated Bumblebee from an older Version to Version 3 or higher. Your old configuration file is incompatible with the new version of Bumblebee. Backup and remove the configuration: 
-sudo cp /etc/bumblebee/bumblebee.conf /etc/bumblebee/old.bumblebee.conf
-sudo rm /etc/bumblebee/bumblebee.conf
+
+    sudo cp /etc/bumblebee/bumblebee.conf /etc/bumblebee/old.bumblebee.conf
+    sudo rm /etc/bumblebee/bumblebee.conf
 
 and reinstall Bumblebee again to generate a new compatible configuration file.
 
