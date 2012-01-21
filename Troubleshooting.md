@@ -33,6 +33,15 @@ then you've likely added the `ubuntu-x-swat/x-updates` PPA before which was remo
 
 After upgrading, restart the X server (or just reboot the machine).
 
+## [VGL]Could not obtain Pbuffer-capable RGB visual on the server
+## [WARN]Could not open configuration file: /etc/bumblebee/bumblebee.conf
+
+You may updated Bumblebee from an older Version to Version 3 or higher. Your old configuration file is incompatible with the new version of Bumblebee. Backup and remove the configuration: 
+sudo cp /etc/bumblebee/bumblebee.conf /etc/bumblebee/old.bumblebee.conf
+sudo rm /etc/bumblebee/bumblebee.conf
+
+and reinstall Bumblebee again to generate a new compatible configuration file.
+
 ## [VGL] ERROR: Could not open display :8 with certain programs
 Some programs quit optirun by running detached. Workaround: run a shell with
 optirun and start the program from that shell:
