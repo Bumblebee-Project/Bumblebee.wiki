@@ -33,8 +33,8 @@ then you've likely added the `ubuntu-x-swat/x-updates` PPA before which was remo
 
 After upgrading, restart the X server (or just reboot the machine).
 
-## [VGL]Could not obtain Pbuffer-capable RGB visual on the server
-## [WARN]Could not open configuration file: /etc/bumblebee/bumblebee.conf
+## [VGL] Could not obtain Pbuffer-capable RGB visual on the server
+## [WARN] Could not open configuration file: /etc/bumblebee/bumblebee.conf
 
 You may updated Bumblebee from an older Version to Version 3 or higher. Your old configuration file is incompatible with the new version of Bumblebee. Backup and remove the configuration: 
 
