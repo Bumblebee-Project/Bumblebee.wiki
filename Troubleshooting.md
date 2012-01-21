@@ -49,16 +49,18 @@ If you've generated `/etc/X11/xorg.conf` using `nvidia-xconfig`, remove that fil
 
 See also *If you've installed from MrMEEE repository* and *Error: couldn't get an RGB, Double-buffered visual*.
 
-## 3D effects don't work and when running 3D apps in a term you get Xlib: extension "GLX" missing on display ":0"
+## 3D effects don't work and when running 3D apps in a terminal you get Xlib: extension "GLX" missing on display ":0"
+First, if you are using Ubuntu using version `3.0-1~...ppa1`, try running `sudo update-initramfs -u` and reboot.
 
-You've probably messed up GLX library in Xorg. To recover it, try to do the following things :
-    sudo apt-get install --reinstall xserver-xorg-video-intel libgl1-mesa-glx libgl1-mesa-dri xserver-xorg-core
-    sudo dpkg-reconfigure xserver-xorg
-    sudo update-alternatives --remove gl_conf /usr/lib/nvidia-current/ld.so.conf
+Otherwise, you've probably messed up GLX library in Xorg. To recover it, try to do the following things:
+
+    sudo apt-get install --reinstall libgl1-mesa-glx
 
 Then reboot and your should be OK.
 
 ## optirun does not work
+First, if you are using Ubuntu using version `3.0-1~...ppa1`, try running `sudo update-initramfs -u` and reboot.
+
 `optirun` is quite helpful in debugging, i.e. when you need to re-login after installation or if you forgot to add yourself to the `bumblebee` group. There are many reasons why `optirun` would fail to run. To start debugging, look in `/var/log/sys.log` and `/var/log/Xorg.8.log` (replace `8` by the `VirtualDisplay` setting in `/etc/bumblebee/bumblebee.conf`). New log messages are appended to the end, so make sure you look at the end of your log file for recent messages.
 
 ## bumblebee.log: FATAL: Error inserting nvidia_current (...): No such device
