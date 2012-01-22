@@ -76,7 +76,7 @@ driver. If you want to use the proprietary nvidia driver, it is going to be more
 difficult because certain nvidia libraries must be moved to avoid conflicts with
 the Mesa libraries for 3D acceleration. 
 
-Some distributions have their own Bumblebee packages on their repositories, this method is the most recommended. Read the README for installation instructions or check distribution specific documentation: [Arch Linux][5], [Ubuntu][6].
+Some distributions have their own Bumblebee packages on their repositories, this method is the most recommended. Read the README for installation instructions or check distribution specific documentation: [Arch Linux][5], [Ubuntu][6], [Debian][7] and [Mandriva][8].
 
 ### How can I disable my card?
 Bumblebee 3.0 automatically disables your card if it's unused. There is no need
@@ -104,7 +104,7 @@ In fact, VirtualGL, our current backend for copying frames from the nVidia card 
 
 You will probably not be able to check full performances from the nVidia card, check the question just above.
 
-`glxspheres` can give you a first impression, personally (ArchangeGabriel), I like to use the [Flight of the Navigator][7] demo by Mozilla to make people understand why they need to have their nVidia card working.
+`glxspheres` can give you a first impression, personally (ArchangeGabriel), I like to use the [Flight of the Navigator][9] demo by Mozilla to make people understand why they need to have their nVidia card working.
 
 For a more relevant test, consider using a program that requires high performances, so that VirtualGL will try to give its best.
 
@@ -160,4 +160,6 @@ By the way, the paypal account called The Bumblebee Project belongs to Martin Ju
  [4]: http://www.nvnews.net/vbulletin/showthread.php?t=122606
  [5]: https://wiki.archlinux.org/index.php/Bumblebee
  [6]: https://wiki.ubuntu.com/Bumblebee
- [7]: http://videos.mozilla.org/serv/mozhacks/flight-of-the-navigator/
+ [7]: http://wiki.debian.org/Bumblebee
+ [8]: http://wiki.mandriva.com/en/Bumblebee
+ [9]: http://videos.mozilla.org/serv/mozhacks/flight-of-the-navigator/
