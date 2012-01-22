@@ -73,6 +73,12 @@ First, if you are using Ubuntu using version `3.0-1~...ppa1`, upgrade to `3.0-1~
 
 `optirun` is quite helpful in debugging, i.e. when you need to re-login after installation or if you forgot to add yourself to the `bumblebee` group. There are many reasons why `optirun` would fail to run. To start debugging, look in `/var/log/sys.log` and `/var/log/Xorg.8.log` (replace `8` by the `VirtualDisplay` setting in `/etc/bumblebee/bumblebee.conf`). New log messages are appended to the end, so make sure you look at the end of your log file for recent messages.
 
+## I don't get any power saving!
+Power management relies on ACPI, disabling ACPI renders bbswitch unusable. Be
+sure that your kernel boot parameters do **not** contain on of the options
+`noacpi`, `pci=noacpi`, `acpi=off`. You can read your current kernel parameters
+by reading the `/proc/cmdline` file.
+
 ## bumblebee.log: FATAL: Error inserting nvidia_current (...): No such device
 If you've previously had installed `ironhide` or `bumblebee` from MrMEEE (or `mj-casalogic`), you've likely messed up your card. It can still be recovered however. Run `lspci -d 10de: -vvnn` and look for blocks starting containing "VGA compatible controller" or "3D controller". If you cannot find any, your card is turned off completely. `!!! Unknown header type 7f` indicates that the card is off too as shown below.
 
