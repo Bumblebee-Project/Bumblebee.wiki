@@ -91,7 +91,7 @@ In fact there is a way to launch applications without a terminal. You need to ed
 ### nvidia-settings doesn't work (it tells me I'm not using the card)? 
 Try running
 
-`optirun nvidia-setting -c :8`
+`optirun nvidia-settings -c :8`
 
 ### Can't use my HDMI output, is it related?
 We are working on this highly requested feature. It depends highly on the laptop's hard wire. For the moment just trial and error.
