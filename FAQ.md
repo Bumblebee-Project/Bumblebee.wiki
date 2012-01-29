@@ -152,6 +152,12 @@ We don't accept donations for now.
 
 By the way, the paypal account called The Bumblebee Project belongs to Martin Juhl (MrMEEE), which was a former developer of bumblebee (he is now working on his own fork, IronHide).
 
+### Why do I get a much lower FPS with optirun glxgears in comparison with just glxgears?
+Because `glxgears` is not a benchmarking tool. Try `optirun glxspheres`
+instead. For improving the FPS, you could try other transport methods for now,
+e.g. `optirun -c yuv glxspheres`. Consult the manual page of `optirun` for all
+options. If you get an error mumbling about RGB, pbuffers or NV-GLX, you have
+likely messed up the installation of the proprietary driver (i.e. `nvidia`).
 
  [1]: http://www.nvidia.com/object/optimus_technology.html
  [2]: http://en.wikipedia.org/wiki/Transformers
