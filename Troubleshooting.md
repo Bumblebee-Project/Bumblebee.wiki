@@ -3,7 +3,7 @@ Common issues and their solution can be found here.
 ## Are you really using an nVidia Optimus card?
 Only **laptops** have these kind of nVidia Optimus card, so this project won't apply to desktops (for now). Cards from the 4xxM and newer series are all Optimus-enabled. The `M` stands for "Mobile". But having a 4xxM card isn't enough to be sure that you're having an Optimus laptop. There must also be an integrated video controller in your processor. To check that, run this command in a terminal:  
 
-    lspci lspci -vnn | grep '\''[030[02]\]'
+    lspci -vnn | grep '\''[030[02]\]'
 
 If it outputs two lines, then you're likely having an Optimus laptop. Else, it's probably not one, ask on the [hybrid graphics mailing list][hgml] for more informations, providing the above command output.
 
