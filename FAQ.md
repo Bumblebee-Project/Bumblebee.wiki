@@ -22,7 +22,7 @@ _Based on Lekensteyn's answer [here](https://lists.launchpad.net/hybrid-graphics
 
 In the beginning, there was nothing. Nvidia Optimus users cried for a solution. Then came Martin Juhl with a workaround which he named Prime-NG. Since it was not even remotely close to a real solution like Prime, he renamed it to Bumblebee. The workaround (he called it a "solution", but we prefer to speak of a
 "workaround") was announced on this [mailing list](https://launchpad.net/~hybrid-graphics-linux) and varying success had been reported. It caught many attention after the famous `rm -rf /usr` bug which
-has been [spread on Reddit](https://github.com/MrMEEE/bumblebee/issues/123).
+has been [spread on Reddit](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123).
 
 An online database has been added to it, containing user-submitted configurations and later ACPI calls had been introduced. Occasionally, users contributed to the code and finally ArchangeGabriel, Lekensteyn and Samsagax decided that a team would work better than a single user repository as subteams could be created for each repository. 
 
