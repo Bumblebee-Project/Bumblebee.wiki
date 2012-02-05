@@ -17,6 +17,10 @@ PPA: https://launchpad.net/~bumblebee/+archive/stable
 
 Ubuntu Wiki: https://wiki.ubuntu.com/Bumblebee
 
+### Gentoo
+
+Overlay: http://gpo.zugaina.org/Overlays/mva (use layman -a mva to add)
+
 ## Install from source
 Here are some instructions on how to build the Bumblebee daemon (`bumblebeed`) and client (`optirun`). Whenever you see a command preceded by `#` means it must be run as root (i.e. with `sudo`).
 
