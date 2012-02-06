@@ -5,7 +5,7 @@ Only **laptops** have these kind of nVidia Optimus card, so this project won't a
 
     lspci -vnn | grep '\''[030[02]\]'
 
-If it outputs two lines, then you're likely having an Optimus laptop. Else, it's probably not one, ask on the [hybrid graphics mailing list][hgml] for more informations, providing the above command output.
+If it outputs two lines, then you're likely having an Optimus laptop. Else, it's probably not one, ask on the [hybrid graphics mailing list](https://launchpad.net/~hybrid-graphics-linux) for more informations, providing the above command output.
 
 ## Have you installed a recent nvidia driver?
 Version 260.19.12 was the first to support Optimus enabled card (but does not support Optimus technology itself). Ensure that you've a recent driver installed. If you're using Ubuntu, install the `ubuntu-x-swat/x-updates` PPA and upgrade `nvidia-current`:
