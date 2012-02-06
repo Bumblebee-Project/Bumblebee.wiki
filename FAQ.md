@@ -122,23 +122,26 @@ See [[Configuration]]
 
 ### I can't find a lot of things I was used to find in the Bumblebee repo (issues, commits, branches, ...)
 
-When we started a full rewrite of Bumblebee in the C programming language, we opened a new repo, bumblebeed, to keep code separate. When Bumblebee 3.0, the new version based on bumblebeed, we did the following things :  
- - We closed all issues in the old Bumblebee repo (since most of them became irrelevant/useless), but we made a copy of interesting one into bumblebeed repo.  
- - We moved Bumblebee repo to Bumblebee-old.  
- - We moved bumblebeed repo to Bumblebee
+When we started a full rewrite of Bumblebee server and client in the C programming language, we opened a new repository, `bumblebeed`, to keep code separate. When Bumblebee 3.0, the new version based on bumblebeed, was about to release we did the following things:
+
+ - We closed all issues in the old Bumblebee repository (since most of them became irrelevant/useless), but we made a copy of interesting ones into bumblebeed repository
+ - We moved `Bumblebee` repository to `Bumblebee-old`
+ - We moved `bumblebeed` repository to `Bumblebee`
 
 Since, all what you we're use to see is in the Bumblebee-old repo, so that some links may be broken, but in order to have most links pointing to our latest version, we decided to do this change.
 
 ### How can I suggest ideas or request features ?
 
-You've got several ways to do so:  
- - Use #bumblebee-dev channel on Freenode to submit the idea to a developer.  
- - Send a mail to our mailing list (requires you to have a LaunchPad account).  
- - Send a mail to one of the developers that will forward it to the rest of the team.  
+You've got several ways to do so:
+
+ - Use #bumblebee-dev channel on Freenode to submit the idea to a developer directly
+ - Send a mail to our mailing list (requires you to have a LaunchPad account)
+ - Send a mail to one of the developers that will forward it to the rest of the team
 
 ### How to get accurate and fresh informations ?
 
-You may:  
+You may:
+
  - check our GitHub pages, repos and wiki  
  - subscribe to hybrid.graphics mailing list at launchpad  
  - follow us on twitter : @Team_Bumblebee for news only, @Bumblebee_Git to be flooded by commits  
