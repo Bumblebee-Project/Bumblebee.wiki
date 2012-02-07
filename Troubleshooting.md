@@ -118,6 +118,9 @@ Other reasons why you get this reason:
 - The program you're trying to run has a setuid/setgid bit set which makes the program run under the owner of the file. For security reasons, virtualgl cannot hook into it. There is [a workaround with `chmod u+s`][3], but it's very unsafe and not recommended.
 - The environment variable `LD_LIBRARY_PATH` is cleared. See the previous workaround for ways to solve it.
 
+### [ERROR]Cannot access secondary GPU - error: [XORG] (EE) [drm] failed to open device 
+If you get this error, the nouveau driver is being used. Even if you've installed the proprietary nvidia driver, if the nouveau driver is loaded it'll take precedence. So be sure to set `Driver=nvidia` in `/etc/bumblebee/bumblebee.conf` or blacklist and unload nouveau. If you want to use the nouveau driver, check the syslog for more log entries.
+
 If you cannot solve your issue, continue at [[Reporting Issues]].
 
  [1]: irc://irc.freenode.net/bumblebee
