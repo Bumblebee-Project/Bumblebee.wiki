@@ -2,7 +2,7 @@ Please check the [[FAQ]] and [[Troubleshooting]] sections before reporting a bug
 
 In front of your issue, add the following:
 
-**Distro**: Your distribution (Ubuntu, Fedora, ...) and it's version (11.04, 11.10, 15, ...). If you're unsure, add the output of `cat /etc/issue`.  
+**Distro**: Your distribution (Ubuntu, Fedora, ...) and its version (11.04, 11.10, 15, ...). If you're unsure, add the output of `cat /etc/issue`.  
 **Kernel**: Please add the output of `uname -a`  
 **Manufacturer and model**: Please add here the results of the following commands:
 
