@@ -13,27 +13,13 @@ After that, we've got:
 * n increases when a distro specific fix (e.g. alternatives in Ubuntu) is released and starts at 1 each times z increments
 
 ## Versioning in Ubuntu PPAs
-### Stable PPA
 
 Bumblebee version are named x.y.z-n~distroppam, where:
 
-* x, y, z and n are as above  
-* distro is lucid, maverick, natty or oneiric  
-* m increases if there is only a change in the bumblebee-ppa build script and starts at 1 each times n increments
-
-### Dev PPA
-
-Bumblebee version are named x.y.z-n+gityyyymmdd.gitrevision~distroppam, where:
-
-* x and y are for the using the next release number (e.g. if stable is 2.4, dev is 2.5 or 3.0)  
-* z is constant to 0 here (bug fixes here are part of the development)  
-* n indicates the numbers of builds done for this version  
-* yyyy is year of the build  
-* mm is month of the build  
-* dd is day of the build  
-* gitrevision is ... git revision !  
-* distro is as above  
-* m is incremented if there is change in the build script specific to dev branch and restarts when we release the version (in order to track the number of changes done to the build script while developing a version)
+* x, y z and n are as above  
+* n when we add patch files from upstream to the build scripts
+* distro is lucid, natty, oneiric or precise
+* m increases when we make changes to the build script itself, and starts at 1 each times z increments
 
 ## Versioning in ArchLinux AUR
 ### Stable release
