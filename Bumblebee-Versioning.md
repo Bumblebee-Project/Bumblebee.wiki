@@ -17,7 +17,7 @@ After that, we've got:
 Bumblebee version are named x.y.z-n~distroppam, where:
 
 * x, y z and n are as above  
-* n when we add patch files from upstream to the build scripts
+* n increases when we add patch files from upstream to the build scripts
 * distro is lucid, natty, oneiric or precise
 * m increases when we make changes to the build script itself, and starts at 1 each times z increments
 
