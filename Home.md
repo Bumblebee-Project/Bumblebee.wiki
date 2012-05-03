@@ -19,6 +19,7 @@ This wiki is under construction, you are most welcome to share your knowledge!
 * [[Power Management]]
 * [[Configuration]]
 * [[FAQ]]
+* [[Multi monitor setup]]
 * [[Troubleshooting]]
 * [[Reporting Issues]]
 * [[Upgrading on Ubuntu]]
