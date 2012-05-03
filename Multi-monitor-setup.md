@@ -66,3 +66,6 @@ recovery mode and remove configuration with `rm /etc/X11/xorg.conf`. Check
 ### Low resolution
 TODO
 <!--...80.chars..............................................................-->
+
+## Related
+- https://github.com/Bumblebee-Project/Bumblebee/issues/122
