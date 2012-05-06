@@ -119,7 +119,16 @@ Other reasons why you get this reason:
 - The environment variable `LD_LIBRARY_PATH` is cleared. See the previous workaround for ways to solve it.
 
 ### [ERROR]Cannot access secondary GPU - error: [XORG] \(EE) [drm] failed to open device 
-If you get this error, the nouveau driver is being used. Even if you've installed the proprietary nvidia driver, if the nouveau driver is loaded it'll take precedence. So be sure to set `Driver=nvidia` in `/etc/bumblebee/bumblebee.conf` or blacklist and unload nouveau. If you want to use the nouveau driver, check the syslog for more log entries.
+If you get this error, the nouveau driver may be overriding the official one. Even if you've installed the proprietary nvidia driver, if the nouveau driver is loaded it'll take precedence. So be sure to set `Driver=nvidia` in `/etc/bumblebee/bumblebee.conf` or blacklist and unload nouveau. If you want to use the nouveau driver, check the syslog for more log entries.
+
+This can also happen if the driver and client versions don't match. If you get this error after an update, it's likely that one was upgraded but not the other. If this is the case, you'll get messages in your kernel log (`/var/log/kernel.log` or similar) like this:
+
+    NVRM: API mismatch: the client has the version <version>, but
+    NVRM: this kernel module has the version <different version>.  Please
+    NVRM: make sure that this kernel module and all NVIDIA driver
+    NVRM: components have the same version.
+
+To fix it, just update the one that's behind (or downgrade the one that's ahead) so they're at the same version.
 
 If you cannot solve your issue, continue at [[Reporting Issues]].
 
