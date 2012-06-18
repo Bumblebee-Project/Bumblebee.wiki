@@ -64,6 +64,8 @@ recovery mode and remove configuration with `rm /etc/X11/xorg.conf`. Check
 
 ## Troubleshooting
 ### Low resolution
+* Make sure you do _not_ have Option "UseEDID" "false" in your bumblebee-xorg.conf
+
 TODO
 <!--...80.chars..............................................................-->
 
