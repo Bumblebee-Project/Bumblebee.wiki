@@ -20,6 +20,9 @@ PPA: https://launchpad.net/~bumblebee/+archive/stable
 
 Ubuntu Wiki: https://wiki.ubuntu.com/Bumblebee
 
+### Fedora
+Fedora Wiki: https://fedoraproject.org/wiki/Bumblebee
+
 ### Gentoo
 
 Overlay: http://gpo.zugaina.org/Overlays/mva (use layman -a mva to add)
