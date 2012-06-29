@@ -6,8 +6,8 @@ So I wrote a quick udev rule that sends me a notification when the nvidia module
 The rule:
 
     # /etc/udev/rules.d/99_bumblebee.rules
-    DEVPATH=="/module/nvidia", ACTION=="add", RUN=="/usr/local/sbin/nvidia_event.sh on"
-    DEVPATH=="/module/nvidia", ACTION=="remove", RUN=="/usr/local/sbin/nvidia_event.sh off"
+    DEVPATH=="/module/nvidia", ACTION=="add", RUN+="/usr/local/sbin/nvidia_event.sh on"
+    DEVPATH=="/module/nvidia", ACTION=="remove", RUN+="/usr/local/sbin/nvidia_event.sh off"
 
 
 The file calling notify-send:
