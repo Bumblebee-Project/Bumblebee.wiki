@@ -10,7 +10,8 @@ If it outputs two lines, then you're likely having an Optimus laptop. Else, it's
 ## Have you installed a recent nvidia driver?
 Version 260.19.12 was the first to support Optimus enabled card (but does not support Optimus technology itself). Ensure that you've a recent driver installed. If you're using Ubuntu, install the `ubuntu-x-swat/x-updates` PPA and upgrade `nvidia-current`:
 
-    sudo apt-add-repository ppa:ubuntu-x-swat/x-updates  
+    sudo apt-add-repository ppa:ubuntu-x-swat/x-updates
+    sudo apt-get update
     sudo apt-get upgrade
 
 Also make sure that you don't have drivers installed for older cards. On Ubuntu, these are the packages `nvidia-96`, `nvidia-173` and `nvidia-180`.
@@ -29,6 +30,7 @@ If you've upgraded to Ubuntu Oneiric and:
 then you've likely added the `ubuntu-x-swat/x-updates` PPA before which was removed during the upgrade. Simply enable this PPA again and upgrade your `nvidia-current` driver:
 
     sudo apt-add-repository ppa:ubuntu-x-swat/x-updates
+    sudo apt-get update
     sudo apt-get upgrade
 
 After upgrading, restart the X server (or just reboot the machine).
