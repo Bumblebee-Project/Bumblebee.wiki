@@ -124,14 +124,15 @@ git tag -s <tagname>
 
 The <tagname> is always in the form `vX.Y.Z` where 'X', 'Y' and 'Z' are the version numbers. You will need to provide a changelog. Make it as descriptive as possible and introducing references to issues closed.
 
-After creating the tag you need to create the tarball. To do so run the following command:
-
+After creating the tag you need to create the tarball. To do so run the following commands:
 
 ````
-git archive --format=tar --prefix=bumblebee-$(cat VERSION)/ <tagname> | gzip > ../bumblebee-$(cat VERSION).tar.gz
+autoreconf -fi
+./configure --prefix=/usr --sysconfdir=/etc
+make dist
 ````
 
-Notice the `<tagname>` argument is needed. After that you can upload the tarball to the GitHub server.
+After that you can upload the tarball to the GitHub server.
 
 ## Delete a local copy of a branch
 
