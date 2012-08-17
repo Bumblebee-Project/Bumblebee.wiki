@@ -24,10 +24,9 @@ Driver=nvidia
 ...
 [driver-nvidia]
 KernelDriver=nvidia
-Module=nvidia
 LibraryPath=/path/to/nvidia/libraries:/path/to/32-bit/libraries/if/applicable
 XorgModulePath=/path/to/dir/with/nvidia_drv.so/in/it,/path/to/default/xorg/modules
 XorgConfFile=/etc/bumblebee/xorg.conf.nvidia
 ...
 ```
-On Ubuntu and Mandriva, the value for `Module` is `nvidia-current`, not `nvidia`.
+On Ubuntu and Mandriva, the value for `KernelDriver` is `nvidia-current` by default, not `nvidia`. However, on Ubuntu you can also find nvidia-current-updates and nvidia, so we added a patch that should auto-detect the correct one in case it's not set.
