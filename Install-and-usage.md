@@ -27,6 +27,10 @@ Fedora Wiki: https://fedoraproject.org/wiki/Bumblebee
 
 Overlay: http://gpo.zugaina.org/Overlays/mva (use layman -a mva to add)
 
+### Slackware
+
+Slackware Docs: http://docs.slackware.com/howtos:hardware:nvidia_optimus
+
 ## Install from source
 Here are some instructions on how to build the Bumblebee daemon (`bumblebeed`) and client (`optirun`). Whenever you see a command preceded by `#` means it must be run as root (i.e. with `sudo`).
 
