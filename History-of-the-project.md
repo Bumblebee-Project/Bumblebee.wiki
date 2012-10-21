@@ -53,19 +53,18 @@ installation of the nvidia driver. Some would even be left with a black screen.
 
 So, nVidia Optimus users cried for a solution. Dave Airlie, nouveau and kernel
 developer, wrote [an article on his blog][1], showing his first proof of
-concept of hybrid graphics working on Linux. He called his project Prime, which
+concept of hybrid graphics working on Linux. He called his project Prime (see the [[FAQ]] for the etymology of the project name), which
 is the long term solution for supporting hybrid graphics under Linux. Due to
 the complexity of the problem, it won't shortly be ready for most users users
 (and now, in January 2012, it is estimated to be available in 2013).
 
 This means that users were still unsatisfied and crying for a solution.
 
-## An end-users solution arrived to the Linux world
+## An end-user's solution arrived to the Linux world
 
 Then came Martin Juhl with a workaround which he named Prime-NG. Since it was
 not even remotely close to a real solution like Prime, he renamed it to
-bumblebee. The names Optimus, Prime, Bumblebee and Ironhide all come from the
-Transformer movie if anybody wonders.
+bumblebee. (see the [[FAQ]] for the etymology of the project name).
 
 The workaround (he called it a "solution", but we prefer to speak of a
 "workaround") was announced on the [hybrid graphics mailing list][2] and
@@ -73,18 +72,18 @@ varying success had been reported.
 
 ## The schism
 
-The project pursued its developement and the user base grew. With this, the
-number of contributors increased as well. The project caught many attention
+The project pursued its development and the user base grew. With this, the
+number of contributors increased as well. The project caught much attention
 after [the famous rm -rf /usr bug which has been spread on Reddit][3].
 
-Some new features appeared and an online database has been added to bumblebee,
+Some new features appeared and an online database was added to bumblebee,
 containing user-submitted configurations (and at a later stage, ACPI calls).
 Occasionally, users contributed to the code, and at some point, ArchangeGabriel
-and Lekensteyn have become more active than MrMEEE on the project. Samsagax has
+and Lekensteyn became more active than MrMEEE (Martin Juhl) on the project. Samsagax has
 also always been there, and his position was the quite the same.
 
-Because working in a repository on which only the owner (MrMEEE) can approve
-changes slows down development down and disagreements on the bad development
+Because working in a repository for which only the owner can approve
+changes slows down development down, and disagreements on the bad development
 practices of MrMEEE, a new approach is needed. ArchangeGabriel and Lekensteyn
 have setup a new project team (Bumblebee Project) in the end of July 2011. This
 team is focused on developing a stable and reliable version of Bumblebee with
@@ -101,7 +100,7 @@ organization and started to rewrite everything from scratch. During this
 process, we got rid of the online database. This allowed for a more secure,
 offline installation. MrMEEE decided not to take part in this project and
 instead removed support for distributions other than Ubuntu and continued with
-the name Ironhide. We continued with the name "Bumblebee", and use
+the name Ironhide (See the [[FAQ]] for the etymology of the project name). We continued with the name "Bumblebee", and use
 TBP/Bumblebee (TBP = The Bumblebee Project) to distinguish from the legacy
 MrMEEE/bumblebee project.
 
