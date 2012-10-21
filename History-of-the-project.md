@@ -9,10 +9,9 @@ confusion cleared.
 
 ## Optimus appears
 
-Initial NVIDIA "switchable graphics" implementations started to appear in vendor products in late 2008, followed a couple of years later, in early 2010, by the more refined Optimus technology.
+In late 2008, vendor products featuring the first NVIDIA "switchable graphics" implementation started to appear. These were followed a couple of years later, in early 2010, by Nvidia's more refined Optimus technology.
 
-When talking of Optimus, the first thing to do is to actually describe what this is, and
-the perhaps the best source for that is the nVidia description of their own technology:
+When talking of Optimus, the first thing to do is to actually describe what this is, and perhaps the best source for that is the nVidia description of their own technology:
 
 > As the notebook industry continues to grow, consumers are trying to find the
 > best compromise between battery life and performance. With the increasing
@@ -38,7 +37,7 @@ the perhaps the best source for that is the nVidia description of their own tech
 
 Indeed, while many recent notebooks with an Intel i3/i5/i7 processor also come equipped with a discrete nVidia card and use the nVidia Optimus technology to provide improved graphics performance while minimizing the impact on battery life, this software solution is, unfortunately, only available in Windows 7 and later.
 
-## So what initial impact did Optimus hardware have on Linux users? 
+## The initial impact of Optimus based hardware with Linux 
 
 In the beginning, people did not realize what kind of hardware they owned and became frustrated when old installation methods did not work any longer. Linux distributions were not prepared for this and issues
 like broken 3D acceleration and lower resolution began to occur after
@@ -49,34 +48,23 @@ So, Linux users of nVidia Optimus hardware cried for a solution.
 
 ## Prime: The first project to begin bringing support for Optimus under Linux
 Dave Airlie (Red Hat), nouveau driver and kernel developer, wrote [an article on his blog][1] showing his first proof of
-concept of hybrid graphics working on Linux, calling his project "Prime" (see the [[FAQ]] for the etymology of the project name).  Prime is the long term solution for supporting hybrid graphics under Linux. However, due to the complexity of the problem ("To make this as good as Windows we need to [seriously re-architect the X server][DA_blog] + driver"), it won't be ready for most users users for a while; currently estimated to be available sometime in the later part of 2013.
+concept of hybrid graphics working on Linux, calling his project "Prime" (see the [[FAQ]] for the etymology of the project name).  Prime is the long term solution for supporting hybrid graphics under Linux. However, due to the complexity of the problem ("to make this as good as Windows we need to [seriously re-architect the X server][DA_blog] + driver"), it won't be ready for most users users for a while; currently estimated to be available sometime in the later part of 2013.
 
 This meant that, in the meantime under Linux, end users of Optimus capable Hardware would be left unsatisfied, or "out in the cold" so to speak.
 
-## An end-user's stop-gap workaround arrives to the world of Linux
+## A stop-gap workaround arrives for Linux end users
 
-Then came Martin Juhl with a workaround which he initially named Prime-NG. Since Juhl's code actually was
-not even remotely close to a real solution, contrasted to the case with Airlie's "Prime", Juhl renamed this work to "bumblebee". (see the [[FAQ]] for the etymology of the project name).
-
-The workaround (he called it a "solution", but we prefer to speak of it as a
-"workaround") was announced on the [hybrid graphics mailing list][2] and
-varying success with it was reported.
-
-## The schism
+In May of 2011, Martin Juhl announced on the [hybrid graphics mailing list][2] a workaround (he called it a "solution", but we prefer to speak of it as a "workaround") and varying success with it was reported.   Juhl would initially name this workaround "Prime-NG" (assumingly short for Prime Next Generation). However, since Juhl's code actually was not even remotely close to a real solution, in contrast to the case with Airlie's "Prime", he renamed this work to "bumblebee". (see the [[FAQ]] for the etymology of the project's name).
 
 The bumblebee project proceeded to pursue further development and the user base grew. With this, the
 number of code contributors increased as well. The project caught much attention
-after [the famous rm -rf /usr bug which has been spread on Reddit][3].
+after [the famous rm -rf /usr bug which has been spread on Reddit][3].  Some new features appeared and an online database was added to bumblebee, containing user-submitted configurations (and at a later stage, ACPI calls).
 
-Some new features appeared and an online database was added to bumblebee,
-containing user-submitted configurations (and at a later stage, ACPI calls).
-Occasionally, users contributed to the code, and at some point, ArchangeGabriel
-and Lekensteyn became more active on the project's development than MrMEEE (Martin Juhl). Samsagax has
-also always been there, and his position was the quite the same.
+## The schism
+At first, users occasionally contributed to the code, but eventually at some point, ArchangeGabriel
+and Lekensteyn became more active on the project's development than Martin (a.k.a. MrMEEE). Similarly, Samsagax, whom had also always been present, increased his involvement. 
 
-Given that overall project development was being slowed down by the fact that contributors were working in a repository for which only the owner (Martin) could approve changes, and also because of disagreements with MrMEEE's actual development practices, several of the developers felt a new approach was needed. Consequently, at the end of July 2011, ArchangeGabriel and Lekensteyn proceeded to setup a new project team (Bumblebee Project). This
-team is focused on developing a stable and reliable version of Bumblebee with
-clear separation of a development and stable branch to avoid prior mistakes like
+Given that overall project development was being slowed down by the fact that contributors were working in a code repository for which only the owner (Martin) could approve changes, and also because of disagreements with MrMEEE's actual development practices, several of the developers felt a new approach was needed. Consequently, at the end of July 2011, ArchangeGabriel and Lekensteyn proceeded to setup a new project team (Bumblebee Project). This team is focused on developing a stable and reliable version of Bumblebee with clear separation of a development and stable branch to avoid prior mistakes like
 removing an important folder.
 
 # A new start
