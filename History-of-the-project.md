@@ -9,7 +9,7 @@ confusion cleared.
 
 ## Optimus appears
 
-Initial NVIDIA "switchable graphics" implementations started to appear in vendor products in late 2008, followed a couple of years later by the more refined Optimus technology in early 2010.
+Initial NVIDIA "switchable graphics" implementations started to appear in vendor products in late 2008, followed a couple of years later, in early 2010, by the more refined Optimus technology .
 
 When talking of Optimus, the first thing to do is to describe what this it. And
 the best for that is the nVidia description of their own technology:
