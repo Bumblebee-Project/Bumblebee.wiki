@@ -9,7 +9,7 @@ confusion cleared.
 
 ## Optimus appears
 
-Initial NVIDIA switchable graphics implementations started to appear in vendor products in late 2008, followed a couple of years later by the more refined Optimus technology in early 2010.
+Initial NVIDIA "switchable graphics" implementations started to appear in vendor products in late 2008, followed a couple of years later by the more refined Optimus technology in early 2010.
 
 When talking of Optimus, the first thing to do is to describe what this it. And
 the best for that is the nVidia description of their own technology:
@@ -36,31 +36,27 @@ the best for that is the nVidia description of their own technology:
 
 ... under Windows 7.
 
-## The first project started to support Optimus under Linux: Prime
+Indeed, while many recent notebooks with an Intel i3/i5/i7 processor also come equipped with a discrete nVidia card and use the nVidia Optimus technology to provide improved graphics performance while minimizing the impact on battery life, this software solution is, unfortunately, only available in Windows 7 and later.
 
-Indeed, while many recent notebooks with a discrete nVidia card in it and an
-i3/i5/i7 processor use the nVidia Optimus technology to improve battery life,
-this software solution is unfortunately only available in Windows 7 and later.
+## So what initial impact did Optimus hardware have on Linux users? 
 
-So what was going on under Linux during this time?
-
-In the beginning, there was nothing. People did not realize what kind of
-hardware they own and became frustrated why old installation methods did not
-work this time. Linux distributions have not been prepared for this and issues
+In the beginning, people did not realize what kind of hardware they owned and became frustrated when old installation methods did not work any longer. Linux distributions were not prepared for this and issues
 like broken 3D acceleration and lower resolution began to occur after
-installation of the nvidia driver. Some would even be left with a black screen.
+installation of the nvidia driver. In some cases users would even be left with a black screen.
 
-So, nVidia Optimus users cried for a solution. Dave Airlie, nouveau and kernel
-developer, wrote [an article on his blog][1] showing his first proof of
-concept of hybrid graphics working on Linux, calling his project "Prime" (see the [[FAQ]] for the etymology of the project name).  Prime is the long term solution for supporting hybrid graphics under Linux. However, due to the complexity of the problem, it won't be ready for most users users for a while; currently estimated to be available sometime in 2013.
+So, Linux users of nVidia Optimus hardware cried for a solution. 
 
-This means that end users under Linux were left unsatisfied in the meantime.
 
-## An end-user's solution arrived to the Linux world
+## Prime: The first project to begin bringing support for Optimus under Linux
+Dave Airlie (Red Hat), nouveau driver and kernel developer, wrote [an article on his blog][1] showing his first proof of
+concept of hybrid graphics working on Linux, calling his project "Prime" (see the [[FAQ]] for the etymology of the project name).  Prime is the long term solution for supporting hybrid graphics under Linux. However, due to the complexity of the problem ("To make this as good as Windows we need to [seriously re-architect the X server][DA_blog] + driver"), it won't be ready for most users users for a while; currently estimated to be available sometime in the later part of 2013.
 
-Then came Martin Juhl with a workaround which he named Prime-NG. Since it was
-not even remotely close to a real solution like Airlie's Prime, Juhl renamed it to
-bumblebee. (see the [[FAQ]] for the etymology of the project name).
+This meant that, in the meantime under Linux, end users of Optimus capable Hardware would be left unsatisfied, or "out in the cold" so to speak.
+
+## An end-user's stop-gap workaround arrives to the world of Linux
+
+Then came Martin Juhl with a workaround which he initially named Prime-NG. Since Juhl's code actually was
+not even remotely close to a real solution, contrasted to the case with Airlie's "Prime", Juhl renamed this work to "bumblebee". (see the [[FAQ]] for the etymology of the project name).
 
 The workaround (he called it a "solution", but we prefer to speak of a
 "workaround") was announced on the [hybrid graphics mailing list][2] and
@@ -68,7 +64,7 @@ varying success had been reported.
 
 ## The schism
 
-The project pursued its development and the user base grew. With this, the
+The bumblebee project pursued its development and the user base grew. With this, the
 number of contributors increased as well. The project caught much attention
 after [the famous rm -rf /usr bug which has been spread on Reddit][3].
 
@@ -198,6 +194,7 @@ We would like to thank Martin Juhl for the initial release of bumblebee which
 gave us at least an idea how to get the NVIDIA card to work.
 
  [1]: http://airlied.livejournal.com/70348.html
+ [DA_blog]: http://airlied.livejournal.com/71734.html
  [2]: https://lists.launchpad.net/hybrid-graphics-linux/msg00936.html
  [3]: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/commit/a047be85247755cdbe0acce6f1dafc8beb84f2ac
  [4]: http://acpi.info/spec.htm
