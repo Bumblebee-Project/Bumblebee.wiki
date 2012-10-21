@@ -74,8 +74,7 @@ Occasionally, users contributed to the code, and at some point, ArchangeGabriel
 and Lekensteyn became more active on the project's development than MrMEEE (Martin Juhl). Samsagax has
 also always been there, and his position was the quite the same.
 
-Given that development was slowed down by the fact that contributors were working in a repository for which only the owner (Martin) could approve changes, and because of disagreements with MrMEEE's actual development
-practices, several of the developers felt a new approach was needed. Consequently, at the end of July 2011, ArchangeGabriel and Lekensteyn proceeded to setup a new project team (Bumblebee Project). This
+Given that overall project development was being slowed down by the fact that contributors were working in a repository for which only the owner (Martin) could approve changes, and also because of disagreements with MrMEEE's actual development practices, several of the developers felt a new approach was needed. Consequently, at the end of July 2011, ArchangeGabriel and Lekensteyn proceeded to setup a new project team (Bumblebee Project). This
 team is focused on developing a stable and reliable version of Bumblebee with
 clear separation of a development and stable branch to avoid prior mistakes like
 removing an important folder.
