@@ -62,32 +62,22 @@ after [the famous rm -rf /usr bug which has been spread on Reddit][3].  Some new
 
 ## The schism
 At first, users occasionally contributed to the code, but eventually at some point, ArchangeGabriel
-and Lekensteyn became more active on the project's development than Martin (a.k.a. MrMEEE). Similarly, Samsagax, whom had also always been present, increased his involvement. 
+and Lekensteyn became more active in the project's development than Martin (a.k.a. MrMEEE). Similarly, Samsagax, whom had also always been present, increased his involvement. 
 
 Given that overall project development was being slowed down by the fact that contributors were working in a code repository for which only the owner (Martin) could approve changes, and also because of disagreements with MrMEEE's actual development practices, several of the developers felt a new approach was needed. Consequently, at the end of July 2011, ArchangeGabriel and Lekensteyn proceeded to setup a new project team (Bumblebee Project). This team is focused on developing a stable and reliable version of Bumblebee with clear separation of a development and stable branch to avoid prior mistakes like
 removing an important folder.
+
+MrMEEE decided not to take part in this project and, instead, continued developing upon his own under a project name of Ironhide (See the [[FAQ]] for the etymology of the project's name), which also brought about the removal  of support for distributions other than Ubuntu. We, on the other hand, continued with the name "Bumblebee", and use
+TBP/Bumblebee (TBP = The Bumblebee Project) to distinguish from the legacy MrMEEE/bumblebee project.
+
+Unfortunately, this schism initially may have lead to the belief that Bumblebee was dead and/or that Ironhide is better or even "deprecates" TBP/Bumblebee.  That simply was never the case.
 
 # A new start
 
 ## The rebirth
 
-We decided to rewrite the old MrMEEE/bumblebee codebase which contained some
-design flaws. We established a new development architecture, a managed
-organization and started to rewrite everything from scratch. During this
-process, we got rid of the online database. This allowed for a more secure,
-offline installation. 
-
-MrMEEE decided not to take part in this project and, instead, removed support for distributions other than Ubuntu and continued developing upon his own under a project name of Ironhide (See the [[FAQ]] for the etymology of the project's name). We, on the otherhand, continued with the name "Bumblebee", and use
-TBP/Bumblebee (TBP = The Bumblebee Project) to distinguish from the legacy MrMEEE/bumblebee project.
-
-Unfortunately, this initially led to the belief that Bumblebee was dead and that Ironhide
-is better or even "deprecates" TBP/Bumblebee. Although the configuration
-database is quite horrible (it downloads unconfirmed scripts which can contain
-even malicious or incomplete code), it sometimes just "works". The Bumblebee
-Project team decided not to enable such a feature by default because we are
-focused on stability and do not want to give users a bad experience. A lot
-issues on https://github.com/MrMEEE/ironhide/issues are a result of
-misconfiguration of ACPI calls.
+We decided to rewrite the old MrMEEE/bumblebee codebase which contained some design flaws. A lot issues on https://github.com/MrMEEE/ironhide/issues are a result of misconfiguration of ACPI calls.  We established a new development architecture, a managed organization and started to rewrite everything from scratch. During this process, we got rid of the online database. Although the old configuration database sometimes just "works", it was quite horrible (it downloads unconfirmed scripts which can contain even malicious or incomplete code).  The Bumblebee Project team decided not to enable such a feature by default because we are
+focused on stability and do not want to give users a bad experience. On the whole, our approach allowed for a more secure, offline installation. 
 
 ## A floating support of power management
 Initially, we've not provided support for power management using ACPI calls
