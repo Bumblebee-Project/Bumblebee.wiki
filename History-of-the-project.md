@@ -9,8 +9,7 @@ confusion cleared.
 
 ## Optimus appears
 
-NVIDIA Optimus, and its prequels, started to appear in late 2008 for the
-latests, early 2010 for the big one.
+Initial NVIDIA switchable graphics implementations started to appear in vendor products in late 2008, followed a couple of years later by the more refined Optimus technology in early 2010.
 
 When talking of Optimus, the first thing to do is to describe what this it. And
 the best for that is the nVidia description of their own technology:
