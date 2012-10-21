@@ -48,7 +48,7 @@ So, Linux users of nVidia Optimus hardware cried for a solution.
 
 ## Prime: The first project to begin bringing support for Optimus under Linux
 Dave Airlie (Red Hat), nouveau driver and kernel developer, wrote [an article on his blog][1] showing his first proof of
-concept of hybrid graphics working on Linux, calling his project "Prime" (see the [[FAQ]] for the etymology of the project name).  Prime is the long term solution for supporting hybrid graphics under Linux. However, due to the complexity of the problem ("to make this as good as Windows we need to [seriously re-architect the X server][DA_blog] + driver"), it won't be ready for most users users for a while; currently estimated to be available sometime in the later part of 2013.
+concept of hybrid graphics working on Linux, calling his project "Prime" (see the [[FAQ]] for the etymology of the project's name).  Prime is the long term solution for supporting hybrid graphics under Linux. However, due to the complexity of the problem ("to make this as good as Windows we need to [seriously re-architect the X server][DA_blog] + driver"), it won't be ready for most users users for a while; currently estimated to be available sometime in the later part of 2013.
 
 This meant that, in the meantime under Linux, end users of Optimus capable Hardware would be left unsatisfied, or "out in the cold" so to speak.
 
@@ -75,11 +75,10 @@ We decided to rewrite the old MrMEEE/bumblebee codebase which contained some
 design flaws. We established a new development architecture, a managed
 organization and started to rewrite everything from scratch. During this
 process, we got rid of the online database. This allowed for a more secure,
-offline installation. MrMEEE decided not to take part in this project and,
-instead, removed support for distributions other than Ubuntu and continued upon his own with
-the name Ironhide (See the [[FAQ]] for the etymology of the project name). We continued with the name "Bumblebee", and use
-TBP/Bumblebee (TBP = The Bumblebee Project) to distinguish from the legacy
-MrMEEE/bumblebee project.
+offline installation. 
+
+MrMEEE decided not to take part in this project and, instead, removed support for distributions other than Ubuntu and continued developing upon his own under a project name of Ironhide (See the [[FAQ]] for the etymology of the project's name). We, on the otherhand, continued with the name "Bumblebee", and use
+TBP/Bumblebee (TBP = The Bumblebee Project) to distinguish from the legacy MrMEEE/bumblebee project.
 
 Unfortunately, this initially led to the belief that Bumblebee was dead and that Ironhide
 is better or even "deprecates" TBP/Bumblebee. Although the configuration
