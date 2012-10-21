@@ -9,7 +9,7 @@ confusion cleared.
 
 ## Optimus appears
 
-Initial NVIDIA "switchable graphics" implementations started to appear in vendor products in late 2008, followed a couple of years later, in early 2010, by the more refined Optimus technology .
+Initial NVIDIA "switchable graphics" implementations started to appear in vendor products in late 2008, followed a couple of years later, in early 2010, by the more refined Optimus technology.
 
 When talking of Optimus, the first thing to do is to actually describe what this is, and
 the perhaps the best source for that is the nVidia description of their own technology:
@@ -58,9 +58,9 @@ This meant that, in the meantime under Linux, end users of Optimus capable Hardw
 Then came Martin Juhl with a workaround which he initially named Prime-NG. Since Juhl's code actually was
 not even remotely close to a real solution, contrasted to the case with Airlie's "Prime", Juhl renamed this work to "bumblebee". (see the [[FAQ]] for the etymology of the project name).
 
-The workaround (he called it a "solution", but we prefer to speak of a
+The workaround (he called it a "solution", but we prefer to speak of it as a
 "workaround") was announced on the [hybrid graphics mailing list][2] and
-varying success had been reported.
+varying success with was reported.
 
 ## The schism
 
