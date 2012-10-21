@@ -11,11 +11,10 @@ power consumption profiles plugged in a layered way sharing a single
 framebuffer.
 
 ### Where did the name "Bumblebee" come from?
-Nvidia' technology is called "Optimus", Dave Airlie' work for supporting
-Optimus hardware is named "PRIME". All of these names come from the
-[Transformers movie][2]. Martin Juhl initially named the idea for this project
-"PRIME-NG" but since it was by no means a real solution nor better idea for
-PRIME, it was renamed to "Bumblebee".
+Nvidia's technology is called "Optimus". Dave Airlie's work for supporting
+Optimus hardware is named "[PRIME][Prime_airlie]".  Within the fictional universe ascribed by the [Transformers franchise][2], "[Prime][Prime_Transformers]" is a title bestowed upon the leader of the Autobots, and "[Optimus Prime][OP_Transformers]" is one such character.  
+
+Martin Juhl initially named the idea for this project "PRIME-NG" but since it was by no means a real solution nor better idea for PRIME, it was renamed to "Bumblebee"; which just so happens to be [a character name][Bumblebee_Transformers] from the Transformers lore.  Likewise, Martin's fork project, "Ironhide" is also the name of a [Transformers character][Ironhide_Transformers]. 
 
 ### I'm confused about so many projects (MrMEEE/Bumblebee, Ironhide, TBP/Bumblebee). Which one should I install?
 _Based on Lekensteyn's answer [here](https://lists.launchpad.net/hybrid-graphics-linux/msg02031.html), for a longer version see [[History of the project]]_
@@ -163,7 +162,12 @@ options. If you get an error mumbling about RGB, pbuffers or NV-GLX, you have
 likely messed up the installation of the proprietary driver (i.e. `nvidia`).
 
  [1]: http://www.nvidia.com/object/optimus_technology.html
+ [Prime_airlie]: http://airlied.livejournal.com/75555.html
  [2]: http://en.wikipedia.org/wiki/Transformers
+ [Prime_Transformers]: http://en.wikipedia.org/wiki/Prime_(Transformers)
+ [OP_Transformers]: http://en.wikipedia.org/wiki/Optimus_Prime_(Transformers)
+ [Bumblebee_Transformers]: http://en.wikipedia.org/wiki/Bumblebee_(Transformers)
+ [Ironhide_Transformers]: http://en.wikipedia.org/wiki/Ironhide 
  [vgl]: http://en.wikipedia.org/wiki/VirtualGL
  [3]: http://nouveau.freedesktop.org/wiki/FeatureMatrix
  [4]: http://www.nvnews.net/vbulletin/showthread.php?t=122606
