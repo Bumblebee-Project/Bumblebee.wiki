@@ -12,7 +12,7 @@ framebuffer.
 
 ### Where did the name "Bumblebee" come from?
 Nvidia's technology is called "Optimus". Dave Airlie's work for supporting
-Optimus hardware is named "[PRIME][Prime_airlie]".  Within the fictional universe ascribed by the [Transformers franchise][2], "[Prime][Prime_Transformers]" is a title bestowed upon the leader of the Autobots, and "[Optimus Prime][OP_Transformers]" is one such character.  
+Optimus hardware is named (most likely as a play on words) "[PRIME][Prime_airlie]"; Within the fictional universe ascribed by the [Transformers franchise][2], "[Prime][Prime_Transformers]" is a title bestowed upon the leader of the Autobots, and "[Optimus Prime][OP_Transformers]" is one such character.  
 
 Martin Juhl initially named the idea for this project "PRIME-NG" but since it was by no means a real solution nor better idea for PRIME, it was renamed to "Bumblebee"; which just so happens to be [a character name][Bumblebee_Transformers] from the Transformers lore.  Likewise, Martin's fork project, "Ironhide" is also the name of a [Transformers character][Ironhide_Transformers]. 
 
