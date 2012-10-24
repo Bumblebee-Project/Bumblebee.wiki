@@ -80,12 +80,12 @@ create an xorg.conf file.
 
 Follow the appropriate instructions to install bumblebee depending on your distro.
 Once installed, reboot your computer.  You should see output on your internal
-laptop screen only.  Open '/etc/bumblebee/bumblebee.conf' as root with your favorite editor.
+laptop screen only.  Open `/etc/bumblebee/bumblebee.conf` as root with your favorite editor.
 Once open:
 
-* Make note of the setting for 'VirtualDisplay'.  At this writing, it defaults to ':8'
-* Make sure 'Driver' is set to 'nvidia'.
-* In the [driver-nvidia] section, change 'XorgConfFile' to point to the xorg.conf file you created earlier.
+* Make note of the setting for `VirtualDisplay`.  At this writing, it defaults to `:8`
+* Make sure `Driver` is set to `nvidia`.
+* In the `[driver-nvidia]` section, change `XorgConfFile` to point to the xorg.conf file you created earlier.
 * Save the file.
 
 At this point, you need to figure out which devices are your external keyboard and mouse and which devices
@@ -93,8 +93,7 @@ are your internal keyboard and internal trackpad/trackpoint.  The reason this is
 if you don't separate the input devices for the different X sessions, your mouse and keyboard will
 control both simultaneously.
 
-Run 'xinput --list'.  You should see
-something like this:
+Run `xinput --list` in a terminal.  You should see something like this:
 
 ```
 ⎡ Virtual core pointer                    	id=2	[master pointer  (3)]
@@ -151,10 +150,7 @@ xinput disable "DualPoint Stick"
 # Start another session.  This example is for XFCE or Xubuntu, look up the appropriate
 # command for your desktop environment of choice and replace 'xfce4-session'.
 # Remember to replace USERNAME with your username.
-su -c xfce4-session USERNAME > /dev/null 2>&1 &
-
-# Fix .XAuthority file from being stolen by root
-chown USERNAME:USERNAME /home/USERNAME/.Xauthority
+su -c xfce4-session USERNAME > /dev/null 2>&1
 ```
 
 You MUST edit this and change settings where appropriate.  Double and triple check it to make sure you
