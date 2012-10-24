@@ -62,6 +62,110 @@ users**: you may get a black screen which indicated failure, reboot into
 recovery mode and remove configuration with `rm /etc/X11/xorg.conf`. Check
 `/var/log/Xorg.0.log` or `/var/log/Xorg.0.log.old` for details.
 
+### Triple Screen Setup
+These instructions will help you set up your laptop so that you are using up to
+three screens (one/two external and the attached laptop screen), and will still allow
+you to make use of the power saving features when the external screens are not in
+use.  This has only been tested with the proprietary NVidia drivers.
+
+This tutorial assumes that you have an external keyboard and mouse available.
+
+**NOTE:** Even though all three screens are in use, you **will not** be able to move windows between the screens.
+
+If possible, before installing bumblebee, install nvidia-current (without bumblebee) and get an
+xorg.conf file that has your external screen(s) working how you want them.  Save
+this xorg.conf file somewhere you can get to it later.  If you can't do this for some reason,
+try following the instructions in the 'Desktop on external monitor' section of this page to
+create an xorg.conf file.
+
+Follow the appropriate instructions to install bumblebee depending on your distro.
+Once installed, reboot your computer.  You should see output on your internal
+laptop screen only.  Open '/etc/bumblebee/bumblebee.conf' as root with your favorite editor.
+Once open:
+
+* Make note of the setting for 'VirtualDisplay'.  At this writing, it defaults to ':8'
+* Make sure 'Driver' is set to 'nvidia'.
+* In the [driver-nvidia] section, change 'XorgConfFile' to point to the xorg.conf file you created earlier.
+* Save the file.
+
+At this point, you need to figure out which devices are your external keyboard and mouse and which devices
+are your internal keyboard and internal trackpad/trackpoint.  The reason this is necessary is because
+if you don't separate the input devices for the different X sessions, your mouse and keyboard will
+control both simultaneously.
+
+Run 'xinput --list'.  You should see
+something like this:
+
+```
+⎡ Virtual core pointer                    	id=2	[master pointer  (3)]
+⎜   ↳ Virtual core XTEST pointer              	id=4	[slave  pointer  (2)]
+⎜   ↳ USB Optical Mouse                       	id=12	[slave  pointer  (2)]
+⎜   ↳ AlpsPS/2 ALPS DualPoint TouchPad        	id=15	[slave  pointer  (2)]
+⎜   ↳ DualPoint Stick                         	id=14	[slave  pointer  (2)]
+⎣ Virtual core keyboard                   	id=3	[master keyboard (2)]
+    ↳ Virtual core XTEST keyboard             	id=5	[slave  keyboard (3)]
+    ↳ Power Button                            	id=6	[slave  keyboard (3)]
+    ↳ Video Bus                               	id=7	[slave  keyboard (3)]
+    ↳ Video Bus                               	id=8	[slave  keyboard (3)]
+    ↳ Power Button                            	id=9	[slave  keyboard (3)]
+    ↳ Sleep Button                            	id=10	[slave  keyboard (3)]
+    ↳ Dell Dell USB Keyboard                  	id=11	[slave  keyboard (3)]
+    ↳ Dell WMI hotkeys                        	id=16	[slave  keyboard (3)]
+    ↳ AT Translated Set 2 keyboard            	id=13	[slave  keyboard (3)]
+```
+
+In this example:
+
+* The external keyboard is 'Dell Dell USB Keyboard'
+* The external mouse is 'USB Optical Mouse'
+* The internal keyboard is 'AT Translated Set 2 keyboard'
+* The internal pointer devices are 'AlpsPS/2 ALPS DualPoint TouchPad' and 'DualPoint Stick'
+
+Now that you (hopefully) know the names of your input devices, copy this script and paste it into
+a text editor:
+
+```
+#! /bin/bash
+# Starts a separate X session using Optimus
+# and uses separate input devices for each
+# must be run as root, with 'optirun'
+
+if [[ $EUID -ne 0 ]]; then
+   echo "This script must be run as root" 1>&2
+   exit 1
+fi
+
+# First, disable external inputs on internal screen's X server
+# Replace these with the names of your EXTERNAL input devices.
+xinput disable "USB Optical Mouse"
+xinput disable "Dell Dell USB Keyboard"
+
+# Set display ID to the external screen's X server
+DISPLAY=':8'  #<-- This should be the value of 'VirtualDisplay' from earlier.
+
+# Disable internal inputs
+# Replace these with the names of your INTERNAL input devices
+xinput disable "AT Translated Set 2 keyboard"
+xinput disable "DualPoint Stick"
+
+# Start another session.  This example is for XFCE or Xubuntu, look up the appropriate
+# command for your desktop environment of choice and replace 'xfce4-session'.
+# Remember to replace USERNAME with your username.
+su -c xfce4-session USERNAME > /dev/null 2>&1 &
+
+# Fix .XAuthority file from being stolen by root
+chown USERNAME:USERNAME /home/USERNAME/.Xauthority
+```
+
+You MUST edit this and change settings where appropriate.  Double and triple check it to make sure you
+changed everything!  Save it as something like 'OptimusStart.sh' and make it executable
+(chmod +x OptimusStart.sh).
+
+Now, when you run the script **AS ROOT**, **WITH OPTIRUN**, you should have all three screens going!
+```
+sudo optirun ./OptimusStart.sh
+```
+
 ## Troubleshooting
 ### Low resolution
 * Make sure you do _not_ have Option "UseEDID" "false" in your bumblebee-xorg.conf
