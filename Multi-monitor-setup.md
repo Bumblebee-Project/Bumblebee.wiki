@@ -165,8 +165,15 @@ sudo optirun ./OptimusStart.sh
 ## Troubleshooting
 ### Low resolution
 * Make sure you do _not_ have Option "UseEDID" "false" in your bumblebee-xorg.conf
+* Some Sony laptops have a buggy panel detection resulting in a 800x600 resolution. This problem can be circumvented by inserting a line like this in the Device section of your xorg.conf.nvidia file:
+```
+Option "CustomEDID" "DFP-0: /sys/devices/pci0000:00/0000:00:02.0/drm/card0/card0-HDMI-A-1/edid"
+```
+  * The correct path can be found by doing a search for "edid" under /sys/devices/, with this command:
+```
+find /sys/devices/ -iname edid
+```
 
-TODO
 <!--...80.chars..............................................................-->
 
 ## Related
