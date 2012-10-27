@@ -16,21 +16,7 @@ There is more to it than meets the eye.  Nvidia's technology is called "Optimus"
 Martin Juhl initially named the idea for this project "PRIME-NG", but since it was by no means a real solution nor better idea for PRIME, it was renamed to "Bumblebee"; which just so happens to be [a character name][Bumblebee_Transformers] from the Transformers lore.  Likewise, Martin's eventual fork project, "Ironhide", is also the name of a [Transformers character][Ironhide_Transformers], and thus further continued the association. 
 
 ### I'm confused about so many projects (MrMEEE/Bumblebee, Ironhide, TBP/Bumblebee). Which one should I install?
-_Based on Lekensteyn's answer [here](https://lists.launchpad.net/hybrid-graphics-linux/msg02031.html), for a longer version see [[History of the project]]_
-
-In the beginning, there was nothing. Nvidia Optimus users cried for a solution. Then came Martin Juhl with a workaround which he named Prime-NG. Since it was not even remotely close to a real solution like Prime, he renamed it to Bumblebee. The workaround (he called it a "solution", but we prefer to speak of a
-"workaround") was announced on this [mailing list](https://launchpad.net/~hybrid-graphics-linux) and varying success had been reported. It caught many attention after the famous `rm -rf /usr` bug which
-has been [spread on Reddit](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123).
-
-An online database has been added to it, containing user-submitted configurations and later ACPI calls had been introduced. Occasionally, users contributed to the code and finally ArchangeGabriel, Lekensteyn and Samsagax decided that a team would work better than a single user repository as subteams could be created for each repository. 
-
-We decided to rewrite the old MrMEEE/bumblebee codebase which contained some design flaws and got rid of the online database. This allowed for offline and more secure installation. MrMEEE decided not to take part in this project and instead removed support for distributions other than Ubuntu and continued with the name Ironhide. We continued with the name "Bumblebee", and use TBP/Bumblebee (TBP="The Bumblebee Project") to distinguish from the original MrMEEE/bumblebee. Unfortunately, this caused a lot people to believe that Bumblebee was dead and that Ironhide is better or even "deprecates" TBP/Bumblebee. Although the configuration database is quite horrible (it downloads unconfirmed scripts which can contain even malicious or incomplete code), it sometimes just "works". The Bumblebee Project team decided not to supply with such a feature by default because we're focused on stability.
-
-While Ironhide is work from one man (Martin) and receives no code review from other developers, the Bumblebee Project team has several developers with varying distributions.
-
-With help of Thulinma who continued with Samsagax' daemon code, Bumblebee received a development boost which yielded a C daemon+client with better communication possiblities, a more reliable way to detect the server. [acpi_call](https://github.com/mkottman/acpi_call) has been dropped as it does not play nicely with suspend. [[bbswitch]] and vga_switcheroo has been added.
-
-Hopefully you now get a better overview of TBP/Bumblebee and the difference with MrMEEE's projects.
+See the [[History of the project]] page, which hopefully will give you an overview of TBP/Bumblebee and its differences with MrMEEE's projects.
 
 ### There are so many repositories in the project, what are they?
 
