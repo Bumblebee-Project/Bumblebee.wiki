@@ -1,7 +1,6 @@
 There is a lot confusion about this project (Bumblebee). This article (<i>based largely upon [a mailing list post by Lekensteyn](https://lists.launchpad.net/hybrid-graphics-linux/msg02031.html)</i>), contains
 a history of the Bumblebee concept and its development. It's meant for those
-who want to get a better understanding of this project and to have some
-confusion cleared.
+who want to get a better understanding of this project and to clear the confusion over the difference between it and other projects supporting Optimus hardware.
 
 ***
 
@@ -67,7 +66,7 @@ and Lekensteyn became more active in the project's development than Martin (a.k.
 Given that overall project development was being slowed down by the fact that contributors were working in a code repository for which only the owner (Martin) could approve changes, and also because of disagreements with MrMEEE's actual development practices, several of the developers felt a new approach was needed. Consequently, at the end of July 2011, ArchangeGabriel and Lekensteyn proceeded to setup a new project team (Bumblebee Project). This team is focused on developing a stable and reliable version of Bumblebee with clear separation of a development and stable branch to avoid prior mistakes like
 removing an important folder.
 
-MrMEEE decided not to take part in this project and, instead, continued developing upon his own under a project name of Ironhide (See the [[FAQ]] for the etymology of the project's name), which also brought about the removal  of support for distributions other than Ubuntu. We, on the other hand, continued with the name "Bumblebee", and use
+MrMEEE decided not to take part in this project and, instead, continued developing upon his own under a project name of "Ironhide" (See the [[FAQ]] for the etymology of the project's name), which also, initially, brought about the removal  of support for distributions other than Ubuntu. We, on the other hand, continued with the name "Bumblebee", and use
 TBP/Bumblebee (TBP = The Bumblebee Project) to distinguish from the legacy MrMEEE/bumblebee project.
 
 Unfortunately, this schism initially may have lead to the belief that Bumblebee was dead and/or that Ironhide is better or even "deprecates" TBP/Bumblebee.  That simply was never the case.
