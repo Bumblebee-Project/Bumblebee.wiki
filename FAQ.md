@@ -11,10 +11,9 @@ power consumption profiles plugged in a layered way sharing a single
 framebuffer.
 
 ### Where did the name "Bumblebee" come from?
-Nvidia's technology is called "Optimus". Dave Airlie's work for supporting
-Optimus hardware is named (most likely as a play on words) "[PRIME][Prime_airlie]"; Within the fictional universe ascribed by the [Transformers franchise][2], "[Prime][Prime_Transformers]" is a title bestowed upon the leader of the Autobots, and "[Optimus Prime][OP_Transformers]" is one such character.  
+There is more to it than meets the eye.  Nvidia's technology is called "Optimus". Dave Airlie's work for supporting Optimus hardware is named "[PRIME][Prime_airlie]", which, in all likelihood, was a clever play on words; Within the settings of the fictional [Transformers universe][2], the name "[Prime][Prime_Transformers]" is a title bestowed upon the leader of the Autobots, and "[Optimus Prime][OP_Transformers]" was one such character.  Second, from a technological perspective, it forms the basis for an apt analogy; For, like the Transformers characters, whom are "robots in disguise" (typically masquerading themselves as ordinary mechanical objects until a transformation into their alternative form is needed), a laptop with Optimus technology, while visually unsuspecting from the outside, is actually capable of greatly transforming its graphics performance and power draw characteristics on a situational basis.
 
-Martin Juhl initially named the idea for this project "PRIME-NG" but since it was by no means a real solution nor better idea for PRIME, it was renamed to "Bumblebee"; which just so happens to be [a character name][Bumblebee_Transformers] from the Transformers lore.  Likewise, Martin's fork project, "Ironhide" is also the name of a [Transformers character][Ironhide_Transformers]. 
+Martin Juhl initially named the idea for this project "PRIME-NG", but since it was by no means a real solution nor better idea for PRIME, it was renamed to "Bumblebee"; which just so happens to be [a character name][Bumblebee_Transformers] from the Transformers lore.  Likewise, Martin's eventual fork project, "Ironhide", is also the name of a [Transformers character][Ironhide_Transformers], and thus further continued the association. 
 
 ### I'm confused about so many projects (MrMEEE/Bumblebee, Ironhide, TBP/Bumblebee). Which one should I install?
 _Based on Lekensteyn's answer [here](https://lists.launchpad.net/hybrid-graphics-linux/msg02031.html), for a longer version see [[History of the project]]_
