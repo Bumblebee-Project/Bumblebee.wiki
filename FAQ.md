@@ -16,7 +16,7 @@ There is more to it than meets the eye.  Nvidia's technology is called "Optimus"
 Martin Juhl initially named the idea for this project "PRIME-NG", but since it was by no means a real solution nor better idea for PRIME, it was renamed to "Bumblebee"; which just so happens to be [a character name][Bumblebee_Transformers] from the Transformers lore.  Likewise, Martin's eventual fork project, "Ironhide", is also the name of a [Transformers character][Ironhide_Transformers], and thus further continued the association. 
 
 ### I'm confused about so many projects (MrMEEE/Bumblebee, Ironhide, TBP/Bumblebee). Which one should I install?
-See the [[History of the project]] page, which hopefully will give you an overview of TBP/Bumblebee and its differences with MrMEEE's projects.
+See the [[History of the project]] page, which hopefully will give you a solid overview of TBP/Bumblebee and its differences with MrMEEE's projects.
 
 ### There are so many repositories in the project, what are they?
 
