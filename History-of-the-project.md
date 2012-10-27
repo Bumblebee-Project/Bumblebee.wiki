@@ -1,4 +1,4 @@
-There is a lot confusion about this project (Bumblebee). This article contains
+There is a lot confusion about this project (Bumblebee). This article (<i>based largely upon [a mailing list post by Lekensteyn](https://lists.launchpad.net/hybrid-graphics-linux/msg02031.html)</i>), contains
 a history of the Bumblebee concept and its development. It's meant for those
 who want to get a better understanding of this project and to have some
 confusion cleared.
