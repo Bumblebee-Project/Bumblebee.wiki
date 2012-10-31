@@ -139,6 +139,8 @@ fi
 xinput disable "USB Optical Mouse"
 xinput disable "Dell Dell USB Keyboard"
 
+# Save current DISPLAY variable so we can use it later
+ORIGDISPLAY=$DISPLAY
 # Set display ID to the external screen's X server
 DISPLAY=':8'  #<-- This should be the value of 'VirtualDisplay' from earlier.
 
@@ -151,16 +153,34 @@ xinput disable "DualPoint Stick"
 # command for your desktop environment of choice and replace 'xfce4-session'.
 # Remember to replace USERNAME with your username.
 su -c xfce4-session USERNAME > /dev/null 2>&1
+# (this script pauses here until the new session ends)
+
+# Switch back to the internal screen's X server
+DISPLAY=$ORIGDISPLAY
+
+# Re-enable external inputs on the internal screen's X server
+xinput enable "USB Optical Mouse"
+xinput enable "Dell Dell USB Keyboard"
 ```
 
 You MUST edit this and change settings where appropriate.  Double and triple check it to make sure you
 changed everything!  Save it as something like 'OptimusStart.sh' and make it executable
 (chmod +x OptimusStart.sh).
 
-Now, when you run the script **AS ROOT**, **WITH OPTIRUN**, you should have all three screens going!
+Now, when you run the script **AS ROOT**, **WITH OPTIRUN**, you should have all three screens going.
 ```
 sudo optirun ./OptimusStart.sh
 ```
+
+**Notes:**
+
+If the OptimusStart.sh script exits without doing anything, double check that you replaced USERNAME with a valid user.
+
+If you keep getting this error message when you launch programs in a terminal in the new X session:
+```
+ERROR: ld.so: object 'libdlfaker.so' from LD_PRELOAD cannot be preloaded: ignored.
+```
+You can fix it by following one of the two steps outlined here: http://www.virtualgl.org/vgldoc/2_1/#hd0010
 
 ## Troubleshooting
 ### Low resolution
