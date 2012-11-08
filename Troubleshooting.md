@@ -81,6 +81,24 @@ sure that your kernel boot parameters do **not** contain on of the options
 `noacpi`, `pci=noacpi`, `acpi=off`. You can read your current kernel parameters
 by reading the `/proc/cmdline` file.
 
+### bbswitch is ineffective due to `nvidia` driver loading on boot -- bbswitch: device XXX is in use by driver 'nvidia', refusing OFF
+In some configurations, proprietary GPU driver loads itself at boot-time, unconditionally enabling the device and rendering bbswitch unusable.
+Kernel messages you may see if this is the problem:
+
+    bbswitch: device XXX is in use by driver 'nvidia', refusing OFF
+
+or
+
+    nvidia XXX: power state changed by ACPI to D0
+    nvidia XXX: enabling device (0006 -> 0007)
+
+at system boot.
+
+To fix this, you can
+* blacklist the `nvidia` module (see e. g. [ArchWiki](https://wiki.archlinux.org/index.php/Kernel_modules#Blacklisting))
+* if you are using DKMS to build the proprietary driver and have their startup script enabled (especially on ArchLinux), DKMS may unconditionally load all the modules on boot.  
+On ArchLinux, this is fixed by setting `LOAD=no` in `/etc/conf.d/dkms`.
+
 ## bumblebee.log: FATAL: Error inserting nvidia_current (...): No such device
 If you've previously had installed `ironhide` or `bumblebee` from MrMEEE (or `mj-casalogic`), you've likely messed up your card. It can still be recovered however. Run `lspci -d 10de: -vvnn` and look for blocks starting containing "VGA compatible controller" or "3D controller". If you cannot find any, your card is turned off completely. `!!! Unknown header type 7f` indicates that the card is off too as shown below.
 
