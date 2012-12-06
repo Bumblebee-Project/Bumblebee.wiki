@@ -33,6 +33,19 @@ Then start your program at your choice (without optirun), it should show up on
 the external monitor.
 **TODO**
 
+### Starting X with optirun (on ubuntu) (hdmi/dp output wired to nvidia card)
+If you still get nothing showing up on your external screen you might try the following:
+1) Do as described above: In /etc/bumblebee/bumblebee.conf, change KeepUnusedXServer=false to KeepUnusedXServer=true. Remove the UseEDID and Option "AutoAddDevices" "false" lines in /etc/bumblebee/xorg.conf.nvidia. (possibly also "Edit /etc/bumblebee/bumblebee.conf and change PmMethod=auto to PmMethod=none (twice)." though it seems to work without it.)
+2) when you start your laptop: BEFORE logging in switch to tty1(press CTRL+ALT+F71, login in there and do the following
+a) sudo service lightdm stop
+b) export DISPLAY=:8.0
+c) optirun wmii& (or other like startlxde)
+
+Now you should have a session showing up on your external monitor.
+TODO: whatever you type will be shown and executed on tty1. to prevent that you can logout (CTRL+d) and switch to tty7 (ALT+F7), but this is an ugly workaround.
+
+ALTERNATIVELY you can try with two sessions sharing the mouse pointer as described here: http://www.webupd8.org/2012/08/get-hdmi-working-with-nvidia-optimus-on.html
+
 ### Desktop on external monitor
 When getting the desktop on the external monitor through the nvidia chip, the
 laptop display will be unused. Because everything is rendered through the nvidia
