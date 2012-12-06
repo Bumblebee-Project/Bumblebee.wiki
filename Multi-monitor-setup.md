@@ -36,7 +36,7 @@ the external monitor.
 ### Starting X with optirun (on ubuntu) (hdmi/dp output wired to nvidia card)
 If you still get nothing showing up on your external screen you might try the following:
 1) Do as described above: In /etc/bumblebee/bumblebee.conf, change KeepUnusedXServer=false to KeepUnusedXServer=true. Remove the UseEDID and Option "AutoAddDevices" "false" lines in /etc/bumblebee/xorg.conf.nvidia. (possibly also "Edit /etc/bumblebee/bumblebee.conf and change PmMethod=auto to PmMethod=none (twice)." though it seems to work without it.)
-2) when you start your laptop: BEFORE logging in switch to tty1(press CTRL+ALT+F71, login in there and do the following
+2) when you start your laptop: BEFORE logging in switch to tty1(press CTRL+ALT+F1, login in there and do the following
 a) sudo service lightdm stop
 b) export DISPLAY=:8.0
 c) optirun wmii& (or other like startlxde)
