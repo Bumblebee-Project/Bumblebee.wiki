@@ -31,7 +31,7 @@ Overlay: http://gpo.zugaina.org/Overlays/mva (use layman -a mva to add)
 
 Slackware Docs: http://docs.slackware.com/howtos:hardware:nvidia_optimus
 
-### CentOS 6
+### RHEL/CentOS 6
 
 Hardware Support Forum: https://www.centos.org/modules/newbb/viewtopic.php?topic_id=39948
 
