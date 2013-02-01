@@ -124,6 +124,18 @@ Then edit `/etc/bumblebee/xorg.conf.nvidia` and replace `DFP` by `CRT-0` in the 
 
 Restart Bumblebee using `sudo restart bumblebeed`.
 
+### (EE) NVIDIA(0): WAIT: (E, 0, 0x857d, 0)
+Ensure that `ConnectedMonitor` option from `/etc/bumblebee/xorg.conf.nvidia` is valid:
+
+    cat /etc/bumblebee/xorg.conf.nvidia | grep ConnectedMonitor 
+
+Valid value for this option you can get from output of `xrandr` command (valid value is `LVDS1` in follow case):
+
+    LVDS1 connected 1366x768+0+0 (normal left inverted right x axis y axis) 309mm x 174mm
+    VGA1 disconnected (normal left inverted right x axis y axis)
+    HDMI1 disconnected (normal left inverted right x axis y axis)
+    DP1 disconnected (normal left inverted right x axis y axis)
+
 ### Failed to initialize the NVIDIA GPU at PCI:1:0:0. Please ...
 `PCI:1:0:0` may vary, but take a look at the last lines of the kernel log (usually located at `/var/log/kern.log`, `/var/log/kernel` or `/var/log/messages`). You're probably using an outdated driver or messed a bit with improper ACPI calls (see above).
 
