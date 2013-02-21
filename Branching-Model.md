@@ -33,11 +33,6 @@ This is the branch that receive all the new features that are implemented. The d
 **Branch naming convention:** _common-feature_name_
 
 Such branches contain new features for which implementation is in progress and that are common for all distros.
-
-## dropped branches
-In the bash version of Bumblebee, "to_clean" was used to keep track of the orginal MrMEEE/bumblebee code. It is no longer used nor useful and therefore it has been removed.
-
-"DISTRO-dev" would contain distribution-specific code that would eventually be merged back to the other branches. Since we try to be as distro-independent as possible, these branches have been removed. Distribution maintainers should separate their build script from our core code repository.
 ***
 
 # How to work with branches
