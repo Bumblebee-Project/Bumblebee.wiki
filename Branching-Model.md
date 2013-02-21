@@ -18,7 +18,7 @@ Such branches are intended to fix as fast as possible issues in the master branc
 **Must merge back into:** _master_, _develop_  
 **Branch naming convention:** _release-*_
 
-Such branches are for testing new versions before releasing them. We may create a beta package building bumblebee from here.
+Such branches are for testing new versions before releasing them. The Release notes should be added at this step, and configure.ac has to be updated for the nev version number. We may create a beta package building bumblebee from here.
 
 ## develop
 
