@@ -59,6 +59,8 @@ XorgModulePath=/usr/lib/nvidia-bumblebee/xorg/,/usr/lib/xorg/modules
 ...
 ````
 
-For Power management on this driver you have to install and load [[bbswitch]].
+For Power management on this driver you have to install and load [bbswitch][bbswitch].
 
 You may want to use a newer driver than the one in your distro repo. If on Ubuntu, you may get the latest stable release from here : https://launchpad.net/~ubuntu-x-swat/+archive/x-updates
+
+ [bbswitch]: https://github.com/Bumblebee-Project/bbswitch
