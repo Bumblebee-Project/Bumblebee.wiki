@@ -56,7 +56,7 @@ If you're building from git, you'll also need:
 
 ##### Runtime Requirements
 
-- VirtualGL software (www.virtualgl.org)
+- either VirtualGL software (www.virtualgl.org) or [primus][primus]
 - [bbswitch][bbswitch] (optional but recommended for [[Power Management]])
 - drivers. nouveau is an opensource choice. If you want to use the proprietary NVIDIA driver, you have to install it in a way such that its library files won't conflict with the Mesa libraries (notably libGL.so).
 
@@ -110,7 +110,7 @@ Then you must create group `bumblebee` on your system and add yourself to it
 
 ```Shell
 # groupadd bumblebee
-# usermod -a -G bumblebee $USER
+# gpasswd -a $USER bumblebee
 ```
 Re-login to apply changes.
 
@@ -160,3 +160,4 @@ $ optirun glxspheres
 ```
 
  [bbswitch]: https://github.com/Bumblebee-Project/bbswitch
+ [primus]: https://github.com/amonakov/primus
