@@ -29,4 +29,4 @@ XorgModulePath=/path/to/dir/with/nvidia_drv.so/in/it,/path/to/default/xorg/modul
 XorgConfFile=/etc/bumblebee/xorg.conf.nvidia
 ...
 ```
-On Ubuntu and Mandriva, the value for `KernelDriver` is `nvidia-current` by default, not `nvidia`. However, on Ubuntu you can also find nvidia-current-updates and nvidia, so we added a patch that should auto-detect the correct one in case it's not set.
+On Ubuntu and Mandriva, the value for `KernelDriver` is `nvidia-current` by default, not `nvidia`. However, on Ubuntu you can also find a lot of other flavors like nvidia-current-updates, nvidia, nvidia-nnn and nvidia-experimental-nnn, so we added a patch that should auto-detect the correct one in case it's not set.
