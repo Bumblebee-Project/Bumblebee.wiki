@@ -80,7 +80,7 @@ on a 64-bit installation, install additional compatibility libraries:
 
 Allow yourself to use Bumblebee (replace `$USER` by your username):
 
-    sudo usermod -a -G bumblebee $USER
+    sudo gpasswd -a $USER bumblebee
 For blacklisting to take effect, you may also have to update your initial
 ramdisk:
 
