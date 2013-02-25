@@ -60,7 +60,7 @@ driver. If you want to use the proprietary nvidia driver, it is going to be more
 difficult because certain nvidia libraries must be moved to avoid conflicts with
 the Mesa libraries for 3D acceleration. 
 
-Some distributions have their own Bumblebee packages on their repositories, this method is the most recommended. Read the README for installation instructions or check distribution specific documentation: [Arch Linux][5], [Ubuntu][6], [Debian][7] and [Mandriva][8].
+Many distributions have packages Bumblebee already, see [[Install-and-usage]].
 
 ### How can I disable my card?
 Bumblebee 3.0 automatically disables your card if it's unused. There is no need
@@ -157,7 +157,4 @@ likely messed up the installation of the proprietary driver (i.e. `nvidia`).
  [3]: http://nouveau.freedesktop.org/wiki/FeatureMatrix
  [4]: http://www.nvnews.net/vbulletin/showthread.php?t=122606
  [5]: https://wiki.archlinux.org/index.php/Bumblebee
- [6]: https://wiki.ubuntu.com/Bumblebee
- [7]: http://wiki.debian.org/Bumblebee
- [8]: http://wiki.mandriva.com/en/Bumblebee
  [9]: http://videos.mozilla.org/serv/mozhacks/flight-of-the-navigator/
