@@ -146,6 +146,9 @@ e.g. `optirun -c yuv glxspheres`. Consult the manual page of `optirun` for all
 options. If you get an error mumbling about RGB, pbuffers or NV-GLX, you have
 likely messed up the installation of the proprietary driver (i.e. `nvidia`).
 
+### Why am I capped at 60 FPS when using primus? (`optirun -b primus glxspheres`)
+See https://github.com/amonakov/primus#faq
+
  [1]: http://www.nvidia.com/object/optimus_technology.html
  [Prime_airlie]: http://airlied.livejournal.com/75555.html
  [2]: http://en.wikipedia.org/wiki/Transformers
