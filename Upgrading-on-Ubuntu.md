@@ -7,7 +7,7 @@ drivers in preparation for the next steps:
 
     sudo add-apt-repository ppa:ubuntu-x-swat/x-updates
 
-## I have previously used a Bumblebee or Ironhide PPA
+## I have previously used a Bumblebee PPA
 ### ppa:bumblebee/stable
 Upgrading is easy, simply refresh your packages list and install Bumblebee:
 
@@ -26,9 +26,6 @@ Continue reading at [Installation][2].
 ## From source (git)
 There are a lot ways to install from source, whether it is easy to upgrade
 depends on the chosen options.
-
-### Bumblebee-Project/Bumblebee (bash version)
-Run `sudo bumblebee-uninstall` and proceed with [Installation][2].
 
 ### Bumblebee-Project/bumblebeed or Bumblebee-Project/Bumblebee (C version)
 From the source directory, run `sudo make uninstall`. If you copied an init
@@ -56,13 +53,6 @@ install additional compatibility libraries:
 
     sudo apt-get install virtualgl-libs:i386
 
-Allow yourself to use Bumblebee (replace `$USER` by your username):
-
-    sudo gpasswd -a $USER bumblebee
-For blacklisting to take effect, you may also have to update your initial
-ramdisk:
-
-    sudo update-initramfs -u
 Re-login or reboot for the changes take effect.
 
 ## Configuration
