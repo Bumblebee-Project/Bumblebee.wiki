@@ -75,14 +75,14 @@ In fact there is a way to launch applications without a terminal. You need to ed
 ### nvidia-settings doesn't work (it tells me I'm not using the card)? 
 Try running
 
-`optirun nvidia-settings -c :8`
+`optirun -b none nvidia-settings -c :8`
 
 ### Can't use my HDMI output, is it related?
 We are working on this highly requested feature. It depends highly on the laptop's hard wire. For the moment just trial and error.
 
 ### How to check nVidia card performances ? They seems low...
 
-In fact, VirtualGL, our current backend for copying frames from the nVidia card to the screen, is dropping frame over 60 fps to avoid useless computation. Work is in progress to at least give some options for allowing better performances through VirtualGL, and in the long term to replace VirtualGL by a better system.
+In fact, VirtualGL, our current backend for copying frames from the nVidia card to the screen, is dropping frame over 60 fps to avoid useless computation. Work is in progress to at least give some options for allowing better performances through VirtualGL, and in the long term to replace VirtualGL by a better system. You can now also check primus, a new backend developed by @amonakov.
 
 ### How can I benchmark my nVidia card to compare to the Intel one ?
 
