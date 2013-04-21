@@ -16,35 +16,7 @@ Version 260.19.12 was the first to support Optimus enabled card (but does not su
 
 Also make sure that you don't have drivers installed for older cards. On Ubuntu, these are the packages `nvidia-96`, `nvidia-173` and `nvidia-180`.
 
-## I used MrMEEE (or mj-casalogic) before, how can I upgrade?
-If you have installed Bumblebee or Ironhide from MrMEEE (or the mj-casalogic)
-repository, you are pretty doomed. Ubuntu users, check [[Upgrading on Ubuntu]].
-
-## Error: couldn't get an RGB, Double-buffered visual
-If you've upgraded to Ubuntu Oneiric and:
-
-- get the above message when running programs from the terminal
-- have broken graphics effects
-- run with fallback graphics
-
-then you've likely added the `ubuntu-x-swat/x-updates` PPA before which was removed during the upgrade. Simply enable this PPA again and upgrade your `nvidia-current` driver:
-
-    sudo apt-add-repository ppa:ubuntu-x-swat/x-updates
-    sudo apt-get update
-    sudo apt-get upgrade
-
-After upgrading, restart the X server (or just reboot the machine).
-
 ## [VGL] Could not obtain Pbuffer-capable RGB visual on the server
-## [WARN] Could not open configuration file: /etc/bumblebee/bumblebee.conf
-
-You may updated Bumblebee from an older Version to Version 3 or higher. Your old configuration file is incompatible with the new version of Bumblebee. Backup and remove the configuration: 
-
-    sudo cp /etc/bumblebee/bumblebee.conf /etc/bumblebee/old.bumblebee.conf
-    sudo rm /etc/bumblebee/bumblebee.conf
-
-and reinstall Bumblebee again to generate a new compatible configuration file.
-
 ## [VGL] ERROR: Could not open display :8 with certain programs
 Some programs quit optirun by running detached. Workaround: run a shell with
 optirun and start the program from that shell:
@@ -59,14 +31,12 @@ If you've generated `/etc/X11/xorg.conf` using `nvidia-xconfig`, remove that fil
 
     sudo rm /etc/X11/xorg.conf
 
-See also *If you've installed from MrMEEE repository* and *Error: couldn't get an RGB, Double-buffered visual*.
-
 ## 3D effects don't work and when running 3D apps in a terminal you get Xlib: extension "GLX" missing on display ":0"
 First, if you are using Ubuntu using version `3.0-1~...ppa1`, upgrade to `3.0-1~...ppa2` or newer and be sure that `bumblebee-nvidia` is installed if you are using the proprietary nvidia driver. A reboot may be necessary.
 
 Otherwise, you've probably messed up GLX library in Xorg. To recover it, try to do the following things:
 
-    sudo apt-get install --reinstall libgl1-mesa-glx
+    sudo apt-get install --reinstall libgl1-mesa-glx xserver-xorg-core
 
 Then reboot and your should be OK.
 
@@ -99,30 +69,11 @@ To fix this, you can
 * if you are using DKMS to build the proprietary driver and have their startup script enabled (especially on ArchLinux), DKMS may unconditionally load all the modules on boot.  
 On ArchLinux, this is fixed by setting `LOAD=no` in `/etc/conf.d/dkms`.
 
-## bumblebee.log: FATAL: Error inserting nvidia_current (...): No such device
-If you've previously had installed `ironhide` or `bumblebee` from MrMEEE (or `mj-casalogic`), you've likely messed up your card. It can still be recovered however. Run `lspci -d 10de: -vvnn` and look for blocks starting containing "VGA compatible controller" or "3D controller". If you cannot find any, your card is turned off completely. `!!! Unknown header type 7f` indicates that the card is off too as shown below.
-
-    02:00.0 3D controller [0302]: nVidia Corporation Device [10de:0a7a] (rev ff) (prog-if ff)
-            !!! Unknown header type 7f
-In both cases, you can try to run the scripts for enabling your card. If you don't know how to, join our IRC channel on [Freenode at #bumblebee][1] ([webchat][2]).
-
 ## sys.log: The Bumblebee X server failed to start. Please check /var/log/Xorg.8.log
 Check your `/var/log/Xorg.8.log` for possible errors. Use `grep -Fn '(EE' /var/log/Xorg.8.log` for finding errors quickly, prefixed with the line number. Known errors messages and their description are listed below.
 
 ### (EE) Failed to load module "kbd" (module does not exist, 0) (<=2.4.1)
 This is a harmless message.
-
-### (EE) NVIDIA(0): No display devices found for this X screen. (<=2.4.1)
-If you scroll a bit above that error and see something like:
-
-    (WW) NVIDIA(GPU-0): Invalid ConnectedMonitor request; request was for 'DFP', but
-    (WW) NVIDIA(GPU-0):     the valid display devices are 'CRT-0'.
-
-Then edit `/etc/bumblebee/xorg.conf.nvidia` and replace `DFP` by `CRT-0` in the line with `ConnectedMonitor`:
-
-        Option "ConnectedMonitor" "DFP"
-
-Restart Bumblebee using `sudo restart bumblebeed`.
 
 ### (EE) NVIDIA(0): WAIT: (E, 0, 0x857d, 0)
 Ensure that `ConnectedMonitor` option from `/etc/bumblebee/xorg.conf.nvidia` is valid:
@@ -137,7 +88,7 @@ Valid value for this option you can get from output of `xrandr` command (valid v
     DP1 disconnected (normal left inverted right x axis y axis)
 
 ### Failed to initialize the NVIDIA GPU at PCI:1:0:0. Please ...
-`PCI:1:0:0` may vary, but take a look at the last lines of the kernel log (usually located at `/var/log/kern.log`, `/var/log/kernel` or `/var/log/messages`). You're probably using an outdated driver or messed a bit with improper ACPI calls (see above).
+`PCI:1:0:0` may vary, but take a look at the last lines of the kernel log (usually located at `/var/log/kern.log`, `/var/log/kernel` or `/var/log/messages`).
 
 ### ERROR: ld.so: object 'libdlfaker.so' from LD_PRELOAD cannot be preloaded: ignored.
 If you run Wine (or a 32-bit application) on Ubuntu Oneiric or later and get this error, you need to install the 32-bit libraries for VirtualGL:
