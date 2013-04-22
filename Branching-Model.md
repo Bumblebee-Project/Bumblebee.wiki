@@ -20,13 +20,13 @@ Such branches are intended to fix as fast as possible issues in the master branc
 
 Such branches are for testing new versions before releasing them. The RELEASE_NOTES should be added at this step, Makefile.am has to be updated to include the correct ones, and configure.ac has to be updated for the new version number. We may create a beta package building bumblebee from here.
 
-## develop
+# develop
 
 Permanent branch. Initially branched off from master.
 
 This is the branch that receive all the new features that are implemented. The dev package is building from this branch.
 
-### common-feature
+## common-feature
 
 **May branch off from:** _develop_  
 **Must merge back into:** _develop_  
