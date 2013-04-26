@@ -31,6 +31,8 @@ Driver=nouveau
 
 For Power management on this driver you have the option to use [[bbswitch]] or vga-switcheroo. Be aware that vga-switcheroo still have some issues.
 
+On Ubuntu, you have to remove the file in /etc/modprobe.d called something like nvidia-hybrid.conf, else nouveau is aliased to off.
+
 # Using Nvidia
 
 _**WARNING:**You must install the Nvidia binaries in a way that won't break Mesa's LibGL, it's needed for 3D acceleration on the intel card. This means that on most distros you will need a Bumblebee specific package for it to run, the stock packages on most cases will break LibGL. See #33_
@@ -60,7 +62,3 @@ XorgModulePath=/usr/lib/nvidia-bumblebee/xorg/,/usr/lib/xorg/modules
 ````
 
 For Power management on this driver you have to install and load [bbswitch][bbswitch].
-
-You may want to use a newer driver than the one in your distro repo. If on Ubuntu, you may get the latest stable release from here: https://launchpad.net/~ubuntu-x-swat/+archive/x-updates
-
- [bbswitch]: https://github.com/Bumblebee-Project/bbswitch
