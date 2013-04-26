@@ -127,7 +127,7 @@ autoreconf -fi
 make dist
 ````
 
-After that you can upload the tarball to the GitHub server.
+After that you can upload the tarball to bumblebee-project.org (user bumblebee), using either scp or sftp.
 
 ## Delete a local copy of a branch
 
