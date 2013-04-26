@@ -22,7 +22,6 @@ This wiki is under construction, you are most welcome to share your knowledge!
 * [[Multi monitor setup]]
 * [[Troubleshooting]]
 * [[Reporting Issues]]
-* [[Upgrading on Ubuntu]]
 
 # Pages targeted at developers
 
