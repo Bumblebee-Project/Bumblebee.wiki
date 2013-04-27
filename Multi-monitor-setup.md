@@ -8,7 +8,7 @@ Optimus laptops have two video chips: an integrated Intel and a discrete nVidia
 one. If the port (DisplayPort / HDMI / VGA) is wired to the Intel chip, you
 do not need to do anything special to get external monitors to work.
 
-When the port is wired into the nvidia chip, you can currently not expand the
+When the port is wired into the nvidia chip, you cannot currently expand the
 screen over monitors. The monitor may still be used as extra screen (with no
 desktop running on it) or to run the full desktop on it (with no output on the
 Intel LVDS output, a.k.a. "the laptop display").
