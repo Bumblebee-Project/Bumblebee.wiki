@@ -113,7 +113,7 @@ Important informations when playing with ACPI
 
 A proof of concept for using ACPI easily has been developped by @mkottman, it's called acpi_call and the latest source is available in our acpi_call repo. Please note that even if some improvements were made by Lekensteyn, that's still a proof of concept and you can really break your computer if playing dangerously with it.
 
-ACPICA provides nice tools for working with this ACPI stuff. You may already have used `iasl` or `acpixtract`, but `acpiexec` is another useful tool. Download the source from http://www.acpica.org/downloads/unix_source_code.php, extract it and run:
+ACPICA provides nice tools for working with this ACPI stuff. You may already have used `iasl` or `acpixtract`, but `acpiexec` is another useful tool. Download the source from https://acpica.org/downloads, extract it and run:
 
     cd acpica-unix-*/tools/acpiexec
     make
