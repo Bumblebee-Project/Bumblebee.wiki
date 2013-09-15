@@ -25,7 +25,7 @@ Fedora Wiki: https://fedoraproject.org/wiki/Bumblebee
 
 ### Gentoo
 
-Portage: `emerge bumblebee`
+Portage: http://packages.gentoo.org/package/x11-misc/bumblebee (`emerge bumblebee`)
 
 Overlay: https://github.com/Bumblebee-Project/bumblebee-gentoo/ (use `layman -a bumblebee` to add)
 
