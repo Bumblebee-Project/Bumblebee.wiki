@@ -25,7 +25,9 @@ Fedora Wiki: https://fedoraproject.org/wiki/Bumblebee
 
 ### Gentoo
 
-Overlay: http://gpo.zugaina.org/Overlays/mva (use layman -a mva to add)
+Portage: `emerge bumblebee`
+
+Overlay: https://github.com/Bumblebee-Project/bumblebee-gentoo/ (use `layman -a bumblebee` to add)
 
 ### Slackware
 
