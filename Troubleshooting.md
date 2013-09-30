@@ -121,6 +121,11 @@ To verify this issue, make sure bbswitch cannot be loaded (e.g. move it away) an
 
 On Ubuntu, if you get a kernel oops with something mumbling about the audio driver, try the workaround in https://github.com/Bumblebee-Project/Bumblebee/issues/205#issuecomment-8022153
 
+# bumblebeed: Module 'nvidia' is not found.
+You can find this message in your syslog when the configured nvidia driver is invalid, you might need `KernelDriver=nvidia-current` for example. Find out the name by executing `find /lib/modules/$(uname -r) -name 'nvidia*.ko*'` (ignore `nvidiafb.ko`, you should be looking for something like `nvidia_current.ko` or `nvidia_325.ko`).
+
+Can't find the nvidia module? Then ensure that you the module is built. You will need the kernel headers matching your kernel and maybe some patches if you run a very recent kernel with a slightly older nvidia driver.
+
 If you cannot solve your issue, continue at [[Reporting Issues]].
 
  [1]: irc://irc.freenode.net/bumblebee
