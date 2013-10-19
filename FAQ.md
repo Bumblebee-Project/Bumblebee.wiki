@@ -66,7 +66,7 @@ Many distributions have packages Bumblebee already, see [[Install-and-usage]].
 Bumblebee 3.0 automatically disables your card if it's unused. There is no need
 for additional configuration.
 
-If you are using bbswitch (and not vga-switcheroo, this covers 99% of all cases), you can check whether your card is on or not. `OFF` is displayed if the card is disabled, `ON` is disabled otherwise:
+If you are using bbswitch (and not vga-switcheroo, this covers 99% of all cases), you can check whether your card is on or not. `OFF` is displayed if the card is disabled and `ON` if it is enabled:
 
 ```
 $ cat /proc/acpi/bbswitch 
