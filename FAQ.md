@@ -66,6 +66,15 @@ Many distributions have packages Bumblebee already, see [[Install-and-usage]].
 Bumblebee 3.0 automatically disables your card if it's unused. There is no need
 for additional configuration.
 
+If you are using bbswitch (and not vga-switcheroo, this covers 99% of all cases), you can check whether your card is on or not. `OFF` is displayed if the card is disabled, `ON` is disabled otherwise:
+
+```
+$ cat /proc/acpi/bbswitch 
+0000:01:00.0 OFF
+```
+
+If you get a *No such file or directory* error, ensure that Bumblebee and bbswitch are properly installed. If `modinfo bbswitch` shows some details, then you might experience an ACPI bug (in the past, [Lenovo laptops were buggy](https://github.com/Bumblebee-Project/bbswitch/issues/2)). If you get *Module not found*, ensure that bbswitch and kernel headers are installed.
+
 ### Can I use my Nvidia card only? I don't care about power consumption.
 In short, no. A few laptops came with a BIOS option to do so, if that's the case of yours, then you can use it and not install Bumblebee.
 
