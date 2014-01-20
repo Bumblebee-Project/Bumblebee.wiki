@@ -47,7 +47,7 @@ So, Linux users of nVidia Optimus hardware cried for a solution.
 
 ## Prime: The first project to begin bringing support for Optimus under Linux
 Dave Airlie (Red Hat), nouveau driver and kernel developer, wrote [an article on his blog][1] showing his first proof of
-concept of hybrid graphics working on Linux, calling his project "Prime" (see the [[FAQ]] for the etymology of the project's name).  Prime is the long term solution for supporting hybrid graphics under Linux. However, due to the complexity of the problem ("to make this as good as Windows we need to [seriously re-architect the X server][DA_blog] + driver"), it won't be ready for most users users for a while; currently estimated to be available sometime in the later part of 2013.
+concept of hybrid graphics working on Linux, calling his project "Prime" (see the [[FAQ]] for the etymology of the project's name).  Prime is the long term solution for supporting hybrid graphics under Linux. However, due to the complexity of the problem ("to make this as good as Windows we need to [seriously re-architect the X server][DA_blog] + driver"), it won't be ready for most users for a while; currently estimated to be available sometime in the later part of 2013.
 
 This meant that, in the meantime under Linux, end users of Optimus capable Hardware would be left unsatisfied, or "out in the cold" so to speak.
 
