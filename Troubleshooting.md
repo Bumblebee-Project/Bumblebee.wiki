@@ -43,7 +43,7 @@ Then reboot and your should be OK.
 ## optirun does not work
 First, if you are using Ubuntu using version `3.0-1~...ppa1`, upgrade to `3.0-1~...ppa2` or newer and be sure that `bumblebee-nvidia` is installed if you are using the proprietary nvidia driver. A reboot may be necessary.
 
-`optirun` is quite helpful in debugging, i.e. when you need to re-login after installation or if you forgot to add yourself to the `bumblebee` group. There are many reasons why `optirun` would fail to run. To start debugging, look in `/var/log/sys.log` and `/var/log/Xorg.8.log` (replace `8` by the `VirtualDisplay` setting in `/etc/bumblebee/bumblebee.conf`). New log messages are appended to the end, so make sure you look at the end of your log file for recent messages.
+`optirun` is quite helpful in debugging, i.e. when you need to re-login after installation or if you forgot to add yourself to the `bumblebee` group. There are many reasons why `optirun` would fail to run. To start debugging, look in `/var/log/syslog` and `/var/log/Xorg.8.log` (replace `8` by the `VirtualDisplay` setting in `/etc/bumblebee/bumblebee.conf`). New log messages are appended to the end, so make sure you look at the end of your log file for recent messages.
 
 ## I don't get any power saving!
 Power management relies on ACPI, disabling ACPI renders bbswitch unusable. Be
