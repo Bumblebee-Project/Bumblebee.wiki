@@ -33,9 +33,9 @@ Overlay: https://github.com/Bumblebee-Project/bumblebee-gentoo/ (use `layman -a 
 
 Slackware Docs: http://docs.slackware.com/howtos:hardware:nvidia_optimus
 
-### RHEL/CentOS 6
+### RHEL/CentOS
 
-Hardware Support Forum: https://www.centos.org/modules/newbb/viewtopic.php?topic_id=39948
+ELRepo: http://elrepo.org/tiki/bumblebee
 
 ## Install from source
 Here are some instructions on how to build the Bumblebee daemon (`bumblebeed`) and client (`optirun`). Whenever you see a command preceded by `#` means it must be run as root (i.e. with `sudo`).
