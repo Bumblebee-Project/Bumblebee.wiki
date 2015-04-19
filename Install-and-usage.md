@@ -23,6 +23,9 @@ Ubuntu Wiki: https://wiki.ubuntu.com/Bumblebee
 ### Fedora
 Fedora Wiki: https://fedoraproject.org/wiki/Bumblebee
 
+### RHEL/Centos
+ElRepo  Wiki: http://elrepo.org/tiki/bumblebee
+
 ### Gentoo
 
 Portage: http://packages.gentoo.org/package/x11-misc/bumblebee (`emerge bumblebee`)
