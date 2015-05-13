@@ -14,31 +14,29 @@ Chakra Wiki: http://www.chakra-linux.org/wiki/index.php/Bumblebee
 ### Debian
 Debian Wiki: https://wiki.debian.org/Bumblebee
 
-### Ubuntu
-
-PPA: https://launchpad.net/~bumblebee/+archive/stable
-
-Ubuntu Wiki: https://wiki.ubuntu.com/Bumblebee
-
 ### Fedora
 Fedora Wiki: https://fedoraproject.org/wiki/Bumblebee
 
-### RHEL/Centos
-ElRepo  Wiki: http://elrepo.org/tiki/bumblebee
-
 ### Gentoo
-
 Portage: http://packages.gentoo.org/package/x11-misc/bumblebee (`emerge bumblebee`)
 
 Overlay: https://github.com/Bumblebee-Project/bumblebee-gentoo/ (use `layman -a bumblebee` to add)
 
-### Slackware
+### openSUSE
+Package: https://software.opensuse.org/package/bumblebee
 
-Slackware Docs: http://docs.slackware.com/howtos:hardware:nvidia_optimus
+Wiki: https://en.opensuse.org/SDB:NVIDIA_Bumblebee
 
 ### RHEL/CentOS
-
 ELRepo: http://elrepo.org/tiki/bumblebee
+
+### Slackware
+Slackware Docs: http://docs.slackware.com/howtos:hardware:nvidia_optimus
+
+### Ubuntu
+PPA: https://launchpad.net/~bumblebee/+archive/stable
+
+Ubuntu Wiki: https://wiki.ubuntu.com/Bumblebee
 
 ## Install from source
 Here are some instructions on how to build the Bumblebee daemon (`bumblebeed`) and client (`optirun`). Whenever you see a command preceded by `#` means it must be run as root (i.e. with `sudo`).
