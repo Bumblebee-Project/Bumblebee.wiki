@@ -115,7 +115,7 @@ To fix it, just update the one that's behind (or downgrade the one that's ahead)
 
 ### [ERROR]Cannot access secondary GPU - error: [XORG] (EE) No devices detected.
 
-Verify if BusID is correctly set inside /etc/bumblebee/xorg.conf.nvidia configuration file, because lspci returns the values in hex format, e.g. 0a:00.0, and BusID should be in decimals, e.g. BusID "PCI:10:0:0".
+Verify if BusID is correctly set inside `/etc/bumblebee/xorg.conf.nvidia` configuration file, because `lspci` returns the values in hex format, e.g. `0a:00.0`, and BusID should be in decimals, e.g. `BusID "PCI:10:0:0"`.
 
 ### [ERROR]Cannot access secondary GPU - error: [XORG] (EE) Failed to load /usr/lib/xorg/modules/libglamoregl.so: /usr/lib/xorg/modules/libglamoregl.so: undefined symbol: _glapi_tls_Context
 
