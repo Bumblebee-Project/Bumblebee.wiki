@@ -113,6 +113,10 @@ This can also happen if the driver and client versions don't match. If you get t
 
 To fix it, just update the one that's behind (or downgrade the one that's ahead) so they're at the same version.
 
+### [ERROR]Cannot access secondary GPU - error: [XORG] (EE) No devices detected.
+
+Verify if BusID is correctly set inside /etc/bumblebee/xorg.conf.nvidia configuration file, because lspci returns the values in hex format, e.g. 0a:00.0, and BusID should be in decimals, e.g. BusID "PCI:10:0:0".
+
 ### [ERROR]Cannot access secondary GPU - error: [XORG] (EE) Failed to load /usr/lib/xorg/modules/libglamoregl.so: /usr/lib/xorg/modules/libglamoregl.so: undefined symbol: _glapi_tls_Context
 
 Update your nvidia propietary driver to the latest version. It happens in Ubuntu with nvidia-304 and nvidia-319 solves this issue.
