@@ -1,4 +1,4 @@
-This is the branching model for Bumblebee developpement. Please read [this](http://nvie.com/posts/a-successful-git-branching-model/). (It will be writed here in function of our needs)
+This is the branching model for Bumblebee development. Please read [this](http://nvie.com/posts/a-successful-git-branching-model/). (It will be summarized here in function of our needs)
 
 # master
 
@@ -41,13 +41,13 @@ Such branches contain new features for which implementation is in progress and t
 
 ### Create a new branch
 
-To create a new branch, do this :
+To create a new branch, do this:
 
     git branch <new_branch_name> <branch_you_are_branching_off>
 
 ### Push it on a remote server (your's, Bumblebee-Project one, ...)
 
-To put the branch on a remote server, you must do this :
+To put the branch on a remote server, you must do this:
 
     git push <remote> <local_branch_name>:<remote_branch_name> # Replace remote by the server remote name (origin, upstream, ...)
 
@@ -55,7 +55,7 @@ It's advised to give the same name.
 
 ## Make a local copy of a remote branch
 
-If you want to do a local copy of a remote branch someone added, you should do this :
+If you want to do a local copy of a remote branch someone added, you should do this:
 
     git branch --track <local_branch_name> <remote>/<remote_branch_name>
 
@@ -81,13 +81,13 @@ The below procedure is talking about merging globally.
 
 First, switch to the branch to merge in.
 
-Then, do : 
+Then, do:
 
-`git merge --no-ff <branch_to_merge>`
+    git merge --no-ff <branch_to_merge>
 
-And you may also want to push the change : 
+And you may also want to push the change:
 
-`git push <remote> <branch_you_merged_in>`
+    git push <remote> <branch_you_merged_in>
 
 ### Procedure to merge into a main branch (master/develop)
 
@@ -95,16 +95,16 @@ In order to make a clean merge back into these main branches is preferable to do
 
 First switch to the feature branch you want to merge back:
 
-`git checkout <feature-branch>`
+    git checkout <feature-branch>
 
 Then merge the main branch (develop/master) into the feature branch:
 
-`git merge --no-ff <main-branch>`
+    git merge --no-ff <main-branch>
 
 Resolve any conflicts, test the code and then merge the branch back into the main:
 
-`git checkout <main-branch>`
-`git merge --no-ff <feature-branch>`
+    git checkout <main-branch>
+    git merge --no-ff <feature-branch>
 
 This way all conflicts can be resolved and the test are made in the feature branch keeping the main branch as clean as possible.
 
@@ -113,40 +113,36 @@ This way all conflicts can be resolved and the test are made in the feature bran
 When a release is ready it should be merged into branch `master` and be tagged immediately. You need to sign that tag with your GPG key so you must provide the ID in the `.git/config` file or pass it as an argument with the `-u` option (note that if you specify `-u` you don't need to specify `-s`). Currently Lekensteyn and Samsagax are the ones who signed the versions.
 When the key is ready, run the following command:
 
-````
-git tag -s <tagname>
-````
+    git tag -s <tagname>
 
 The <tagname> is always in the form `vX.Y.Z` where 'X', 'Y' and 'Z' are the version numbers. You will need to provide a changelog. Make it as descriptive as possible and introducing references to issues closed.
 
 After creating the tag you need to create the tarball. To do so run the following commands:
 
-````
-autoreconf -fi
-./configure --prefix=/usr --sysconfdir=/etc
-make dist
-````
+    autoreconf -fi
+    ./configure --prefix=/usr --sysconfdir=/etc
+    make dist
 
 After that you can upload the tarball to bumblebee-project.org (user bumblebee), using either scp or sftp.
 
 ## Delete a local copy of a branch
 
-When a branch is merged back and deleted on the server, if you were having a local copy of this branch, you're still having it. To remove it do : 
+When a branch is merged back and deleted on the server, if you were having a local copy of this branch, you're still having it. To remove it do:
 
-`git branch -r -d <remote>/<branch_to_delete>`
+    git branch -r -d <remote>/<branch_to_delete>
 
-In case of error (it can happen with problem on the remote), just run : 
+In case of error (it can happen with problem on the remote), just run:
 
-`git branch -d <branch_to_delete>`
+    git branch -d <branch_to_delete>
 
 ## Delete a branch without merging and discard all changes in it
 
-If a branch appears to be a bad idea for a reason or another, you may want to delete it and discard all its changes. In order to do that, just enter : 
+If a branch appears to be a bad idea for a reason or another, you may want to delete it and discard all its changes. In order to do that, just enter:
 
-`git branch -D <branch_to_completely_remove>`
+    git branch -D <branch_to_completely_remove>
 
 ## Delete a branch on a remote
 
 Please let ArchangeGabriel do this on the team repo (it is here mostly for his deficient memory).
 
-`git push <remote> :heads/<branch_to_delete>`
+    git push <remote> :heads/<branch_to_delete>
