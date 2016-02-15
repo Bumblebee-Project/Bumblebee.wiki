@@ -10,7 +10,7 @@ who want to get a better understanding of this project and to clear the confusio
 
 In late 2008, vendor products featuring the first NVIDIA "switchable graphics" implementation started to appear. These were followed a couple of years later, in early 2010, by Nvidia's more refined Optimus technology.
 
-When talking of Optimus, the first thing to do is to actually describe what this is, and perhaps the best source for that is the nVidia description of their own technology:
+When talking of Optimus, the first thing to do is to actually describe what this is, and perhaps the best source for that is the NVIDIA description of their own technology:
 
 > As the notebook industry continues to grow, consumers are trying to find the
 > best compromise between battery life and performance. With the increasing
@@ -34,7 +34,7 @@ When talking of Optimus, the first thing to do is to actually describe what this
 
 ... under Windows 7.
 
-Indeed, while many recent notebooks with an Intel i3/i5/i7 processor also come equipped with a discrete nVidia card and use the nVidia Optimus technology to provide improved graphics performance while minimizing the impact on battery life, this software solution is, unfortunately, only available in Windows 7 and later.
+Indeed, while many recent notebooks with an Intel i3/i5/i7 processor also come equipped with a discrete NVIDIA card and use the NVIDIA Optimus technology to provide improved graphics performance while minimizing the impact on battery life, this software solution is, unfortunately, only available in Windows 7 and later.
 
 ## The initial impact of Optimus based hardware with Linux 
 
@@ -42,7 +42,7 @@ In the beginning, people did not realize what kind of hardware they owned and be
 like broken 3D acceleration and lower resolution began to occur after
 installation of the nvidia driver. In some cases users would even be left with a black screen.
 
-So, Linux users of nVidia Optimus hardware cried for a solution. 
+So, Linux users of NVIDIA Optimus hardware cried for a solution. 
 
 
 ## Prime: The first project to begin bringing support for Optimus under Linux
