@@ -9,7 +9,7 @@ AUR Package: https://aur.archlinux.org/packages.php?ID=52210
 ArchWiki: https://wiki.archlinux.org/index.php/Bumblebee
 
 ### Chakra
-Chakra Wiki: http://www.chakra-linux.org/wiki/index.php/Bumblebee
+Chakra Wiki: https://chakraos.org/wiki/index.php?title=Bumblebee
 
 ### Debian
 Debian Wiki: https://wiki.debian.org/Bumblebee
