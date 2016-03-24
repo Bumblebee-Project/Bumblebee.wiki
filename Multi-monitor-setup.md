@@ -122,6 +122,7 @@ Section "Device"
     Identifier "nvidia"
     Driver "nvidia"
     BusID  "PCI:1:0:0"
+    #Option              "DPI" "96 x 96" add this option if you have some trouble with the size of the fonts.
 EndSection
 
 Section "Screen"
