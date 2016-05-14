@@ -4,7 +4,9 @@ Here you will find instructions in many ways to install, test and use Bumblebee.
 The best and recommended way to install Bumblebee is through your distribution repositories. If not such packages exist, then you can still install Bumblebee manually from source.
 ## Install from packages
 ### ArchLinux
-AUR Package: https://aur.archlinux.org/packages.php?ID=52210
+AUR GIT Package: https://aur.archlinux.org/packages/bumblebee-git
+
+Stable Package: https://www.archlinux.org/packages/?q=bumblebee
 
 ArchWiki: https://wiki.archlinux.org/index.php/Bumblebee
 
