@@ -47,7 +47,7 @@ Section "Device"
 EndSection
 ````
 
-Then make sure you have the `Driver` line in `bumblebee.conf` set to `nvidia`. Additionally you must set the correct paths for the Nvidia Xorg modules and libraries
+Then make sure you have the `Driver` line in `bumblebee.conf` set to `nvidia`. Additionally you must set the correct paths for the Nvidia Xorg modules and libraries (note that the former is comma separated while the later is colon separated):
 
 ````Shell
 [bumblebeed]
@@ -56,9 +56,11 @@ Driver=nvidia
 ...
 [driver-nvidia]
 ...
-LibraryPath=/usr/lib/nvidia-bumblebee:/usr/lib32/nvidia-bumblebee
-XorgModulePath=/usr/lib/nvidia-bumblebee/xorg/,/usr/lib/xorg/modules
+LibraryPath=/path/to/nvidia/libraries:/path/to/32-bit/libraries/if/applicable
+XorgModulePath=/path/to/dir/with/nvidia_drv.so/in/it,/path/to/default/xorg/modules
 ...
 ````
+
+On Ubuntu and Mandriva, the value for `KernelDriver` is `nvidia-current` by default, not `nvidia`. However, on Ubuntu you can also find a lot of other flavors like nvidia-current-updates, nvidia, nvidia-nnn and nvidia-experimental-nnn, so in earlier versions we added a patch that should auto-detect the correct one in case it’s not set, while in newer version we rely on these driver packages to provide alias rules.
 
 For Power management on this driver you have to install and load [bbswitch](https://github.com/Bumblebee-Project/bbswitch).
