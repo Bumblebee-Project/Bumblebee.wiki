@@ -28,7 +28,7 @@ The Bumblebee Project has many repositories holding different parts of the entir
 
 **bumblebee-{ppa,AUR}** hold the scripts needed for making packages for the bumblebee PPA's in Launchpad and PKGBUILDs for ArchLinux AUR.
 
-**bumblebee-ui** contains the first draft of our future UI for bumblebee. It's likely to be fully rewritten in the C programming language soon.
+**bumblebee-ui** contains the first draft of our future UI for bumblebee. It was supposed to be fully rewritten at some point, but that never happened. Instead, the repo was deleted to stop people keeping opening new issues against what become an useless and rotten code.
 
 **Bumblebee-old** holds the previous version of Bumblebee (<=2.4.1). Since we rewritten it entirely in C, all issues were closed (when they no longer apply to the new version) and the relevant ones are moved to **Bumblebee**.
 
@@ -40,8 +40,8 @@ The Bumblebee server disables the discrete video card if no client is detected
 keeping track of programs that request Bumblebee to run themselves on the
 discrete nvidia card. On such requests, a X server is started which makes use of
 the nvidia card. Because the frames cannot directly be displayed on the display
-due to the Optimus design, [VirtualGL][vgl] is used to copy frames to the
-visible display which runs on the integrated Intel GPU.
+due to the Optimus design, [VirtualGL][vgl] was used to copy frames to the
+visible display which runs on the integrated Intel GPU. It has now been replaced by a more adapted solutions, [primus](https://github.com/amonakov/primus).
 
 ### I have a laptop with Nvidia card and an integrated graphics card, how can Bumblebee help me?
 By disabling the nvidia card, power is saved. This improves battery life. If you
@@ -50,7 +50,7 @@ card.
 
 ### How to know if my graphics card is supported?
 Bumblebee has two parts: power management and the ability to run programs using
-the discrete card. The first feature is supported with [[bbswitch]] which
+the discrete card. The first feature is supported with [bbswitch](https://github.com/Bumblebee-Project/bbswitch) which
 should be able to support all Optimus models. The ability to use the nvidia card
 depends on the driver: [open-source nouveau][3] and [proprietary nvidia][4].
 
@@ -76,10 +76,10 @@ $ cat /proc/acpi/bbswitch
 If you get a *No such file or directory* error, ensure that Bumblebee and bbswitch are properly installed. If `modinfo bbswitch` shows some details, then you might experience an ACPI bug (in the past, [Lenovo laptops were buggy](https://github.com/Bumblebee-Project/bbswitch/issues/2)). If you get *Module not found*, ensure that bbswitch and kernel headers are installed.
 
 ### Can I use my Nvidia card only? I don't care about power consumption.
-In short, no. A few laptops came with a BIOS option to do so, if that's the case of yours, then you can use it and not install Bumblebee.
+While excepted for a few laptop, it has been no for quite a long time, this is not anymore the case. First as said, a few laptops came with a BIOS option to do so, if that is the case of yours, then you can use it and not install Bumblebee. But you also have the option of reverse PRIME now, which is depending on David Airlie’s PRIME. It is compatible with both nouveau and nvidia drivers, depending on whether they actually support your card or not.
 
 ### Why do I need to launch applications using `optirun` in a terminal? Isn't there an easier way to do so?
-In fact there is a way to launch applications without a terminal. You need to edit your `.desktop` file of that application. We deliberately don't show you how to do it because if you know, you don't need any more information. If you do it wrong you may break something or cause some annoyances. There is a work in progress on this matter involving `bumblebee-ui` for convenience and stability.
+In fact there is a way to launch applications without a terminal. You need to edit your `.desktop` file of that application. We deliberately don't show you how to do it because if you know, you don't need any more information. If you do it wrong you may break something or cause some annoyances. There was a work in progress on this matter involving `bumblebee-ui` for convenience and stability, but is has been abandoned.
 
 ### nvidia-settings doesn't work (it tells me I'm not using the card)? 
 Try running
@@ -87,33 +87,34 @@ Try running
 `optirun -b none nvidia-settings -c :8`
 
 ### Can't use my HDMI output, is it related?
-We are working on this highly requested feature. It depends highly on the laptop's hard wire. For the moment just trial and error.
+
+Quite probably. Have a look at [[Multi monitor setup]].
 
 ### How to check nVidia card performances ? They seems low...
 
-In fact, VirtualGL, our current backend for copying frames from the nVidia card to the screen, is dropping frame over 60 fps to avoid useless computation. Work is in progress to at least give some options for allowing better performances through VirtualGL, and in the long term to replace VirtualGL by a better system. You can now also check primus, a new backend developed by @amonakov.
+First fact, both primus and VirtualGL, our current and former backends for copying frames from the Nvidia card to the screen, are dropping frames over 60 fps to avoid useless computation. Also, they are costs unavoidable with our solution and that only PRIME can manage to handle. For instance, we are PCIe bottlenecked, which means that the higher the resolution you use, the lower is the FPS cap.
 
 ### How can I benchmark my nVidia card to compare to the Intel one ?
 
-You will probably not be able to check full performances from the nVidia card, check the question just above.
+You will never be able to get full performances from the Nvidia card, check the question just above.
 
-`glxspheres` can give you a first impression, personally (ArchangeGabriel), I like to use the [Flight of the Navigator][9] demo by Mozilla to make people understand why they need to have their nVidia card working.
+`glxspheres` can give you a first impression, personally (ArchangeGabriel), I used to like showing the [Flight of the Navigator][9] demo by Mozilla to make people understand why they need to have their Nvidia card working. But now any integrated chip run it smoothly.
 
-For a more relevant test, consider using a program that requires high performances, so that VirtualGL will try to give its best.
+For a more relevant test, consider using a proper GL benchmark like Unigine ones.
 
 ### What is bbswitch ?
 
-bbswitch is a kernel module developed by Lekensteyn based on the ACPI knowledge him and ArchangeGabriel acquired. This is the little thing that makes nvidia card power management working on your laptop.
+bbswitch is a kernel module developed by Lekensteyn based on the ACPI knowledge him and ArchangeGabriel acquired. This is the little thing that makes Nvidia card power management working on your laptop.
 
 ### How to use nouveau instead of nvidia or nvidia instead of nouveau ?
 
-See [[Supported Drivers]]
+See [[Supported Drivers]].
 
 ### What configuration options are available ?
 
-See [[Configuration]]
+See [[Configuration]].
 
-### I can't find a lot of things I was used to find in the Bumblebee repo (issues, commits, branches, ...)
+### I can’t find a lot of things I was used to find in the Bumblebee repo (issues, commits, branches, ...)
 
 When we started a full rewrite of Bumblebee server and client in the C programming language, we opened a new repository, `bumblebeed`, to keep code separate. When Bumblebee 3.0, the new version based on bumblebeed, was about to release we did the following things:
 
@@ -144,18 +145,16 @@ You may:
 
 ### How can I make a donation to your organization ?
 
-We don't accept donations for now.
+We don’t and won’t accept donations.
 
 By the way, the paypal account called The Bumblebee Project belongs to Martin Juhl (MrMEEE), which was a former developer of bumblebee (he is now working on his own fork, IronHide).
 
 ### Why do I get a much lower FPS with optirun glxgears in comparison with just glxgears?
-Because `glxgears` is not a benchmarking tool. Try `optirun glxspheres`
-instead. For improving the FPS, you could try other transport methods for now,
-e.g. `optirun -c yuv glxspheres`. Consult the manual page of `optirun` for all
-options. If you get an error mumbling about RGB, pbuffers or NV-GLX, you have
-likely messed up the installation of the proprietary driver (i.e. `nvidia`).
+
+Because `glxgears` is not a benchmarking tool, and you’re definitively seeing the PCIe bottlenecking. Try a proper benchmark instead.
 
 ### Why am I capped at 60 FPS when using primus? (`optirun -b primus glxspheres`)
+
 See https://github.com/amonakov/primus#faq
 
  [1]: http://www.nvidia.com/object/optimus_technology.html
