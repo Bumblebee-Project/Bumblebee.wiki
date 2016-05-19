@@ -3,12 +3,13 @@ Here you will find instructions in many ways to install, test and use Bumblebee.
 # Install
 The best and recommended way to install Bumblebee is through your distribution repositories. If not such packages exist, then you can still install Bumblebee manually from source.
 ## Install from packages
-### ArchLinux
-AUR GIT Package: https://aur.archlinux.org/packages/bumblebee-git
 
-Stable Package: https://www.archlinux.org/packages/?q=bumblebee
+### ArchLinux
 
 ArchWiki: https://wiki.archlinux.org/index.php/Bumblebee
+
+Stable Package: https://www.archlinux.org/packages/?q=bumblebee
+AUR Package (develop branch): https://aur.archlinux.org/packages/bumblebee-git
 
 ### Chakra
 Chakra Wiki: https://chakraos.org/wiki/index.php?title=Bumblebee
@@ -25,20 +26,25 @@ Portage: http://packages.gentoo.org/package/x11-misc/bumblebee (`emerge bumblebe
 Overlay: https://github.com/Bumblebee-Project/bumblebee-gentoo/ (use `layman -a bumblebee` to add)
 
 ### openSUSE
-Package: https://software.opensuse.org/package/bumblebee
 
 Wiki: https://en.opensuse.org/SDB:NVIDIA_Bumblebee
 
+Package: https://software.opensuse.org/package/bumblebee
+
 ### RHEL/CentOS
+
 ELRepo: http://elrepo.org/tiki/bumblebee
 
 ### Slackware
+
 Slackware Docs: http://docs.slackware.com/howtos:hardware:nvidia_optimus
 
 ### Ubuntu
-PPA: https://launchpad.net/~bumblebee/+archive/stable
 
 Ubuntu Wiki: https://wiki.ubuntu.com/Bumblebee
+
+PPA: https://launchpad.net/~bumblebee/+archive/stable
+Dev PPA: https://launchpad.net/~bumblebee/+archive/testing
 
 ## Install from source
 Here are some instructions on how to build the Bumblebee daemon (`bumblebeed`) and client (`optirun`). Whenever you see a command preceded by `#` means it must be run as root (i.e. with `sudo`).
@@ -61,7 +67,7 @@ If you're building from git, you'll also need:
 
 ##### Runtime Requirements
 
-- either VirtualGL software (www.virtualgl.org) or [primus][primus]
+- either [VirtualGL][virtualgl] or [primus][primus]
 - [bbswitch][bbswitch] (optional but recommended for [[Power Management]])
 - drivers. nouveau is an opensource choice. If you want to use the proprietary NVIDIA driver, you have to install it in a way such that its library files won't conflict with the Mesa libraries (notably libGL.so).
 
@@ -86,8 +92,7 @@ $ ./configure CONF_DRIVER=nvidia CONF_DRIVER_MODULE_NVIDIA=nvidia-current \
 ```
 
 **Note:** Those settings are intended for Ubuntu users, your paths may
-differ. (See the Warning under Using Nvidia header in [[Supported Drivers]]
-and [[Configuration]] for more information)
+differ. (See the Warning under Using Nvidia header in [[Supported Drivers]] for more information)
 
 **Note:** the default installation path is `/usr/local`, configuration files
 will be installed to `/usr/local/etc/bumblebee`. To change this to `/usr` and
@@ -166,3 +171,4 @@ $ optirun glxspheres
 
  [bbswitch]: https://github.com/Bumblebee-Project/bbswitch
  [primus]: https://github.com/amonakov/primus
+ [virtualgl]: https://github.com/VirtualGL/virtualgl
