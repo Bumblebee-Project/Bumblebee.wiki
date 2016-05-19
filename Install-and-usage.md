@@ -9,6 +9,7 @@ The best and recommended way to install Bumblebee is through your distribution r
 ArchWiki: https://wiki.archlinux.org/index.php/Bumblebee
 
 Stable Package: https://www.archlinux.org/packages/?q=bumblebee
+
 AUR Package (develop branch): https://aur.archlinux.org/packages/bumblebee-git
 
 ### Chakra
@@ -44,6 +45,7 @@ Slackware Docs: http://docs.slackware.com/howtos:hardware:nvidia_optimus
 Ubuntu Wiki: https://wiki.ubuntu.com/Bumblebee
 
 PPA: https://launchpad.net/~bumblebee/+archive/stable
+
 Dev PPA: https://launchpad.net/~bumblebee/+archive/testing
 
 ## Install from source
