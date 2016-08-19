@@ -134,6 +134,13 @@ You can find this message in your syslog when the configured nvidia driver is in
 
 Can't find the nvidia module? Then ensure that you the module is built. You will need the kernel headers matching your kernel and maybe some patches if you run a very recent kernel with a slightly older nvidia driver.
 
+# bumblebeed: Module nvidia is in use by:
+if you see in your syslog/dmesg/messages such messages as :
+bumblebeed: rmmod: ERROR: Module nvidia is in use by: nvidia_modeset nvidia_uvm
+see closed issue :
+https://github.com/Bumblebee-Project/Bumblebee/issues/699
+
+
 If you cannot solve your issue, continue at [[Reporting Issues]].
 
  [1]: irc://irc.freenode.net/bumblebee
