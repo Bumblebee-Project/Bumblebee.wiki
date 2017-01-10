@@ -46,7 +46,7 @@ Note: In `/etc/bumblebee/xorg.conf.nvidia` change the lines `UseEDID` and `Optio
 ## Getting started with the nvidia chip
 In order to use an external monitor through the nvidia chip, power management
 must be disabled for this. Edit `/etc/bumblebee/bumblebee.conf` and change
-`PmMethod=auto` to `PmMethod=none` (twice).
+`PMMethod=auto` to `PMMethod=none` (twice).
 
 ### extra screen
 (blob only) In `/etc/bumblebee/bumblebee.conf`, change `KeepUnusedXServer=false`
