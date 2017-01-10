@@ -156,7 +156,7 @@ If you can't get it to work with the two above methods you might try the followi
 
 0) sudo mv /etc/X11/xorg.conf /etc/X11/xorg.conf_bak
 
-1) Do as described above: In `/etc/bumblebee/bumblebee.conf`, change `KeepUnusedXServer=false to `KeepUnusedXServer=true`. Remove the `UseEDID` and `Option "AutoAddDevices" "false"` lines in `/etc/bumblebee/xorg.conf.nvidia`. (possibly also "Edit `/etc/bumblebee/bumblebee.conf` and change `PMMethod=auto` to `PMMethod=none` (twice)." though it seems to work without it.)
+1) Do as described above: In `/etc/bumblebee/bumblebee.conf`, change `KeepUnusedXServer=false` to `KeepUnusedXServer=true`. Remove the `UseEDID` and `Option "AutoAddDevices" "false"` lines in `/etc/bumblebee/xorg.conf.nvidia`. (possibly also "Edit `/etc/bumblebee/bumblebee.conf` and change `PMMethod=auto` to `PMMethod=none` (twice)." though it seems to work without it.)
 
 2) when you start your laptop: BEFORE logging in switch to tty1(press CTRL+ALT+F1, login in there and do the following
 
