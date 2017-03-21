@@ -303,8 +303,25 @@ Option "CustomEDID" "DFP-0: /sys/devices/pci0000:00/0000:00:02.0/drm/card0/card0
 ```
 find /sys/devices/ -iname edid
 ```
+### External outputs (HDMI, DP) on NVIDIA card not active
+* Add the 'intel' device as 'inactive' using a 'dummy' driver in your xorg.conf.nvidia:
+```
+Section "ServerLayout"
+    Identifier  "Layout0"
+    Option      "AutoAddDevices" "false"
+    Option      "AutoAddGPU" "false"
+    Screen      0  "nvidia"
+    Inactive    "intel"
+EndSection
 
+Section "Device"
+    Identifier     "intel"
+    Driver         "dummy"
+    BusID          "PCI:0:2:0"
+EndSection
+```
 <!--...80.chars..............................................................-->
 
 ## Related
 - https://github.com/Bumblebee-Project/Bumblebee/issues/122
+- https://github.com/Bumblebee-Project/Bumblebee/issues/855
