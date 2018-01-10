@@ -40,8 +40,9 @@ and then start bumblebee.
 
 Games can be run on the external display via "export DISPLAY=:8", however they will not grab the mouse or keyboard properly. You will also need to start games with "primusrun" or "optirun" as per usual.
 
-Note: Screens should be attached before running the program.
-Note: In `/etc/bumblebee/xorg.conf.nvidia` change the lines `UseEDID "false"` and `Option "AutoAddDevices" "false"` to "true", if you are having trouble with device resolution detection. Commenting out  the line `Option "UseDisplayDevice" "none"` also may help.
+Note 1: Screens should be attached before running the program.
+
+Note 2: In `/etc/bumblebee/xorg.conf.nvidia` change the lines `UseEDID "false"` and `Option "AutoAddDevices" "false"` to `"true"`, if you are having trouble with device resolution detection. Commenting out  the line `Option "UseDisplayDevice" "none"` also may help.
 
 ## Getting started with the nvidia chip
 In order to use an external monitor through the nvidia chip, power management
