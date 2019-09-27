@@ -19,7 +19,7 @@ Chakra Wiki: https://chakraos.org/wiki/index.php?title=Bumblebee
 Debian Wiki: https://wiki.debian.org/Bumblebee
 
 ### Fedora
-Fedora Wiki: https://fedoraproject.org/wiki/Bumblebee
+Fedora Wiki: https://docs.fedoraproject.org/en-US/quick-docs/bumblebee/index.html
 
 ### Gentoo
 Portage: http://packages.gentoo.org/package/x11-misc/bumblebee (`emerge bumblebee`)
